@@ -92,6 +92,12 @@
         "ignoreConfig": true,
         "ignoreImports": true,
         "noMounts": true,
+        "path": "github.com/9zxu/evershibui"
+      },
+      {
+        "ignoreConfig": true,
+        "ignoreImports": true,
+        "noMounts": true,
         "path": "github.com/aanupam23/hugo-sugoi"
       },
       {
@@ -207,6 +213,12 @@
         "ignoreImports": true,
         "noMounts": true,
         "path": "github.com/ameio/hugo-arogya-theme"
+      },
+      {
+        "ignoreConfig": true,
+        "ignoreImports": true,
+        "noMounts": true,
+        "path": "github.com/amigoer/almanac"
       },
       {
         "ignoreConfig": true,
@@ -338,6 +350,12 @@
         "ignoreConfig": true,
         "ignoreImports": true,
         "noMounts": true,
+        "path": "github.com/baozongwi/flavor"
+      },
+      {
+        "ignoreConfig": true,
+        "ignoreImports": true,
+        "noMounts": true,
         "path": "github.com/barklan/hugo-dead-simple"
       },
       {
@@ -350,7 +368,7 @@
         "ignoreConfig": true,
         "ignoreImports": true,
         "noMounts": true,
-        "path": "github.com/bep/docuapi/v2"
+        "path": "github.com/bep/docuapi/v3"
       },
       {
         "ignoreConfig": true,
@@ -806,6 +824,12 @@
         "ignoreConfig": true,
         "ignoreImports": true,
         "noMounts": true,
+        "path": "github.com/delphij/chaos-theme"
+      },
+      {
+        "ignoreConfig": true,
+        "ignoreImports": true,
+        "noMounts": true,
         "path": "github.com/derme302/triple-hyde"
       },
       {
@@ -1070,6 +1094,12 @@
         "ignoreConfig": true,
         "ignoreImports": true,
         "noMounts": true,
+        "path": "github.com/freaktopus/hugo-theme-freaky"
+      },
+      {
+        "ignoreConfig": true,
+        "ignoreImports": true,
+        "noMounts": true,
         "path": "github.com/frjo/hugo-theme-zen/v5"
       },
       {
@@ -1232,7 +1262,7 @@
         "ignoreConfig": true,
         "ignoreImports": true,
         "noMounts": true,
-        "path": "github.com/halogenica/beautifulhugo"
+        "path": "github.com/halogenica/beautifulhugo/v5"
       },
       {
         "ignoreConfig": true,
@@ -1850,6 +1880,12 @@
         "ignoreConfig": true,
         "ignoreImports": true,
         "noMounts": true,
+        "path": "github.com/koenemans/lambda"
+      },
+      {
+        "ignoreConfig": true,
+        "ignoreImports": true,
+        "noMounts": true,
         "path": "github.com/koirand/pulp"
       },
       {
@@ -2006,7 +2042,7 @@
         "ignoreConfig": true,
         "ignoreImports": true,
         "noMounts": true,
-        "path": "github.com/m1rm/techly"
+        "path": "github.com/m1rm/techly/v2"
       },
       {
         "ignoreConfig": true,
@@ -2126,6 +2162,12 @@
         "ignoreConfig": true,
         "ignoreImports": true,
         "noMounts": true,
+        "path": "github.com/maxfettinger/fieldnotes"
+      },
+      {
+        "ignoreConfig": true,
+        "ignoreImports": true,
+        "noMounts": true,
         "path": "github.com/mazgi/hugo-theme-techlog-simple"
       },
       {
@@ -2229,6 +2271,12 @@
         "ignoreImports": true,
         "noMounts": true,
         "path": "github.com/mikeblum/hugo-now"
+      },
+      {
+        "ignoreConfig": true,
+        "ignoreImports": true,
+        "noMounts": true,
+        "path": "github.com/minyeamer/hugo-seotax"
       },
       {
         "ignoreConfig": true,
@@ -2823,6 +2871,12 @@
         "ignoreImports": true,
         "noMounts": true,
         "path": "github.com/runningstream/hugograyscale"
+      },
+      {
+        "ignoreConfig": true,
+        "ignoreImports": true,
+        "noMounts": true,
+        "path": "github.com/RustyDaemon/rusty-poison"
       },
       {
         "ignoreConfig": true,
@@ -3572,7 +3626,7 @@
         "ignoreConfig": true,
         "ignoreImports": true,
         "noMounts": true,
-        "path": "github.com/zavarovkv/hugo-mini/v3"
+        "path": "github.com/zavarovkv/hugo-mini/v4"
       },
       {
         "ignoreConfig": true,
@@ -3621,6 +3675,12 @@
         "ignoreImports": true,
         "noMounts": true,
         "path": "github.com/zetxek/adritian-free-hugo-theme"
+      },
+      {
+        "ignoreConfig": true,
+        "ignoreImports": true,
+        "noMounts": true,
+        "path": "github.com/zetxek/systemone"
       },
       {
         "ignoreConfig": true,
