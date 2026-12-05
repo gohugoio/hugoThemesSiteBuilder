@@ -464,7 +464,6 @@ require (
 	github.com/opera7133/Blonde v0.0.0-20260830030319-785c1ddb0b96 // indirect
 	github.com/opera7133/tella v0.0.0-20260513062636-8b178b3dbcb2 // indirect
 	github.com/opera7133/vnovel v0.0.0-20260219064747-5c26af554a67 // indirect
-	github.com/orf/bare-hugo-theme v0.0.0-20230401233253-f285059e1e56 // indirect
 	github.com/ouatis/hugo-theme-sigil v0.14.2 // indirect
 	github.com/oxypteros/alpha v1.3.0 // indirect
 	github.com/pacollins/calligraphy v0.0.0-20240926020640-ae396029849e // indirect
@@ -558,7 +557,6 @@ require (
 	github.com/thegeeklab/hugo-geekblog v6.0.0+incompatible // indirect
 	github.com/thegeeklab/hugo-geekdoc v5.0.0+incompatible // indirect
 	github.com/thingsym/hugo-theme-techdoc v1.1.0 // indirect
-	github.com/tnwhitwell/hugo-startpage-theme v0.0.0-20180704204829-76b1a1f5808e // indirect
 	github.com/tohn/linkshrubbery v0.0.0-20260518061337-a2070400963f // indirect
 	github.com/tom2almighty/hugo-narrow v1.4.1 // indirect
 	github.com/tomowang/hugo-theme-tailwind v0.0.0-20261021124013-a3028f21d20e // indirect

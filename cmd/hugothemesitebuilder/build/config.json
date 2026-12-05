@@ -2576,12 +2576,6 @@
         "ignoreConfig": true,
         "ignoreImports": true,
         "noMounts": true,
-        "path": "github.com/orf/bare-hugo-theme"
-      },
-      {
-        "ignoreConfig": true,
-        "ignoreImports": true,
-        "noMounts": true,
         "path": "github.com/ouatis/hugo-theme-sigil"
       },
       {
@@ -3243,12 +3237,6 @@
         "ignoreImports": true,
         "noMounts": true,
         "path": "github.com/thingsym/hugo-theme-techdoc"
-      },
-      {
-        "ignoreConfig": true,
-        "ignoreImports": true,
-        "noMounts": true,
-        "path": "github.com/tnwhitwell/hugo-startpage-theme"
       },
       {
         "ignoreConfig": true,

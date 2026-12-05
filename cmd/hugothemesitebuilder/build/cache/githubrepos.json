@@ -4148,15 +4148,6 @@
     "html_url": "https://github.com/opera7133/vnovel",
     "stargazers_count": 26
   },
-  "github.com/orf/bare-hugo-theme": {
-    "id": 210163892,
-    "created_at": "2019-09-22T14:49:03Z",
-    "updated_at": "2026-03-22T06:57:58Z",
-    "name": "bare-hugo-theme",
-    "description": "A Hugo theme based on Bulma.io",
-    "html_url": "https://github.com/orf/bare-hugo-theme",
-    "stargazers_count": 72
-  },
   "github.com/ouatis/hugo-theme-sigil": {
     "id": 1353834744,
     "created_at": "2026-09-01T17:16:34Z",
@@ -4993,15 +4984,6 @@
     "description": "The Techdoc is a Hugo Theme for technical documentation.",
     "html_url": "https://github.com/thingsym/hugo-theme-techdoc",
     "stargazers_count": 233
-  },
-  "github.com/tnwhitwell/hugo-startpage-theme": {
-    "id": 130674383,
-    "created_at": "2018-04-23T09:40:29Z",
-    "updated_at": "2023-09-24T11:32:15Z",
-    "name": "hugo-startpage-theme",
-    "description": "Hugo start page theme, link listing built from yaml",
-    "html_url": "https://github.com/whi-tw/hugo-startpage-theme",
-    "stargazers_count": 20
   },
   "github.com/tohn/linkshrubbery": {
     "id": 379481389,
