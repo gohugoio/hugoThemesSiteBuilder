@@ -30,7 +30,7 @@ require (
 	github.com/Blunix-GmbH/hugo-theme-blunix v1.0.0 // indirect
 	github.com/CaiJimmy/hugo-theme-stack/v3 v3.34.2 // indirect
 	github.com/ChrisWiegman/kana-hugo-theme v0.0.0-20261112013936-386d6b98152c // indirect
-	github.com/CyrusYip/hugo-theme-yue v0.0.0-20261117143120-5f04bbb235df // indirect
+	github.com/CyrusYip/hugo-theme-yue v0.0.0-20261207085330-4ce40e9656e3 // indirect
 	github.com/D-Sketon/hugo-theme-reimu v0.16.1 // indirect
 	github.com/Daucloud/hugo-theme-void v0.0.0-20260908062151-3db9a58723f3 // indirect
 	github.com/Dim0000/simple-frame v1.0.2 // indirect
