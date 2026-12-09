@@ -273,7 +273,7 @@ require (
 	github.com/h2dcc/pocket-hugo-theme v0.0.0-20260827165433-1c56e2010cea // indirect
 	github.com/hadisinaee/avicenna v0.0.0-20210802003840-1412ad1b941f // indirect
 	github.com/half-duplex/hugo-arcana v0.0.0-20251017002235-20ee7d0ada2c // indirect
-	github.com/halogenica/beautifulhugo/v5 v5.2.1 // indirect
+	github.com/halogenica/beautifulhugo/v5 v5.3.0 // indirect
 	github.com/hauke96/hugo-theme-hamburg v0.9.0 // indirect
 	github.com/hbstack/theme v0.4.0 // indirect
 	github.com/hbstack/theme-search v0.1.2 // indirect
@@ -410,8 +410,8 @@ require (
 	github.com/mdfriday/theme-long-teng v0.0.0-20241127060205-1fabfc515857 // indirect
 	github.com/medialesson/hugo-theme-event v0.0.0-20261010123520-e2981496a5aa // indirect
 	github.com/meibenny/elephants v0.1.4 // indirect
-	github.com/meimakes/loficode-hugo-theme v0.0.0-20261121181348-e088378526f8 // indirect
-	github.com/meimakes/vintage-web-hugo-theme v0.0.0-20261125175901-e71d227133d0 // indirect
+	github.com/meimakes/loficode-hugo-theme v0.0.0-20261208010158-057f660ce81d // indirect
+	github.com/meimakes/vintage-web-hugo-theme v0.0.0-20261208005759-a2907aae81b1 // indirect
 	github.com/mertbakir/resume-a4 v1.1.0 // indirect
 	github.com/michaelneuper/hugo-texify3 v0.0.0-20261106211545-ab9c862a3762 // indirect
 	github.com/michenriksen/hugo-theme-til v0.6.0 // indirect
@@ -539,7 +539,7 @@ require (
 	github.com/spech66/bootstrap-bp-hugo-theme v5.3.818+incompatible // indirect
 	github.com/spech66/flex-bp-hugo-cv v0.0.0-20261005144246-564955fd2493 // indirect
 	github.com/spech66/materialize-bp-hugo-theme v0.0.0-20261004092903-33d8e54610dc // indirect
-	github.com/spf13/hyde v1.4.1 // indirect
+	github.com/spf13/hyde v1.5.0 // indirect
 	github.com/splch/hugo-simplecss v0.0.0-20220426050908-aa5090af89a9 // indirect
 	github.com/spookey/slick v0.6.2 // indirect
 	github.com/st-wong/hugo-spectre-pixel-theme v0.0.0-20240829043020-8fd99bdd4002 // indirect
@@ -559,7 +559,7 @@ require (
 	github.com/thingsym/hugo-theme-techdoc v1.1.0 // indirect
 	github.com/tohn/linkshrubbery v0.0.0-20260518061337-a2070400963f // indirect
 	github.com/tom2almighty/hugo-narrow v1.4.1 // indirect
-	github.com/tomowang/hugo-theme-tailwind v0.0.0-20261021124013-a3028f21d20e // indirect
+	github.com/tomowang/hugo-theme-tailwind v0.0.0-20261208064643-6495db99faaa // indirect
 	github.com/tomwrw/austere-theme-hugo v1.0.0 // indirect
 	github.com/tosi29/inkblotty v0.0.0-20260505112138-8fe84c32763b // indirect
 	github.com/tummychow/lanyon-hugo v0.0.0-20210123043723-cd7b91420a90 // indirect
