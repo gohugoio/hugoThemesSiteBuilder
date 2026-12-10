@@ -244,7 +244,7 @@ require (
 	github.com/forestryio/hugo-theme-novela v0.0.0-20210222084032-5d015eef4c56 // indirect
 	github.com/fourtyone11/origin-hugo-theme v0.0.0-20200611125917-021c45772a9a // indirect
 	github.com/foxihd/hugo-brewm v2.11.2+incompatible // indirect
-	github.com/foxihd/hugo-foxx v0.0.0-20261127082335-003700483519 // indirect
+	github.com/foxihd/hugo-foxx v0.0.0-20261127095416-4931dcd3e605 // indirect
 	github.com/freaktopus/hugo-theme-freaky v0.1.0 // indirect
 	github.com/frjo/hugo-theme-zen/v5 v5.9.0 // indirect
 	github.com/funkydan2/alpha-church v0.0.0-20261203025933-73adc7f928b6 // indirect
@@ -324,7 +324,7 @@ require (
 	github.com/jeblister/bulma v0.0.0-20220331084658-8d25840df6ac // indirect
 	github.com/jeremybise/twentynineteen-hugo v0.0.0-20191008161335-7c0a63e24114 // indirect
 	github.com/jesselau76/hugo-w3-simple v0.0.0-20220609000310-88c02cc42a3a // indirect
-	github.com/jgazeau/shadocs v0.0.0-20261201232619-6c804f13e628 // indirect
+	github.com/jgazeau/shadocs v0.0.0-20261209064002-929585cf5fce // indirect
 	github.com/jimfrenette/hugo-starter v0.0.0-20241219151336-d876912bf596 // indirect
 	github.com/jingplay/build-your-website v0.0.0-20241031094007-97f08d7e3aa3 // indirect
 	github.com/jkkNl/somestyleplease v0.0.0-20261009163929-a4d4bd0447da // indirect
@@ -411,7 +411,7 @@ require (
 	github.com/medialesson/hugo-theme-event v0.0.0-20261010123520-e2981496a5aa // indirect
 	github.com/meibenny/elephants v0.1.4 // indirect
 	github.com/meimakes/loficode-hugo-theme v0.0.0-20261208010158-057f660ce81d // indirect
-	github.com/meimakes/vintage-web-hugo-theme v0.0.0-20261208005759-a2907aae81b1 // indirect
+	github.com/meimakes/vintage-web-hugo-theme v0.0.0-20261209150041-069ca9c45f23 // indirect
 	github.com/mertbakir/resume-a4 v1.1.0 // indirect
 	github.com/michaelneuper/hugo-texify3 v0.0.0-20261106211545-ab9c862a3762 // indirect
 	github.com/michenriksen/hugo-theme-til v0.6.0 // indirect
@@ -440,7 +440,7 @@ require (
 	github.com/ncrnkr/hugo-mikosch v0.0.0-20260530224047-8c755eab0688 // indirect
 	github.com/nicokaiser/hugo-theme-gallery/v4 v4.9.3 // indirect
 	github.com/nightswinger/hugo-theme-coyote v1.0.2 // indirect
-	github.com/niklasbuschmann/contrast-hugo v0.0.0-20250816220603-93439afa35ee // indirect
+	github.com/niklasbuschmann/contrast-hugo v0.0.0-20261210001010-9a391da3f654 // indirect
 	github.com/nirocfz/arabica v0.0.0-20220406035148-c63700f10450 // indirect
 	github.com/nixentric/Lowkey-Hugo-Theme v2.2.0+incompatible // indirect
 	github.com/nodejh/hugo-theme-cactus-plus v0.0.0-20240322021354-34417888405c // indirect
@@ -452,7 +452,7 @@ require (
 	github.com/ntk148v/shibui v0.1.0 // indirect
 	github.com/nunocoracao/blowfish/v2 v2.106.0 // indirect
 	github.com/nurlansu/hugo-sustain v0.0.0-20230524192148-21d9f8f53692 // indirect
-	github.com/nusserstudios/tailbliss v0.0.0-20261203060334-87fc056fe6d0 // indirect
+	github.com/nusserstudios/tailbliss v0.0.0-20261209221302-927761b5c0d8 // indirect
 	github.com/nux-li/hugo-foto-theme v1.0.1 // indirect
 	github.com/okkur/syna v0.18.0 // indirect
 	github.com/olOwOlo/hugo-theme-even v4.1.0+incompatible // indirect
@@ -590,7 +590,7 @@ require (
 	github.com/wonyoung-jang/hugo-PolyRhythmic v0.0.0-20260221144855-8626c997dc74 // indirect
 	github.com/writeonlycode/hugo-agency-web v0.0.0-20250709134630-9b263db5d8f2 // indirect
 	github.com/writeonlycode/hugo-up-business v0.0.0-20250709124836-33d421f28c8c // indirect
-	github.com/wthouse/scanlines v1.0.7 // indirect
+	github.com/wthouse/scanlines v1.0.8 // indirect
 	github.com/xaprb/story v0.0.0-20220322144912-046bf4f12e69 // indirect
 	github.com/xaviablaza/hugo-lodi-theme v0.0.0-20190215050835-89984401ebf2 // indirect
 	github.com/xianmin/hugo-theme-jane v0.0.0-20250519002000-b4aac7720efc // indirect
@@ -627,7 +627,7 @@ require (
 	github.com/zzossig/hugo-theme-zdoc v0.0.0-20201105143606-574f6c3d26d5 // indirect
 	github.com/zzossig/hugo-theme-zzo v0.0.0-20210523142617-01f9e43e59b0 // indirect
 	github.com/zzzmisa/hugo-theme-doors v0.0.0-20261025123608-6f2fa29661a8 // indirect
-	gitlab.com/Goldmaster/goldmaster v0.0.0-20261119124758-29c90fb57cc4 // indirect
+	gitlab.com/Goldmaster/goldmaster v0.0.0-20261209142242-b5938d0a7bff // indirect
 	gitlab.com/Kaligule/classless-blog v0.0.0-20261018211910-40579a880a6d // indirect
 	gitlab.com/VincentTam/huginn v0.0.0-20190817135446-c6cfb0ab831c // indirect
 	gitlab.com/andy.sb/nojs v0.0.0-20260712183347-4a21ba88ad44 // indirect
