@@ -1,4 +1,28 @@
 {{ define "hero" }}
+  {{- with .SearchOptions -}}
+    {{- $thumb := "" -}}
+    {{- with ($.Resources.ByType "image").GetMatch "*tn*" -}}
+      {{- $thumb = (.Resize "256x webp").RelPermalink -}}
+    {{- end -}}
+    {{- $stars := 0 -}}
+    {{- with $.Params.githubInfo.stars }}{{ $stars = . }}{{ end -}}
+    {{- $demo := "" -}}
+    {{- with $.Params.meta.demosite }}{{ $demo = . }}{{ end -}}
+    {{- $license := "" -}}
+    {{- with $.Params.meta.license }}{{ $license = . }}{{ end -}}
+    {{- $tags := slice -}}
+    {{- range $.Params.tags -}}
+      {{- $tags = $tags | append (lower .) -}}
+    {{- end -}}
+    {{- .SetMeta (dict
+      "thumb" $thumb
+      "stars" $stars
+      "demo" $demo
+      "updated" ($.Lastmod.Format "2006-01-02")
+      "license" $license
+      "tags" $tags
+    ) -}}
+  {{- end -}}
   <div class="relative isolate overflow-hidden min-h-screen">
     {{ template "prevnext-button" . }}
     <div class="mx-auto max-w-7xl px-6 pt-10 lg:flex lg:px-8">
