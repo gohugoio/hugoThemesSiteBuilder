@@ -1,24 +1,24 @@
 <div
-	class="fixed inset-0 overflow-hidden z-50"
-	:class="{'fixed': open}"
+	class="pointer-events-none fixed inset-0 overflow-hidden z-50"
 	aria-label="Search themes"
 	role="dialog"
 	aria-modal="true"
 	data-hide-on-navigate
-	@keydown.esc="open = false"
+	@keydown.escape.window="close()"
 	x-cloak>
 	<div class="absolute inset-0 overflow-hidden z-50" x-show="open">
 		<div
-			class="absolute inset-0 bg-slate-950/40 backdrop-blur-xs transition-opacity"
+			class="pointer-events-auto absolute inset-0 bg-slate-950/40 backdrop-blur-xs transition-opacity"
 			x-show="open"
 			x-transition.opacity
-			@click="open = false"
+			@click.stop="close()"
 			aria-hidden="true"></div>
 
 		<div class="pointer-events-none fixed inset-y-0 right-0 flex max-w-full pl-4 sm:pl-10">
 			<div
 				class="pointer-events-auto w-screen max-w-3xl"
 				x-show="open"
+				@click.stop
 				x-transition:enter="transform transition ease-in-out duration-300"
 				x-transition:enter-start="translate-x-full"
 				x-transition:enter-end="translate-x-0"
@@ -41,7 +41,7 @@
 							</div>
 							<button
 								type="button"
-								@click="open = false"
+								@click.stop="close()"
 								aria-label="Close search"
 								class="cursor-pointer rounded-lg px-2.5 py-2 text-xs font-medium text-gray-500 hover:bg-gray-100 hover:text-gray-900 dark:text-gray-400 dark:hover:bg-blue-900 dark:hover:text-gray-100">
 								Esc
@@ -129,10 +129,10 @@
 								<span x-show="!hasActiveSearch" x-text="totalIndexed ? `Browse ${totalIndexed} themes — type to search or pick a filter` : 'Type to search or pick a filter'"></span>
 								<button
 									type="button"
-									x-show="hasActiveFilters"
-									@click="resetFilters()"
+									x-show="hasActiveSearch || sortBy !== 'relevance'"
+									@click="resetAll(); $nextTick(() => $refs.input?.focus())"
 									class="cursor-pointer font-medium text-blue-600 hover:underline dark:text-blue-300">
-									Reset
+									Reset all
 								</button>
 							</div>
 							<span class="tabular-nums" x-text="searchTime"></span>

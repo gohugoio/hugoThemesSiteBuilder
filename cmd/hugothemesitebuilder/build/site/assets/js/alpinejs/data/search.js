@@ -179,11 +179,22 @@ export const search = (Alpine, clientURL) => {
 		},
 
 		toggleOpen() {
-			this.open = !this.open;
 			if (this.open) {
-				this.prepare();
-				this.$nextTick(() => this.$refs.input?.focus());
+				this.close();
+				return;
 			}
+			this.resetAll();
+			this.open = true;
+			this.prepare();
+			this.$nextTick(() => this.$refs.input?.focus());
+		},
+
+		close() {
+			if (!this.open) return;
+			this.open = false;
+			setTimeout(() => {
+				if (!this.open) this.resetAll();
+			}, 250);
 		},
 
 		async prepare() {
@@ -233,13 +244,18 @@ export const search = (Alpine, clientURL) => {
 			this.runSearch();
 		},
 
-		resetFilters() {
+		resetAll() {
+			this.seq++;
+			this.query = '';
 			this.selectedTags = [];
+			this.showAllTags = false;
 			this.minStars = 0;
 			this.onlyDemo = false;
 			this.onlyActive = false;
 			this.sortBy = 'relevance';
-			this.runSearch();
+			this.results = [];
+			this.shown = PAGE_SIZE;
+			this.searchTime = '';
 		},
 
 		showMore() {
