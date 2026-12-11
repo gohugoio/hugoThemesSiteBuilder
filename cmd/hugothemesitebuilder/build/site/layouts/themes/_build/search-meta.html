@@ -1,0 +1,12 @@
+{{- $thumb := "" -}}
+{{- with (.Resources.ByType "image").GetMatch "*tn*" -}}
+	{{- $thumb = (.Fill "384x256 top webp").RelPermalink -}}
+{{- end -}}
+{{- return (dict
+	"thumb" $thumb
+	"stars" (.Params.githubInfo.stars | default 0)
+	"demo" (.Params.meta.demosite | default "")
+	"updated" (.Lastmod.Format "2006-01-02")
+	"license" (.Params.meta.license | default "")
+)
+-}}

@@ -1,0 +1,298 @@
+const escapeHTML = (s) =>
+	String(s ?? '')
+		.replace(/&/g, '&amp;')
+		.replace(/</g, '&lt;')
+		.replace(/>/g, '&gt;')
+		.replace(/"/g, '&quot;');
+
+const escapeRegex = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+
+const highlight = (text, query) => {
+	const safe = escapeHTML(text);
+	const terms = (query ?? '')
+		.replace(/"/g, ' ')
+		.trim()
+		.split(/\s+/)
+		.filter((t) => t.length >= 2)
+		.sort((a, b) => b.length - a.length);
+	if (!terms.length || !safe) return safe;
+	const re = new RegExp(`(${terms.map(escapeRegex).join('|')})`, 'gi');
+	return safe.replace(re, '<mark class="search-highlight">$1</mark>');
+};
+
+const formatStars = (n) => {
+	if (!n) return '';
+	if (n >= 1000) return `${(n / 1000).toFixed(n >= 10000 ? 0 : 1)}k`;
+	return String(n);
+};
+
+const formatDuration = (ms) => `${ms.toFixed(1)} ms`;
+
+const activeCutoffDate = () => {
+	const d = new Date(Date.now() - 365 * 24 * 60 * 60 * 1000);
+	return d.toISOString().slice(0, 10);
+};
+
+const STAR_OPTIONS = [
+	{ label: 'Any ★', value: 0 },
+	{ label: '100+ ★', value: 100 },
+	{ label: '500+ ★', value: 500 },
+	{ label: '1k+ ★', value: 1000 },
+];
+
+const PAGE_SIZE = 24;
+const INITIAL_TAG_COUNT = 12;
+
+export const search = (Alpine, clientURL) => {
+	let clientPromise = null;
+	let indexMeta = null;
+
+	const getClient = () => {
+		if (!clientPromise && clientURL) {
+			clientPromise = import(clientURL).then(async ({ createSearch }) => {
+				const s = createSearch();
+				indexMeta = await s.init();
+				return s;
+			});
+		}
+		return clientPromise;
+	};
+
+	const toCard = (hit, query) => {
+		const m = hit.meta ?? {};
+		const stars = Number(m.stars) || 0;
+		const updated = typeof m.updated === 'string' ? m.updated : '';
+		return {
+			id: hit.id,
+			url: hit.url,
+			title: hit.title,
+			titleHTML: highlight(hit.title, query),
+			snippetHTML: hit.snippet ? highlight(hit.snippet, query) : '',
+			thumb: m.thumb || '',
+			stars,
+			starsLabel: formatStars(stars),
+			demo: m.demo || '',
+			updated,
+			updatedMonth: updated ? updated.slice(0, 7) : '',
+			tags: hit.facets?.tags ?? [],
+			score: hit.score ?? 0,
+		};
+	};
+
+	const defaultState = () => ({
+		query: '',
+		selectedTags: [],
+		minStars: 0,
+		onlyDemo: false,
+		onlyActive: false,
+		sortBy: 'relevance',
+	});
+
+	return {
+		state: Alpine.$persist(defaultState()).using(sessionStorage).as('themes_search'),
+		open: false,
+		loading: false,
+		results: [],
+		shown: PAGE_SIZE,
+		searchTime: '',
+		totalIndexed: 0,
+		allTags: [],
+		activeTagCounts: null,
+		showAllTags: false,
+		initialTagCount: INITIAL_TAG_COUNT,
+		starOptions: STAR_OPTIONS,
+		seq: 0,
+
+		get visibleTags() {
+			const withCounts = (tags) =>
+				this.activeTagCounts ? tags.map((t) => ({ name: t.name, count: this.activeTagCounts[t.name] ?? 0 })) : tags;
+			if (this.showAllTags) return withCounts(this.allTags);
+			const top = this.allTags.slice(0, this.initialTagCount);
+			const topNames = new Set(top.map((t) => t.name));
+			const extraSelected = this.allTags.filter((t) => !topNames.has(t.name) && this.state.selectedTags.includes(t.name));
+			return withCounts([...top, ...extraSelected]);
+		},
+
+		get displayed() {
+			return this.results.slice(0, this.shown);
+		},
+
+		get hasActiveFilters() {
+			const s = this.state;
+			return s.selectedTags.length > 0 || s.minStars > 0 || s.onlyDemo || s.onlyActive;
+		},
+
+		get hasActiveSearch() {
+			return Boolean(this.state.query.trim()) || this.hasActiveFilters;
+		},
+
+		get statusText() {
+			const n = this.results.length;
+			return `${n} theme${n === 1 ? '' : 's'}`;
+		},
+
+		init() {
+			Alpine.bind(this.$root, this.root);
+			return this.$nextTick(() => {
+				this.$watch('state.query', () => this.runSearch());
+				this.$watch('state.sortBy', () => this.runSearch());
+			});
+		},
+
+		toggleOpen() {
+			if (this.open) {
+				this.close();
+				return;
+			}
+			this.open = true;
+			this.prepare();
+			this.$nextTick(() => this.$refs.input?.focus());
+		},
+
+		close() {
+			this.open = false;
+		},
+
+		async prepare() {
+			const client = await getClient();
+			if (!client) return;
+			if (indexMeta?.pages) {
+				this.totalIndexed = indexMeta.pages.length;
+			}
+			if (!this.allTags.length) {
+				const facets = await client.filters();
+				const tagCounts = facets.tags ?? {};
+				this.allTags = Object.entries(tagCounts)
+					.filter(([, count]) => count >= 5)
+					.map(([name, count]) => ({ name, count }))
+					.sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
+			}
+			if (this.hasActiveSearch) {
+				this.runSearch();
+			}
+		},
+
+		isTagSelected(name) {
+			return this.state.selectedTags.includes(name);
+		},
+
+		toggleTag(name) {
+			if (this.state.selectedTags.includes(name)) {
+				this.state.selectedTags = this.state.selectedTags.filter((t) => t !== name);
+			} else {
+				this.state.selectedTags = [...this.state.selectedTags, name];
+			}
+			this.runSearch();
+		},
+
+		setMinStars(val) {
+			this.state.minStars = val;
+			this.runSearch();
+		},
+
+		toggleDemo() {
+			this.state.onlyDemo = !this.state.onlyDemo;
+			this.runSearch();
+		},
+
+		toggleActive() {
+			this.state.onlyActive = !this.state.onlyActive;
+			this.runSearch();
+		},
+
+		resetAll() {
+			this.seq++;
+			Object.assign(this.state, defaultState());
+			this.activeTagCounts = null;
+			this.showAllTags = false;
+			this.results = [];
+			this.shown = PAGE_SIZE;
+			this.searchTime = '';
+		},
+
+		showMore() {
+			this.shown += PAGE_SIZE;
+		},
+
+		async runSearch() {
+			const current = ++this.seq;
+			const s = this.state;
+			const query = s.query.trim();
+
+			if (!this.hasActiveSearch) {
+				this.results = [];
+				this.activeTagCounts = null;
+				this.shown = PAGE_SIZE;
+				this.searchTime = '';
+				return;
+			}
+
+			this.loading = true;
+			const start = performance.now();
+
+			try {
+				const client = await getClient();
+				if (!client) return;
+
+				const opts = { limit: 1000 };
+				if (s.selectedTags.length > 0) {
+					opts.filters = { tags: s.selectedTags.map((t) => [t]) };
+				}
+				const res = query ? await client.search(query, opts) : await client.list(opts);
+				if (current !== this.seq) return;
+
+				const hits = res.results;
+				const hasMetaFilters = s.minStars > 0 || s.onlyDemo || s.onlyActive;
+				const cutoff = s.onlyActive ? activeCutoffDate() : '';
+				const filtered = [];
+
+				for (let i = 0; i < hits.length; i++) {
+					const hit = hits[i];
+					const m = hit.meta ?? {};
+					if (s.minStars > 0 && (Number(m.stars) || 0) < s.minStars) continue;
+					if (s.onlyDemo && !m.demo) continue;
+					if (s.onlyActive && (!m.updated || m.updated < cutoff)) continue;
+					filtered.push(toCard(hit, query));
+				}
+
+				if (hasMetaFilters) {
+					const counts = {};
+					for (let i = 0; i < filtered.length; i++) {
+						const tags = filtered[i].tags;
+						for (let k = 0; k < tags.length; k++) {
+							counts[tags[k]] = (counts[tags[k]] ?? 0) + 1;
+						}
+					}
+					this.activeTagCounts = counts;
+				} else {
+					this.activeTagCounts = res.facets?.tags ?? {};
+				}
+
+				const mode = s.sortBy === 'relevance' && !query ? 'stars' : s.sortBy;
+				if (mode === 'stars') {
+					filtered.sort((a, b) => b.stars - a.stars || b.updated.localeCompare(a.updated));
+				} else if (mode === 'updated') {
+					filtered.sort((a, b) => b.updated.localeCompare(a.updated) || b.stars - a.stars);
+				}
+
+				this.results = filtered;
+				this.shown = PAGE_SIZE;
+				this.searchTime = formatDuration(performance.now() - start);
+			} finally {
+				if (current === this.seq) this.loading = false;
+			}
+		},
+
+		root: {
+			['@click']() {
+				if (!this.open) this.toggleOpen();
+			},
+			['@search-toggle.window']() {
+				this.toggleOpen();
+			},
+			['@keydown.slash.window.prevent']() {
+				this.toggleOpen();
+			},
+		},
+	};
+};
