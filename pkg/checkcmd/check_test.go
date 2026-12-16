@@ -140,3 +140,16 @@ func TestSourceURL(t *testing.T) {
 	c.Assert(u("go.ngs.io/hugo-primer-blog", "v1.0.0"), qt.Equals, "https://go.ngs.io/hugo-primer-blog")
 	c.Assert(u("github.com/user/theme", ""), qt.Equals, "https://github.com/user/theme")
 }
+
+func TestIsMostlyLatin(t *testing.T) {
+	c := qt.New(t)
+
+	c.Assert(isMostlyLatin("A simple, clean blog theme for Hugo."), qt.Equals, true)
+	c.Assert(isMostlyLatin("Un thème élégant et épuré pour Hugo"), qt.Equals, true)
+	c.Assert(isMostlyLatin("A minimal theme with i18n support for English and 中文."), qt.Equals, true)
+	c.Assert(isMostlyLatin(""), qt.Equals, true)
+	c.Assert(isMostlyLatin("一个简洁优雅的 Hugo 博客主题"), qt.Equals, false)
+	c.Assert(isMostlyLatin("一个简洁优雅的博客主题，支持暗黑模式和多语言。A clean blog theme."), qt.Equals, false)
+	c.Assert(isMostlyLatin("シンプルなHugoテーマ"), qt.Equals, false)
+	c.Assert(isMostlyLatin("Простая тема для Hugo"), qt.Equals, false)
+}

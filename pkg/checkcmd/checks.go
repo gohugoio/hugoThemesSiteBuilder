@@ -17,6 +17,7 @@ import (
 	"regexp"
 	"strings"
 	"time"
+	"unicode"
 
 	toml "github.com/pelletier/go-toml/v2"
 
@@ -45,7 +46,30 @@ func (c *Config) checkThemeToml(r *Report, m *client.Module) {
 		r.add(check, SeverityWarning, "missing recommended field(s): %s", strings.Join(missing, ", "))
 		return
 	}
+	if desc, ok := meta["description"].(string); ok && !isMostlyLatin(desc) {
+		r.add(check, SeverityError, "description must be in English: %q", desc)
+		return
+	}
 	r.add(check, SeverityOK, "found with name, description and license")
+}
+
+// isMostlyLatin reports whether s is written mostly in Latin script.
+// This is not language detection, but catches the common case of a
+// description written in e.g. Chinese, Japanese, Korean or Cyrillic.
+// A few non-Latin letters (e.g. "supports 中文") are allowed.
+func isMostlyLatin(s string) bool {
+	var latin, other int
+	for _, r := range s {
+		switch {
+		case unicode.Is(unicode.Latin, r):
+			latin++
+		case unicode.IsLetter(r):
+			other++
+		}
+	}
+	// CJK characters carry roughly a word each, so weigh them up
+	// against Latin letters (~5 per word).
+	return other*5 <= latin
 }
 
 var licenseFilenames = []string{
