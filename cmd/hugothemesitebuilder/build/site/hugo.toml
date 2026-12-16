@@ -6,9 +6,18 @@ title   = "Hugo Themes"
 _merge = "deep"
 
 [search]
-	# The main site uses Hugo's native search, and the files there are not reachable from this site.
-	# I will revisit this to setup theme search..
-	enable = false
+	_merge    = "none"
+	enable    = true
+	fragments = false
+	facets    = ["tags"]
+	[search.fields]
+		title       = 5
+		tags        = 3
+		description = 2
+		summary     = 1
+	[[search.includes]]
+		kind = "page"
+		path = "/themes/**"
 
 [taxonomies]
 	tag = "tags"
@@ -35,6 +44,9 @@ _merge = "deep"
 	[[module.mounts]]
 		source = "layouts"
 		target = "layouts"
+	[[module.mounts]]
+		source = "assets"
+		target = "assets"
 	[[module.mounts]]
 		source = "content"
 		target = "content"
