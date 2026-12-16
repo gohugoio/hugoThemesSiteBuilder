@@ -79,8 +79,17 @@ export const search = (Alpine, clientURL) => {
 		};
 	};
 
-	return {
+	const defaultState = () => ({
 		query: '',
+		selectedTags: [],
+		minStars: 0,
+		onlyDemo: false,
+		onlyActive: false,
+		sortBy: 'relevance',
+	});
+
+	return {
+		state: Alpine.$persist(defaultState()).using(sessionStorage).as('themes_search'),
 		open: false,
 		loading: false,
 		results: [],
@@ -89,14 +98,9 @@ export const search = (Alpine, clientURL) => {
 		totalIndexed: 0,
 		allTags: [],
 		activeTagCounts: null,
-		selectedTags: [],
 		showAllTags: false,
 		initialTagCount: INITIAL_TAG_COUNT,
 		starOptions: STAR_OPTIONS,
-		minStars: 0,
-		onlyDemo: false,
-		onlyActive: false,
-		sortBy: 'relevance',
 		seq: 0,
 
 		get visibleTags() {
@@ -105,7 +109,7 @@ export const search = (Alpine, clientURL) => {
 			if (this.showAllTags) return withCounts(this.allTags);
 			const top = this.allTags.slice(0, this.initialTagCount);
 			const topNames = new Set(top.map((t) => t.name));
-			const extraSelected = this.allTags.filter((t) => !topNames.has(t.name) && this.selectedTags.includes(t.name));
+			const extraSelected = this.allTags.filter((t) => !topNames.has(t.name) && this.state.selectedTags.includes(t.name));
 			return withCounts([...top, ...extraSelected]);
 		},
 
@@ -114,11 +118,12 @@ export const search = (Alpine, clientURL) => {
 		},
 
 		get hasActiveFilters() {
-			return this.selectedTags.length > 0 || this.minStars > 0 || this.onlyDemo || this.onlyActive;
+			const s = this.state;
+			return s.selectedTags.length > 0 || s.minStars > 0 || s.onlyDemo || s.onlyActive;
 		},
 
 		get hasActiveSearch() {
-			return Boolean(this.query.trim()) || this.hasActiveFilters;
+			return Boolean(this.state.query.trim()) || this.hasActiveFilters;
 		},
 
 		get statusText() {
@@ -129,8 +134,8 @@ export const search = (Alpine, clientURL) => {
 		init() {
 			Alpine.bind(this.$root, this.root);
 			return this.$nextTick(() => {
-				this.$watch('query', () => this.runSearch());
-				this.$watch('sortBy', () => this.runSearch());
+				this.$watch('state.query', () => this.runSearch());
+				this.$watch('state.sortBy', () => this.runSearch());
 			});
 		},
 
@@ -139,18 +144,13 @@ export const search = (Alpine, clientURL) => {
 				this.close();
 				return;
 			}
-			this.resetAll();
 			this.open = true;
 			this.prepare();
 			this.$nextTick(() => this.$refs.input?.focus());
 		},
 
 		close() {
-			if (!this.open) return;
 			this.open = false;
-			setTimeout(() => {
-				if (!this.open) this.resetAll();
-			}, 250);
 		},
 
 		async prepare() {
@@ -173,43 +173,38 @@ export const search = (Alpine, clientURL) => {
 		},
 
 		isTagSelected(name) {
-			return this.selectedTags.includes(name);
+			return this.state.selectedTags.includes(name);
 		},
 
 		toggleTag(name) {
-			if (this.selectedTags.includes(name)) {
-				this.selectedTags = this.selectedTags.filter((t) => t !== name);
+			if (this.state.selectedTags.includes(name)) {
+				this.state.selectedTags = this.state.selectedTags.filter((t) => t !== name);
 			} else {
-				this.selectedTags = [...this.selectedTags, name];
+				this.state.selectedTags = [...this.state.selectedTags, name];
 			}
 			this.runSearch();
 		},
 
 		setMinStars(val) {
-			this.minStars = val;
+			this.state.minStars = val;
 			this.runSearch();
 		},
 
 		toggleDemo() {
-			this.onlyDemo = !this.onlyDemo;
+			this.state.onlyDemo = !this.state.onlyDemo;
 			this.runSearch();
 		},
 
 		toggleActive() {
-			this.onlyActive = !this.onlyActive;
+			this.state.onlyActive = !this.state.onlyActive;
 			this.runSearch();
 		},
 
 		resetAll() {
 			this.seq++;
-			this.query = '';
-			this.selectedTags = [];
+			Object.assign(this.state, defaultState());
 			this.activeTagCounts = null;
 			this.showAllTags = false;
-			this.minStars = 0;
-			this.onlyDemo = false;
-			this.onlyActive = false;
-			this.sortBy = 'relevance';
 			this.results = [];
 			this.shown = PAGE_SIZE;
 			this.searchTime = '';
@@ -221,7 +216,8 @@ export const search = (Alpine, clientURL) => {
 
 		async runSearch() {
 			const current = ++this.seq;
-			const query = this.query.trim();
+			const s = this.state;
+			const query = s.query.trim();
 
 			if (!this.hasActiveSearch) {
 				this.results = [];
@@ -239,23 +235,23 @@ export const search = (Alpine, clientURL) => {
 				if (!client) return;
 
 				const opts = { limit: 1000 };
-				if (this.selectedTags.length > 0) {
-					opts.filters = { tags: this.selectedTags.map((t) => [t]) };
+				if (s.selectedTags.length > 0) {
+					opts.filters = { tags: s.selectedTags.map((t) => [t]) };
 				}
 				const res = query ? await client.search(query, opts) : await client.list(opts);
 				if (current !== this.seq) return;
 
 				const hits = res.results;
-				const hasMetaFilters = this.minStars > 0 || this.onlyDemo || this.onlyActive;
-				const cutoff = this.onlyActive ? activeCutoffDate() : '';
+				const hasMetaFilters = s.minStars > 0 || s.onlyDemo || s.onlyActive;
+				const cutoff = s.onlyActive ? activeCutoffDate() : '';
 				const filtered = [];
 
 				for (let i = 0; i < hits.length; i++) {
 					const hit = hits[i];
 					const m = hit.meta ?? {};
-					if (this.minStars > 0 && (Number(m.stars) || 0) < this.minStars) continue;
-					if (this.onlyDemo && !m.demo) continue;
-					if (this.onlyActive && (!m.updated || m.updated < cutoff)) continue;
+					if (s.minStars > 0 && (Number(m.stars) || 0) < s.minStars) continue;
+					if (s.onlyDemo && !m.demo) continue;
+					if (s.onlyActive && (!m.updated || m.updated < cutoff)) continue;
 					filtered.push(toCard(hit, query));
 				}
 
@@ -272,7 +268,7 @@ export const search = (Alpine, clientURL) => {
 					this.activeTagCounts = res.facets?.tags ?? {};
 				}
 
-				const mode = this.sortBy === 'relevance' && !query ? 'stars' : this.sortBy;
+				const mode = s.sortBy === 'relevance' && !query ? 'stars' : s.sortBy;
 				if (mode === 'stars') {
 					filtered.sort((a, b) => b.stars - a.stars || b.updated.localeCompare(a.updated));
 				} else if (mode === 'updated') {
