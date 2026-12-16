@@ -44,17 +44,8 @@ const PAGE_SIZE = 24;
 const INITIAL_TAG_COUNT = 12;
 
 export const search = (Alpine, clientURL) => {
-	const baseURL = clientURL ? clientURL.slice(0, clientURL.lastIndexOf('/') + 1) : '/_search/';
-
 	let clientPromise = null;
 	let indexMeta = null;
-	let allEntriesPromise = null;
-
-	const fetchJSON = async (path) => {
-		const res = await fetch(baseURL + path);
-		if (!res.ok) throw new Error(`search fetch ${path}: ${res.status}`);
-		return res.json();
-	};
 
 	const getClient = () => {
 		if (!clientPromise && clientURL) {
@@ -65,44 +56,6 @@ export const search = (Alpine, clientURL) => {
 			});
 		}
 		return clientPromise;
-	};
-
-	// Loads all theme records + meta once when browsing purely by meta filters (e.g. "500+ ★" with empty query).
-	const getAllEntries = async () => {
-		if (!allEntriesPromise) {
-			allEntriesPromise = (async () => {
-				await getClient();
-				if (!indexMeta) return [];
-
-				const loadAll = async (inline, buckets) => {
-					if (inline) return inline;
-					if (!buckets?.length) return [];
-					const parts = await Promise.all(buckets.map((f) => fetchJSON(f)));
-					return parts.flat();
-				};
-
-				const [records, metas] = await Promise.all([
-					loadAll(indexMeta.records, indexMeta.recordBuckets),
-					loadAll(indexMeta.meta, indexMeta.metaBuckets),
-				]);
-
-				const out = [];
-				for (let i = 0; i < records.length; i++) {
-					const [url] = indexMeta.pages[i] ?? [''];
-					const [, , title, snippet] = records[i];
-					out.push({
-						id: i,
-						url,
-						title,
-						snippet,
-						score: 1.0,
-						meta: metas[i] ?? null,
-					});
-				}
-				return out;
-			})();
-		}
-		return allEntriesPromise;
 	};
 
 	const toCard = (hit, query) => {
@@ -121,7 +74,7 @@ export const search = (Alpine, clientURL) => {
 			demo: m.demo || '',
 			updated,
 			updatedMonth: updated ? updated.slice(0, 7) : '',
-			tags: Array.isArray(m.tags) ? m.tags : [],
+			tags: hit.facets?.tags ?? [],
 			score: hit.score ?? 0,
 		};
 	};
@@ -135,6 +88,7 @@ export const search = (Alpine, clientURL) => {
 		searchTime: '',
 		totalIndexed: 0,
 		allTags: [],
+		activeTagCounts: null,
 		selectedTags: [],
 		showAllTags: false,
 		initialTagCount: INITIAL_TAG_COUNT,
@@ -146,11 +100,13 @@ export const search = (Alpine, clientURL) => {
 		seq: 0,
 
 		get visibleTags() {
-			if (this.showAllTags) return this.allTags;
+			const withCounts = (tags) =>
+				this.activeTagCounts ? tags.map((t) => ({ name: t.name, count: this.activeTagCounts[t.name] ?? 0 })) : tags;
+			if (this.showAllTags) return withCounts(this.allTags);
 			const top = this.allTags.slice(0, this.initialTagCount);
 			const topNames = new Set(top.map((t) => t.name));
 			const extraSelected = this.allTags.filter((t) => !topNames.has(t.name) && this.selectedTags.includes(t.name));
-			return [...top, ...extraSelected];
+			return withCounts([...top, ...extraSelected]);
 		},
 
 		get displayed() {
@@ -248,6 +204,7 @@ export const search = (Alpine, clientURL) => {
 			this.seq++;
 			this.query = '';
 			this.selectedTags = [];
+			this.activeTagCounts = null;
 			this.showAllTags = false;
 			this.minStars = 0;
 			this.onlyDemo = false;
@@ -268,6 +225,7 @@ export const search = (Alpine, clientURL) => {
 
 			if (!this.hasActiveSearch) {
 				this.results = [];
+				this.activeTagCounts = null;
 				this.shown = PAGE_SIZE;
 				this.searchTime = '';
 				return;
@@ -280,22 +238,15 @@ export const search = (Alpine, clientURL) => {
 				const client = await getClient();
 				if (!client) return;
 
-				let hits;
-				if (query || this.selectedTags.length > 0) {
-					const opts = { limit: 1000 };
-					if (this.selectedTags.length > 0) {
-						// Use the first tag in Hugo's native facet index, then intersect additional tags.
-						opts.filters = { tags: [this.selectedTags[0]] };
-					}
-					const res = await client.search(query, opts);
-					hits = res.results;
-				} else {
-					hits = await getAllEntries();
+				const opts = { limit: 1000 };
+				if (this.selectedTags.length > 0) {
+					opts.filters = { tags: this.selectedTags.map((t) => [t]) };
 				}
-
+				const res = query ? await client.search(query, opts) : await client.list(opts);
 				if (current !== this.seq) return;
 
-				const extraTags = this.selectedTags.slice(1);
+				const hits = res.results;
+				const hasMetaFilters = this.minStars > 0 || this.onlyDemo || this.onlyActive;
 				const cutoff = this.onlyActive ? activeCutoffDate() : '';
 				const filtered = [];
 
@@ -305,18 +256,20 @@ export const search = (Alpine, clientURL) => {
 					if (this.minStars > 0 && (Number(m.stars) || 0) < this.minStars) continue;
 					if (this.onlyDemo && !m.demo) continue;
 					if (this.onlyActive && (!m.updated || m.updated < cutoff)) continue;
-					if (extraTags.length) {
-						const htags = Array.isArray(m.tags) ? m.tags : [];
-						let ok = true;
-						for (let k = 0; k < extraTags.length; k++) {
-							if (!htags.includes(extraTags[k])) {
-								ok = false;
-								break;
-							}
-						}
-						if (!ok) continue;
-					}
 					filtered.push(toCard(hit, query));
+				}
+
+				if (hasMetaFilters) {
+					const counts = {};
+					for (let i = 0; i < filtered.length; i++) {
+						const tags = filtered[i].tags;
+						for (let k = 0; k < tags.length; k++) {
+							counts[tags[k]] = (counts[tags[k]] ?? 0) + 1;
+						}
+					}
+					this.activeTagCounts = counts;
+				} else {
+					this.activeTagCounts = res.facets?.tags ?? {};
 				}
 
 				const mode = this.sortBy === 'relevance' && !query ? 'stars' : this.sortBy;

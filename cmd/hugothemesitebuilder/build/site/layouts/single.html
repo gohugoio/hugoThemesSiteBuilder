@@ -1,24 +1,16 @@
 {{ define "hero" }}
 {{- with .SearchIndex -}}
-	{{ with .Meta }}
+	{{- with .Meta -}}
 		{{- $thumb := "" -}}
 		{{- with ($.Resources.ByType "image").GetMatch "*tn*" -}}
 			{{- $thumb = (.Resize "384x webp").RelPermalink -}}
 		{{- end -}}
-		{{- $stars := $.Params.githubInfo.stars | default 0 -}}
-		{{- $demo := $.Params.meta.demosite | default "" -}}
-		{{- $license := $.Params.meta.license | default "" -}}
-		{{- $tags := slice -}}
-		{{- range $.Params.tags -}}
-			{{- $tags = $tags | append (lower .) -}}
-		{{- end -}}
 		{{- .Set (dict
 			"thumb" $thumb
-			"stars" $stars
-			"demo" $demo
+			"stars" ($.Params.githubInfo.stars | default 0)
+			"demo" ($.Params.meta.demosite | default "")
 			"updated" ($.Lastmod.Format "2006-01-02")
-			"license" $license
-			"tags" $tags
+			"license" ($.Params.meta.license | default "")
 		)
 		-}}
 	{{- end -}}

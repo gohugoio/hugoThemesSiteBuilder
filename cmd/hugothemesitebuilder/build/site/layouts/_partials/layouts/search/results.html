@@ -102,10 +102,13 @@
 									<button
 										type="button"
 										@click="toggleTag(tag.name)"
-										class="cursor-pointer inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-xs font-medium transition-colors"
+										:disabled="tag.count === 0 && !isTagSelected(tag.name)"
+										class="inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-xs font-medium transition-colors"
 										:class="isTagSelected(tag.name)
-											? 'bg-blue-600 text-white'
-											: 'bg-gray-100 text-gray-700 hover:bg-gray-200 dark:bg-blue-900/70 dark:text-gray-200 dark:hover:bg-blue-800'">
+											? 'cursor-pointer bg-blue-600 text-white'
+											: tag.count === 0
+												? 'cursor-not-allowed opacity-40 bg-gray-100 text-gray-500 dark:bg-blue-900/40 dark:text-gray-400'
+												: 'cursor-pointer bg-gray-100 text-gray-700 hover:bg-gray-200 dark:bg-blue-900/70 dark:text-gray-200 dark:hover:bg-blue-800'">
 										<span x-text="tag.name"></span>
 										<span
 											class="text-[10px] opacity-75 tabular-nums"
@@ -226,5 +229,5 @@
 		</div>
 	</div>
 	{{/* Static safelist so Tailwind includes dynamic :class toggle states in hugo_stats.json */ -}}
-	<span class="hidden bg-blue-600 text-white border-blue-600 shadow-xs bg-gray-100 dark:bg-blue-900/70"></span>
+	<span class="hidden bg-blue-600 text-white border-blue-600 shadow-xs bg-gray-100 dark:bg-blue-900/70 cursor-not-allowed opacity-40 text-gray-500 dark:bg-blue-900/40 dark:text-gray-400"></span>
 </div>
