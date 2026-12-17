@@ -1,20 +1,4 @@
 {{ define "hero" }}
-{{- with .SearchIndex -}}
-	{{- with .Meta -}}
-		{{- $thumb := "" -}}
-		{{- with ($.Resources.ByType "image").GetMatch "*tn*" -}}
-			{{- $thumb = (.Resize "384x webp").RelPermalink -}}
-		{{- end -}}
-		{{- .Set (dict
-			"thumb" $thumb
-			"stars" ($.Params.githubInfo.stars | default 0)
-			"demo" ($.Params.meta.demosite | default "")
-			"updated" ($.Lastmod.Format "2006-01-02")
-			"license" ($.Params.meta.license | default "")
-		)
-		-}}
-	{{- end -}}
-{{- end -}}
 <div class="relative isolate overflow-hidden min-h-screen">
 	{{ template "prevnext-button" . }}
 	<div class="mx-auto max-w-7xl px-6 pt-10 lg:flex lg:px-8">
