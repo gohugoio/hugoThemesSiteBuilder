@@ -44,9 +44,9 @@ require (
 	github.com/Enerhim/enervoid-theme v0.0.0-20260929201941-0874dc7de584 // indirect
 	github.com/ExchangeRate-API/strange-case v0.0.0-20210304125749-3ea1d7d50bd0 // indirect
 	github.com/FarseaSH/hugo-theme-moments v0.0.0-20260726124550-40862b5c9a00 // indirect
-	github.com/Fastbyte01/KeepIt v0.0.0-20250627215237-472472446066 // indirect
+	github.com/Fastbyte01/KeepIt v0.0.0-20261217113809-1bf20b127488 // indirect
 	github.com/GDGToulouse/devfest-theme-hugo v0.0.0-20240603135139-fa7219ae75d6 // indirect
-	github.com/GrantBirki/dario v0.0.0-20261215201118-c4ee7cfad509 // indirect
+	github.com/GrantBirki/dario v0.0.0-20261217062105-07d021bc727f // indirect
 	github.com/HEIGE-PCloud/DoIt v1.0.2 // indirect
 	github.com/HugoBlox/hugo-blox-builder/modules/blox-tailwind v0.10.0 // indirect
 	github.com/HugoBlox/theme-documentation v0.0.0-20260527025439-54b904740784 // indirect
@@ -620,8 +620,8 @@ require (
 	github.com/yanlinlin82/simple-style v0.0.0-20240320081416-2b198a8c5f17 // indirect
 	github.com/yassi/hugo-theme-yassi v0.0.0-20260601022710-9cebceecfa54 // indirect
 	github.com/yezihack/kong-htop v1.5.2 // indirect
-	github.com/yihui/hugo-xmag v0.0.0-20260608152410-896b7a619423 // indirect
-	github.com/yihui/hugo-xmin v0.0.0-20260608152414-1744c800429d // indirect
+	github.com/yihui/hugo-xmag v0.0.0-20261217040351-b6addcd9d5e2 // indirect
+	github.com/yihui/hugo-xmin v0.0.0-20261217040351-965cab9b76d4 // indirect
 	github.com/yiming-m/scholar-lite v0.0.0-20250821231454-74520b6a4725 // indirect
 	github.com/yogirk/explore v0.0.0-20260406145934-40520938df0a // indirect
 	github.com/yoshiharuyamashita/blackburn v0.0.0-20220530060627-99cf136a06f3 // indirect
