@@ -242,6 +242,12 @@
         "ignoreConfig": true,
         "ignoreImports": true,
         "noMounts": true,
+        "path": "github.com/amyuki/hugo-theme-foliogrid"
+      },
+      {
+        "ignoreConfig": true,
+        "ignoreImports": true,
+        "noMounts": true,
         "path": "github.com/ananthb/jughead"
       },
       {
@@ -399,6 +405,12 @@
         "ignoreImports": true,
         "noMounts": true,
         "path": "github.com/bep/gallerydeluxe"
+      },
+      {
+        "ignoreConfig": true,
+        "ignoreImports": true,
+        "noMounts": true,
+        "path": "github.com/BerBai/inkstone"
       },
       {
         "ignoreConfig": true,
@@ -1148,6 +1160,12 @@
         "ignoreConfig": true,
         "ignoreImports": true,
         "noMounts": true,
+        "path": "github.com/FPGArtktic/hugo-theme-c64-boot"
+      },
+      {
+        "ignoreConfig": true,
+        "ignoreImports": true,
+        "noMounts": true,
         "path": "github.com/freaktopus/hugo-theme-freaky"
       },
       {
@@ -1383,6 +1401,12 @@
         "ignoreImports": true,
         "noMounts": true,
         "path": "github.com/heyeshuang/hugo-theme-tokiwa"
+      },
+      {
+        "ignoreConfig": true,
+        "ignoreImports": true,
+        "noMounts": true,
+        "path": "github.com/hollson/hugo-theme-dooz"
       },
       {
         "ignoreConfig": true,
@@ -1653,6 +1677,12 @@
         "ignoreImports": true,
         "noMounts": true,
         "path": "github.com/jakewies/hugo-theme-codex"
+      },
+      {
+        "ignoreConfig": true,
+        "ignoreImports": true,
+        "noMounts": true,
+        "path": "github.com/jamesejr/hugo-theme-condensate"
       },
       {
         "ignoreConfig": true,
@@ -2042,6 +2072,12 @@
         "ignoreConfig": true,
         "ignoreImports": true,
         "noMounts": true,
+        "path": "github.com/LittleWin8/pixel-blog-hugo"
+      },
+      {
+        "ignoreConfig": true,
+        "ignoreImports": true,
+        "noMounts": true,
         "path": "github.com/Livour/hugo-mana-theme"
       },
       {
@@ -2109,6 +2145,12 @@
         "ignoreImports": true,
         "noMounts": true,
         "path": "github.com/m03315/nomad-tech"
+      },
+      {
+        "ignoreConfig": true,
+        "ignoreImports": true,
+        "noMounts": true,
+        "path": "github.com/m0hss/Prestige"
       },
       {
         "ignoreConfig": true,
@@ -2210,6 +2252,12 @@
         "ignoreConfig": true,
         "ignoreImports": true,
         "noMounts": true,
+        "path": "github.com/mathscantor/hugo-theme-avid-reader"
+      },
+      {
+        "ignoreConfig": true,
+        "ignoreImports": true,
+        "noMounts": true,
         "path": "github.com/mathscantor/hugo-theme-kiyomi-portfolio"
       },
       {
@@ -2241,6 +2289,12 @@
         "ignoreImports": true,
         "noMounts": true,
         "path": "github.com/mavidser/hugo-rocinante"
+      },
+      {
+        "ignoreConfig": true,
+        "ignoreImports": true,
+        "noMounts": true,
+        "path": "github.com/maxfettinger/vitrine"
       },
       {
         "ignoreConfig": true,
@@ -2439,6 +2493,12 @@
         "ignoreImports": true,
         "noMounts": true,
         "path": "github.com/mrmierzejewski/hugo-theme-console"
+      },
+      {
+        "ignoreConfig": true,
+        "ignoreImports": true,
+        "noMounts": true,
+        "path": "github.com/mrizkimaulidan/lugas"
       },
       {
         "ignoreConfig": true,
@@ -3392,6 +3452,12 @@
         "ignoreConfig": true,
         "ignoreImports": true,
         "noMounts": true,
+        "path": "github.com/tvanicraath/hugo-theme-tkwa"
+      },
+      {
+        "ignoreConfig": true,
+        "ignoreImports": true,
+        "noMounts": true,
         "path": "github.com/tylerjlawson/port-hugo"
       },
       {
@@ -3969,6 +4035,12 @@
         "ignoreImports": true,
         "noMounts": true,
         "path": "github.com/anastasiiaxfr/soft-serve-fe-2"
+      },
+      {
+        "ignoreConfig": true,
+        "ignoreImports": true,
+        "noMounts": true,
+        "path": "github.com/hellofuji/retro-fusion"
       },
       {
         "ignoreConfig": true,
