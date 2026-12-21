@@ -53,6 +53,15 @@
     "html_url": "",
     "stargazers_count": 0
   },
+  "github.com/004822/hugo-book-club": {
+    "id": 1452694134,
+    "created_at": "2026-11-10T13:22:53Z",
+    "updated_at": "2026-11-10T14:43:33Z",
+    "name": "hugo-book-club",
+    "description": "Hugo book club theme",
+    "html_url": "https://github.com/004822/hugo-book-club",
+    "stargazers_count": 0
+  },
   "github.com/10mohi6/hugo-theme-simple-blog": {
     "id": 267472161,
     "created_at": "2020-05-28T02:15:40Z",
@@ -74,11 +83,11 @@
   "github.com/2-REC/hugo-myportfolio-theme": {
     "id": 148112554,
     "created_at": "2018-09-10T06:57:49Z",
-    "updated_at": "2026-07-24T10:58:55Z",
+    "updated_at": "2026-12-11T07:40:11Z",
     "name": "hugo-myportfolio-theme",
     "description": "Adaptation of the HUGO Creative Theme to support several portfolios.",
     "html_url": "https://github.com/2-REC/hugo-myportfolio-theme",
-    "stargazers_count": 16
+    "stargazers_count": 15
   },
   "github.com/22decembre/Berenice": {
     "id": 1029291933,
@@ -101,11 +110,11 @@
   "github.com/526avijitgupta/gokarna": {
     "id": 369759352,
     "created_at": "2021-05-22T08:45:30Z",
-    "updated_at": "2026-11-30T07:33:00Z",
+    "updated_at": "2026-12-11T01:36:03Z",
     "name": "gokarna-hugo",
     "description": "A minimal opinionated theme for Hugo",
     "html_url": "https://github.com/gokarna-theme/gokarna-hugo",
-    "stargazers_count": 548
+    "stargazers_count": 549
   },
   "github.com/64bitpandas/amethyst": {
     "id": 583773651,
@@ -119,11 +128,11 @@
   "github.com/7ma7X/HugoTeX": {
     "id": 268434902,
     "created_at": "2020-06-01T05:41:04Z",
-    "updated_at": "2026-11-04T05:38:37Z",
+    "updated_at": "2026-12-18T07:32:56Z",
     "name": "HugoTeX",
     "description": "LaTeX style hugo theme",
     "html_url": "https://github.com/hugotex-dev/HugoTeX",
-    "stargazers_count": 134
+    "stargazers_count": 133
   },
   "github.com/9zxu/evershibui": {
     "id": 1313445347,
@@ -133,6 +142,15 @@
     "description": "Hogo theme",
     "html_url": "https://github.com/9zxu/evershibui",
     "stargazers_count": 0
+  },
+  "github.com/A7med7x7/hugo-theme-afterword": {
+    "id": 1422655854,
+    "created_at": "2026-10-16T20:46:08Z",
+    "updated_at": "2026-12-20T19:15:09Z",
+    "name": "hugo-theme-afterword",
+    "description": "A reading-focused Hugo theme for personal essays and notes, built on Nightfall",
+    "html_url": "https://github.com/A7med7x7/hugo-theme-afterword",
+    "stargazers_count": 1
   },
   "github.com/ANSSI-FR/hackropole-hugo": {
     "id": 799834131,
@@ -155,11 +173,11 @@
   "github.com/AmazingRise/hugo-theme-diary": {
     "id": 220989613,
     "created_at": "2019-11-11T13:40:14Z",
-    "updated_at": "2026-12-07T08:08:31Z",
+    "updated_at": "2026-12-19T15:11:08Z",
     "name": "hugo-theme-diary",
     "description": "Moments piled up. A Hugo theme ported from SumiMakito/hexo-theme-Journal.",
     "html_url": "https://github.com/AmazingRise/hugo-theme-diary",
-    "stargazers_count": 670
+    "stargazers_count": 669
   },
   "github.com/AminZibayi/Corporio": {
     "id": 533509671,
@@ -197,6 +215,15 @@
     "html_url": "https://github.com/ArthurHeymans/hugo-emacs-theme",
     "stargazers_count": 24
   },
+  "github.com/BerBai/inkstone": {
+    "id": 1230354844,
+    "created_at": "2026-05-05T23:18:09Z",
+    "updated_at": "2026-12-20T15:44:30Z",
+    "name": "inkstone",
+    "description": "A minimal bilingual Hugo template for longreads. Opinionated about CJK typography, two-column whono-flavored layout, and 25 built-in shortcodes.",
+    "html_url": "https://github.com/BerBai/inkstone",
+    "stargazers_count": 7
+  },
   "github.com/Binary-Eater/hugo-theme-ghci": {
     "id": 443954166,
     "created_at": "2022-01-03T05:47:23Z",
@@ -227,11 +254,11 @@
   "github.com/CaiJimmy/hugo-theme-stack/v3": {
     "id": 289457038,
     "created_at": "2020-08-22T09:16:55Z",
-    "updated_at": "2026-12-09T00:11:04Z",
+    "updated_at": "2026-12-20T23:20:58Z",
     "name": "hugo-theme-stack",
     "description": "Card-style Hugo theme designed for bloggers",
     "html_url": "https://github.com/CaiJimmy/hugo-theme-stack",
-    "stargazers_count": 6491
+    "stargazers_count": 6487
   },
   "github.com/ChrisWiegman/kana-hugo-theme": {
     "id": 886741644,
@@ -254,11 +281,11 @@
   "github.com/D-Sketon/hugo-theme-reimu": {
     "id": 880291840,
     "created_at": "2024-10-29T13:17:44Z",
-    "updated_at": "2026-11-28T20:50:33Z",
+    "updated_at": "2026-12-14T13:23:11Z",
     "name": "hugo-theme-reimu",
     "description": "一款博丽灵梦风格的Hugo主题 | A Hakurei Reimu style Hugo theme. 💘Touhou💘",
     "html_url": "https://github.com/D-Sketon/hugo-theme-reimu",
-    "stargazers_count": 386
+    "stargazers_count": 387
   },
   "github.com/Daucloud/hugo-theme-void": {
     "id": 952920076,
@@ -268,6 +295,15 @@
     "description": "My hugo theme template",
     "html_url": "https://github.com/Daucloud/hugo-theme-void",
     "stargazers_count": 27
+  },
+  "github.com/DejavuMoe/hugo-theme-icy": {
+    "id": 1469743838,
+    "created_at": "2026-11-24T06:25:43Z",
+    "updated_at": "2026-12-17T14:40:34Z",
+    "name": "hugo-theme-icy",
+    "description": "A quiet, fast Hugo theme built on native HTML, CSS and JavaScript: bilingual docs, soft dark mode, view transitions, protected posts, galleries, live photos and audio/video players.",
+    "html_url": "https://github.com/DejavuMoe/hugo-theme-icy",
+    "stargazers_count": 47
   },
   "github.com/Dim0000/simple-frame": {
     "id": 1031261529,
@@ -308,11 +344,11 @@
   "github.com/EmielH/tale-hugo": {
     "id": 142682503,
     "created_at": "2018-07-28T14:12:03Z",
-    "updated_at": "2026-10-26T21:48:49Z",
+    "updated_at": "2026-12-20T18:23:52Z",
     "name": "tale-hugo",
     "description": "A port of the Tale theme for Hugo. Tale is a minimal theme curated for storytellers.",
     "html_url": "https://github.com/EmielH/tale-hugo",
-    "stargazers_count": 257
+    "stargazers_count": 258
   },
   "github.com/Enerhim/enervoid-theme": {
     "id": 1160172021,
@@ -332,19 +368,28 @@
     "html_url": "https://github.com/ExchangeRate-API/strange-case",
     "stargazers_count": 26
   },
+  "github.com/FPGArtktic/hugo-theme-c64-boot": {
+    "id": 1405937215,
+    "created_at": "2026-10-05T14:54:42Z",
+    "updated_at": "2026-10-05T17:11:03Z",
+    "name": "hugo-theme-c64-boot",
+    "description": "Hugo theme inspired c64",
+    "html_url": "https://github.com/FPGArtktic/hugo-theme-c64-boot",
+    "stargazers_count": 0
+  },
   "github.com/FarseaSH/hugo-theme-moments": {
     "id": 392914495,
     "created_at": "2021-08-05T05:30:33Z",
-    "updated_at": "2026-11-28T23:34:05Z",
+    "updated_at": "2026-12-17T11:13:31Z",
     "name": "hugo-theme-moments",
     "description": "A Hugo theme designed for micro-blogging. 专为动态发布设计的Hugo主题",
     "html_url": "https://github.com/FarseaSH/hugo-theme-moments",
-    "stargazers_count": 179
+    "stargazers_count": 178
   },
   "github.com/Fastbyte01/KeepIt": {
     "id": 168930851,
     "created_at": "2019-02-03T09:52:26Z",
-    "updated_at": "2026-11-18T07:48:11Z",
+    "updated_at": "2026-12-17T11:55:02Z",
     "name": "KeepIt",
     "description": "The most powerful minimal Hugo theme.",
     "html_url": "https://github.com/Fastbyte01/KeepIt",
@@ -371,20 +416,20 @@
   "github.com/HEIGE-PCloud/DoIt": {
     "id": 358233149,
     "created_at": "2021-04-15T11:24:30Z",
-    "updated_at": "2026-12-06T06:12:16Z",
+    "updated_at": "2026-12-16T22:01:01Z",
     "name": "DoIt",
     "description": "A clean, elegant and advanced blog theme for Hugo.",
     "html_url": "https://github.com/HEIGE-PCloud/DoIt",
-    "stargazers_count": 943
+    "stargazers_count": 949
   },
   "github.com/HugoBlox/hugo-blox-builder/modules/blox-tailwind": {
     "id": 57165232,
     "created_at": "2016-04-26T22:09:15Z",
-    "updated_at": "2026-12-08T20:17:10Z",
+    "updated_at": "2026-12-20T00:01:33Z",
     "name": "kit",
     "description": "🧱 Describe your site, AI builds it, you own it as Markdown. Snap together Tailwind blocks like Lego — landing pages, blogs, portfolios, docs \u0026 more. No AI slop. Free to deploy anywhere 👇",
     "html_url": "https://github.com/HugoBlox/kit",
-    "stargazers_count": 9818
+    "stargazers_count": 9826
   },
   "github.com/HugoBlox/theme-documentation": {
     "id": 285673003,
@@ -488,16 +533,25 @@
   "github.com/Lednerb/bilberry-hugo-theme/v4": {
     "id": 108488686,
     "created_at": "2017-10-27T02:20:38Z",
-    "updated_at": "2026-11-25T11:46:16Z",
+    "updated_at": "2026-12-15T21:02:03Z",
     "name": "bilberry-hugo-theme",
     "description": "Premium theme for the hugo site builder. DEMO:",
     "html_url": "https://github.com/Lednerb/bilberry-hugo-theme",
-    "stargazers_count": 389
+    "stargazers_count": 390
+  },
+  "github.com/LittleWin8/pixel-blog-hugo": {
+    "id": 1377032297,
+    "created_at": "2026-09-19T10:39:38Z",
+    "updated_at": "2026-10-02T10:28:42Z",
+    "name": "pixel-blog-hugo",
+    "description": "像素复古（pixel / 8-bit）Hugo 博客主题：明暗双主题、项目展示、站内搜索、i18n",
+    "html_url": "https://github.com/LittleWin8/pixel-blog-hugo",
+    "stargazers_count": 2
   },
   "github.com/Livour/hugo-mana-theme": {
     "id": 1117501775,
     "created_at": "2025-12-16T12:00:55Z",
-    "updated_at": "2026-11-18T12:39:48Z",
+    "updated_at": "2026-12-14T13:00:42Z",
     "name": "hugo-mana-theme",
     "description": "Futuristic hugo theme featuring clean aesthetics, modern functionality and responsive design.",
     "html_url": "https://github.com/Livour/hugo-mana-theme",
@@ -551,38 +605,38 @@
   "github.com/Mariatta/hugo-theme-popular": {
     "id": 1291435543,
     "created_at": "2026-07-06T19:54:48Z",
-    "updated_at": "2026-12-07T17:47:56Z",
+    "updated_at": "2026-12-15T12:06:37Z",
     "name": "hugo-theme-popular",
     "description": "Popular: a warm, community-first Hugo theme for meetups, clubs and fan communities. Named after the Darren Hayes song.",
     "html_url": "https://github.com/Mariatta/hugo-theme-popular",
-    "stargazers_count": 3
+    "stargazers_count": 4
   },
   "github.com/Masellum/hugo-theme-nostyleplease": {
     "id": 529136909,
     "created_at": "2022-08-26T06:09:41Z",
-    "updated_at": "2026-12-07T14:23:51Z",
+    "updated_at": "2026-12-17T11:14:13Z",
     "name": "hugo-theme-nostyleplease",
     "description": "a (nearly) no-CSS, fast, minimalist Hugo theme ported from riggraz/no-style-please.",
     "html_url": "https://github.com/hanwenguo/hugo-theme-nostyleplease",
-    "stargazers_count": 406
+    "stargazers_count": 404
   },
   "github.com/McShelby/hugo-theme-relearn": {
     "id": 295128524,
     "created_at": "2020-09-13T10:34:08Z",
-    "updated_at": "2026-12-08T16:08:16Z",
+    "updated_at": "2026-12-20T13:06:11Z",
     "name": "hugo-theme-relearn",
     "description": "Relearn the joy of building websites with Hugo",
     "html_url": "https://github.com/McShelby/hugo-theme-relearn",
-    "stargazers_count": 611
+    "stargazers_count": 614
   },
   "github.com/MeiK2333/github-style": {
     "id": 216473473,
     "created_at": "2019-10-21T03:53:00Z",
-    "updated_at": "2026-12-02T16:18:19Z",
+    "updated_at": "2026-12-17T11:13:38Z",
     "name": "github-style",
     "description": "",
     "html_url": "https://github.com/MeiK2333/github-style",
-    "stargazers_count": 751
+    "stargazers_count": 749
   },
   "github.com/MichaelSchaecher/simple-dark": {
     "id": 1031260405,
@@ -614,7 +668,7 @@
   "github.com/NormandErwan/Blogpaper": {
     "id": 219223151,
     "created_at": "2019-11-02T22:42:52Z",
-    "updated_at": "2026-10-18T18:25:07Z",
+    "updated_at": "2026-12-20T20:01:03Z",
     "name": "Blogpaper",
     "description": "A graphical newspaper like blog theme for Hugo.",
     "html_url": "https://github.com/NormandErwan/Blogpaper",
@@ -686,11 +740,11 @@
   "github.com/RustyDaemon/rusty-poison": {
     "id": 933351190,
     "created_at": "2025-02-15T18:42:46Z",
-    "updated_at": "2026-11-30T23:56:36Z",
+    "updated_at": "2026-12-21T00:18:39Z",
     "name": "rusty-poison",
     "description": "Clean, professional, minimalistic theme for Hugo",
     "html_url": "https://github.com/RustyDaemon/rusty-poison",
-    "stargazers_count": 2
+    "stargazers_count": 1
   },
   "github.com/SAGGameDeveloper/hugo-minimalist-spa": {
     "id": 148911671,
@@ -700,6 +754,15 @@
     "description": "A minimalist single page application theme for Hugo",
     "html_url": "https://github.com/sergioabreu-g/hugo-minimalist-spa",
     "stargazers_count": 3
+  },
+  "github.com/ShortArrow/hugo-theme-bestiary": {
+    "id": 1445834665,
+    "created_at": "2026-11-04T15:21:30Z",
+    "updated_at": "2026-11-09T11:00:20Z",
+    "name": "hugo-theme-bestiary",
+    "description": "A Hugo theme for field guides to imaginary creatures",
+    "html_url": "https://github.com/ShortArrow/hugo-theme-bestiary",
+    "stargazers_count": 0
   },
   "github.com/Somrat37/somrat": {
     "id": 236543601,
@@ -713,11 +776,11 @@
   "github.com/Sped0n/bridget/v2": {
     "id": 611507123,
     "created_at": "2023-03-09T00:50:56Z",
-    "updated_at": "2026-12-06T11:57:32Z",
+    "updated_at": "2026-12-15T16:35:14Z",
     "name": "bridget",
     "description": "Bridget is a minimal Hugo theme for photographers/visual artists, powered by SolidJS.",
     "html_url": "https://github.com/Sped0n/bridget",
-    "stargazers_count": 207
+    "stargazers_count": 208
   },
   "github.com/StaticMania/portio-hugo": {
     "id": 290140349,
@@ -785,16 +848,16 @@
   "github.com/Vimux/Binario": {
     "id": 131256286,
     "created_at": "2018-04-27T06:39:54Z",
-    "updated_at": "2026-11-04T18:22:38Z",
+    "updated_at": "2026-12-19T23:20:31Z",
     "name": "Binario",
     "description": "Responsive card-based \u0026 code-light Hugo theme",
     "html_url": "https://github.com/Vimux/Binario",
-    "stargazers_count": 117
+    "stargazers_count": 116
   },
   "github.com/Vimux/mainroad": {
     "id": 76561407,
     "created_at": "2016-12-15T13:21:09Z",
-    "updated_at": "2026-12-04T15:32:18Z",
+    "updated_at": "2026-12-18T21:05:41Z",
     "name": "Mainroad",
     "description": "Responsive, simple, clean and content-focused Hugo theme based on the MH Magazine lite WordPress theme",
     "html_url": "https://github.com/Vimux/Mainroad",
@@ -803,11 +866,11 @@
   "github.com/WingLim/hugo-tania": {
     "id": 316264307,
     "created_at": "2020-11-26T15:06:12Z",
-    "updated_at": "2026-10-26T21:48:10Z",
+    "updated_at": "2026-12-11T09:46:02Z",
     "name": "hugo-tania",
     "description": "A simple theme for bloggers.",
     "html_url": "https://github.com/WingLim/hugo-tania",
-    "stargazers_count": 229
+    "stargazers_count": 228
   },
   "github.com/Wivik/am-writing-hugo-theme": {
     "id": 726406835,
@@ -848,11 +911,11 @@
   "github.com/Yukuro/hugo-theme-shell": {
     "id": 386575752,
     "created_at": "2021-07-16T09:05:19Z",
-    "updated_at": "2026-11-19T22:16:51Z",
+    "updated_at": "2026-12-14T00:17:55Z",
     "name": "hugo-theme-shell",
     "description": "Hugo Shell theme : Terminal-like theme with selectable color schemes.",
     "html_url": "https://github.com/Yukuro/hugo-theme-shell",
-    "stargazers_count": 330
+    "stargazers_count": 329
   },
   "github.com/aanupam23/hugo-sugoi": {
     "id": 248929788,
@@ -884,20 +947,20 @@
   "github.com/adityatelange/hugo-PaperMod": {
     "id": 281297416,
     "created_at": "2020-07-21T04:45:10Z",
-    "updated_at": "2026-12-08T22:48:47Z",
+    "updated_at": "2026-12-19T23:46:15Z",
     "name": "hugo-PaperMod",
     "description": " A fast, clean, responsive Hugo theme.",
     "html_url": "https://github.com/adityatelange/hugo-PaperMod",
-    "stargazers_count": 14081
+    "stargazers_count": 14096
   },
   "github.com/adityatelange/hugo-index": {
     "id": 625463549,
     "created_at": "2023-04-09T07:22:09Z",
-    "updated_at": "2026-03-14T01:49:19Z",
+    "updated_at": "2026-12-17T11:13:47Z",
     "name": "hugo-index",
     "description": "Index is a hugo theme inspired by @GTFOBins",
     "html_url": "https://github.com/adityatelange/hugo-index",
-    "stargazers_count": 31
+    "stargazers_count": 30
   },
   "github.com/aerohub/hugo-faq-theme": {
     "id": 68856818,
@@ -911,11 +974,11 @@
   "github.com/aerohub/hugo-identity-theme": {
     "id": 55162650,
     "created_at": "2016-03-31T15:43:08Z",
-    "updated_at": "2026-05-21T02:22:09Z",
+    "updated_at": "2026-12-16T22:04:06Z",
     "name": "hugo-identity-theme",
     "description": "Little profile/card-style template for Hugo. Based on Identity by HTML5 UP.",
     "html_url": "https://github.com/aerohub/hugo-identity-theme",
-    "stargazers_count": 92
+    "stargazers_count": 91
   },
   "github.com/aerohub/hugo-orbit-theme": {
     "id": 69219857,
@@ -929,11 +992,11 @@
   "github.com/aerohub/hugrid": {
     "id": 65926114,
     "created_at": "2016-08-17T16:59:32Z",
-    "updated_at": "2026-10-31T21:42:52Z",
+    "updated_at": "2026-12-16T23:26:43Z",
     "name": "hugrid",
     "description": "Hugrid (Hugo+grid) is a simple grid theme for Hugo. It's a kind of boilerplate to perform anyone or anything quickly. Portfolio, collection, bookmarks, contacts and so on.",
     "html_url": "https://github.com/aerohub/hugrid",
-    "stargazers_count": 171
+    "stargazers_count": 170
   },
   "github.com/airinghost/hugo-theme-icarus-lite": {
     "id": 417561632,
@@ -956,11 +1019,11 @@
   "github.com/akopdev/hugo-theme-chicago7": {
     "id": 1023217204,
     "created_at": "2025-07-20T19:13:18Z",
-    "updated_at": "2026-10-28T22:29:59Z",
+    "updated_at": "2026-12-14T04:21:33Z",
     "name": "hugo-theme-chicago7",
     "description": "A minimal, retro-inspired Hugo theme with an Apple System 7 aesthetic and zero JS",
     "html_url": "https://github.com/akopdev/hugo-theme-chicago7",
-    "stargazers_count": 42
+    "stargazers_count": 43
   },
   "github.com/alanorth/hugo-theme-bootstrap4-blog": {
     "id": 66769421,
@@ -974,11 +1037,11 @@
   "github.com/alex-shpak/hugo-book": {
     "id": 147530276,
     "created_at": "2018-09-05T14:21:31Z",
-    "updated_at": "2026-12-05T12:24:46Z",
+    "updated_at": "2026-12-20T12:33:50Z",
     "name": "hugo-book",
     "description": "Hugo documentation theme as simple as plain book",
     "html_url": "https://github.com/alex-shpak/hugo-book",
-    "stargazers_count": 4116
+    "stargazers_count": 4122
   },
   "github.com/alexandrevicenzi/soho": {
     "id": 239386232,
@@ -1023,6 +1086,15 @@
     "name": "almanac",
     "description": "A minimal, content-rich personal hub Hugo theme — magazine-style hero, mixed feed, books / movies / projects shelves, friend links, search and dark mode.",
     "html_url": "https://github.com/Amigoer/almanac",
+    "stargazers_count": 0
+  },
+  "github.com/amyuki/hugo-theme-foliogrid": {
+    "id": 1474372053,
+    "created_at": "2026-11-27T11:52:31Z",
+    "updated_at": "2026-12-17T14:26:46Z",
+    "name": "hugo-theme-foliogrid",
+    "description": "A clean, minimalist magazine and editorial theme for Hugo. Built with a structured multi-column grid layout, crisp typography, and dedicated Featured and Trending sections for news, blogs, and long-form content.",
+    "html_url": "https://github.com/amyuki/hugo-theme-foliogrid",
     "stargazers_count": 0
   },
   "github.com/ananthb/jughead": {
@@ -1100,20 +1172,20 @@
   "github.com/apvarun/blist-hugo-theme": {
     "id": 386273576,
     "created_at": "2021-07-15T11:59:59Z",
-    "updated_at": "2026-12-08T20:38:42Z",
+    "updated_at": "2026-12-11T07:37:54Z",
     "name": "blist-hugo-theme",
     "description": "Blist is a clean and fast blog theme for your Hugo site.",
     "html_url": "https://github.com/apvarun/blist-hugo-theme",
-    "stargazers_count": 363
+    "stargazers_count": 362
   },
   "github.com/apvarun/digital-garden-hugo-theme": {
     "id": 439232849,
     "created_at": "2021-12-17T06:26:49Z",
-    "updated_at": "2026-10-16T20:19:37Z",
+    "updated_at": "2026-12-18T06:45:03Z",
     "name": "digital-garden-hugo-theme",
     "description": "Build your own personal Digital Garden effortlessly with this Hugo theme",
     "html_url": "https://github.com/apvarun/digital-garden-hugo-theme",
-    "stargazers_count": 299
+    "stargazers_count": 300
   },
   "github.com/apvarun/showcase-hugo-theme": {
     "id": 269150503,
@@ -1145,20 +1217,20 @@
   "github.com/athul/archie": {
     "id": 253427252,
     "created_at": "2020-04-06T07:35:38Z",
-    "updated_at": "2026-12-02T00:10:50Z",
+    "updated_at": "2026-12-20T16:09:27Z",
     "name": "archie",
     "description": "A minimal Hugo Theme",
     "html_url": "https://github.com/athul/archie",
-    "stargazers_count": 1439
+    "stargazers_count": 1444
   },
   "github.com/austingebauer/devise": {
     "id": 193039721,
     "created_at": "2019-06-21T05:59:52Z",
-    "updated_at": "2026-09-04T08:53:12Z",
+    "updated_at": "2026-12-17T11:13:57Z",
     "name": "devise",
     "description": "A fast, minimal, responsive Hugo theme for blogs.",
     "html_url": "https://github.com/austingebauer/devise",
-    "stargazers_count": 123
+    "stargazers_count": 122
   },
   "github.com/azmelanar/hugo-theme-pixyll": {
     "id": 26679163,
@@ -1214,6 +1286,15 @@
     "html_url": "https://github.com/barklan/hugo-dead-simple",
     "stargazers_count": 97
   },
+  "github.com/basteez/hugo-theme-stage": {
+    "id": 1456959711,
+    "created_at": "2026-11-13T18:30:00Z",
+    "updated_at": "2026-11-21T11:48:46Z",
+    "name": "hugo-theme-stage",
+    "description": "A loud red, black and white Hugo blog theme inspired by the UI of Persona 5. Accessible, works without JavaScript.",
+    "html_url": "https://github.com/basteez/hugo-theme-stage",
+    "stargazers_count": 3
+  },
   "github.com/bect/kopi": {
     "id": 1174550861,
     "created_at": "2026-03-06T15:15:13Z",
@@ -1226,11 +1307,11 @@
   "github.com/bep/docuapi/v3": {
     "id": 71171466,
     "created_at": "2016-10-17T19:02:31Z",
-    "updated_at": "2026-12-02T03:07:06Z",
+    "updated_at": "2026-12-16T14:19:59Z",
     "name": "docuapi",
     "description": "Beautiful multilingual API documentation theme for Hugo",
     "html_url": "https://github.com/bep/docuapi",
-    "stargazers_count": 785
+    "stargazers_count": 784
   },
   "github.com/bep/galleriesdeluxe": {
     "id": 661359382,
@@ -1253,11 +1334,11 @@
   "github.com/bin16/hugo-theme-island": {
     "id": 908627894,
     "created_at": "2024-12-26T14:43:46Z",
-    "updated_at": "2026-07-27T03:39:49Z",
+    "updated_at": "2026-12-13T09:27:34Z",
     "name": "hugo-theme-island",
     "description": "Yet another hugo theme, based on Tailwind CSS 4.0, work in progress.",
     "html_url": "https://github.com/bin16/hugo-theme-island",
-    "stargazers_count": 7
+    "stargazers_count": 8
   },
   "github.com/binbinsh/hugo-trainsh": {
     "id": 1085573955,
@@ -1271,20 +1352,20 @@
   "github.com/binokochumolvarghese/lightbi-hugo": {
     "id": 297092939,
     "created_at": "2020-09-20T14:23:17Z",
-    "updated_at": "2026-12-03T17:05:25Z",
+    "updated_at": "2026-12-20T12:18:17Z",
     "name": "lightbi-hugo",
     "description": "Lightbi is a clean, content-first Hugo theme designed for readability and performance, with profile and blog homepage modes, responsive layouts, and light and dark mode support.",
     "html_url": "https://github.com/binokochumolvarghese/lightbi-hugo",
-    "stargazers_count": 140
+    "stargazers_count": 141
   },
   "github.com/bjacquemet/personal-web": {
     "id": 172538739,
     "created_at": "2019-02-25T16:08:01Z",
-    "updated_at": "2026-10-15T13:04:07Z",
+    "updated_at": "2026-12-19T17:15:49Z",
     "name": "personal-web",
     "description": "Hugo Template for Freelancer Portfolio and Blog",
     "html_url": "https://github.com/bjacquemet/personal-web",
-    "stargazers_count": 146
+    "stargazers_count": 147
   },
   "github.com/blankoworld/hugo_theme_adam_eve": {
     "id": 95039171,
@@ -1294,6 +1375,15 @@
     "description": "Adam \u0026 Eve theme for Hugo",
     "html_url": "https://github.com/blankoworld/hugo_theme_adam_eve",
     "stargazers_count": 18
+  },
+  "github.com/boreasward/Inkwell": {
+    "id": 1456040475,
+    "created_at": "2026-11-13T01:57:29Z",
+    "updated_at": "2026-11-13T07:13:12Z",
+    "name": "Inkwell",
+    "description": "a Hugo theme",
+    "html_url": "https://github.com/boreasward/Inkwell",
+    "stargazers_count": 0
   },
   "github.com/bowman2001/perplex": {
     "id": 489646455,
@@ -1340,6 +1430,15 @@
     "html_url": "https://github.com/bul-ikana/hugo-cards",
     "stargazers_count": 88
   },
+  "github.com/byanthny/yugo": {
+    "id": 603841160,
+    "created_at": "2023-02-19T18:13:27Z",
+    "updated_at": "2026-10-31T02:10:09Z",
+    "name": "yugo",
+    "description": "your go to basic hugo theme",
+    "html_url": "https://github.com/byanthny/yugo",
+    "stargazers_count": 2
+  },
   "github.com/calintat/minimal": {
     "id": 96643512,
     "created_at": "2017-07-08T20:50:31Z",
@@ -1379,11 +1478,11 @@
   "github.com/caressofsteel/hugo-story": {
     "id": 276523185,
     "created_at": "2020-07-02T01:52:50Z",
-    "updated_at": "2026-10-09T17:42:15Z",
+    "updated_at": "2026-12-10T01:23:07Z",
     "name": "hugo-story",
     "description": "A (modular, highly tweakable) responsive one-page Hugo template.",
     "html_url": "https://github.com/caressofsteel/hugo-story",
-    "stargazers_count": 260
+    "stargazers_count": 261
   },
   "github.com/carlosplanchon/hugo-theme-swiss-operator": {
     "id": 1163773737,
@@ -1487,11 +1586,11 @@
   "github.com/chipzoller/hugo-clarity": {
     "id": 256256206,
     "created_at": "2020-04-16T15:31:58Z",
-    "updated_at": "2026-11-21T00:07:05Z",
+    "updated_at": "2026-12-19T23:51:06Z",
     "name": "hugo-clarity",
     "description": "A theme for Hugo based on VMware Clarity",
     "html_url": "https://github.com/chipzoller/hugo-clarity",
-    "stargazers_count": 652
+    "stargazers_count": 653
   },
   "github.com/chollinger93/ink-free": {
     "id": 270338664,
@@ -1532,11 +1631,11 @@
   "github.com/clente/hugo-bearcub": {
     "id": 596196165,
     "created_at": "2023-02-01T17:08:46Z",
-    "updated_at": "2026-12-03T18:27:15Z",
+    "updated_at": "2026-12-20T23:48:17Z",
     "name": "hugo-bearcub",
     "description": "🐻 A lightweight Hugo theme based on Bear Blog and Hugo Bear Blog",
     "html_url": "https://github.com/clente/hugo-bearcub",
-    "stargazers_count": 327
+    "stargazers_count": 331
   },
   "github.com/cloudwithchris/hugo-creator": {
     "id": 452811529,
@@ -1559,11 +1658,11 @@
   "github.com/cntrump/hugo-notepadium": {
     "id": 223706845,
     "created_at": "2019-11-24T07:16:14Z",
-    "updated_at": "2026-11-23T14:53:34Z",
+    "updated_at": "2026-12-09T10:03:41Z",
     "name": "hugo-notepadium",
     "description": "a fast gohugo theme, 100% JavaScript-free.",
     "html_url": "https://github.com/cntrump/hugo-notepadium",
-    "stargazers_count": 343
+    "stargazers_count": 344
   },
   "github.com/coderzh/hugo-pacman-theme": {
     "id": 54326901,
@@ -1577,20 +1676,20 @@
   "github.com/codesign2020/blank-magazine": {
     "id": 1355719948,
     "created_at": "2026-09-03T08:38:01Z",
-    "updated_at": "2026-11-16T07:03:52Z",
+    "updated_at": "2026-12-20T15:54:39Z",
     "name": "blank-magazine",
     "description": "",
     "html_url": "https://github.com/codesign2020/blank-magazine",
-    "stargazers_count": 10
+    "stargazers_count": 12
   },
   "github.com/colinwilson/lotusdocs": {
     "id": 556089040,
     "created_at": "2022-10-23T03:00:45Z",
-    "updated_at": "2026-12-08T20:30:43Z",
+    "updated_at": "2026-12-20T11:38:13Z",
     "name": "lotusdocs",
     "description": "📖 A free, lightweight, modern documentation theme for Hugo",
     "html_url": "https://github.com/colinwilson/lotusdocs",
-    "stargazers_count": 698
+    "stargazers_count": 701
   },
   "github.com/colorchestra/smol": {
     "id": 266912351,
@@ -1600,6 +1699,24 @@
     "description": "A minimal, monospaced blogging theme for Hugo that respects your privacy and is easy on your bandwidth.",
     "html_url": "https://github.com/colorchestra/smol",
     "stargazers_count": 293
+  },
+  "github.com/conanzhangtech/mksite": {
+    "id": 1459604904,
+    "created_at": "2026-11-16T05:56:14Z",
+    "updated_at": "2026-11-16T05:56:26Z",
+    "name": "mksite",
+    "description": "A free Hugo theme for portfolios, research papers with a PDF reader, product pages and documentation.",
+    "html_url": "https://github.com/conanzhangtech/mksite",
+    "stargazers_count": 0
+  },
+  "github.com/coolapso/hugo-theme-dockleaf": {
+    "id": 1441157650,
+    "created_at": "2026-10-31T18:45:54Z",
+    "updated_at": "2026-11-07T14:40:53Z",
+    "name": "hugo-theme-dockleaf",
+    "description": "A lightweight, dark Hugo documentation theme with built-in search, nested navigation, and no frontend build dependencies.",
+    "html_url": "https://github.com/coolapso/hugo-theme-dockleaf",
+    "stargazers_count": 0
   },
   "github.com/coolapso/hugo-theme-hello-4s3ti": {
     "id": 492198943,
@@ -1613,11 +1730,11 @@
   "github.com/coolapso/hugo-theme-terminalcv": {
     "id": 495062258,
     "created_at": "2022-05-22T13:05:35Z",
-    "updated_at": "2026-12-06T01:57:18Z",
+    "updated_at": "2026-12-20T22:04:25Z",
     "name": "hugo-theme-terminalcv",
     "description": "An easy to setup and (almost) fully customizable command line style CV theme for HUGO",
     "html_url": "https://github.com/coolapso/hugo-theme-terminalcv",
-    "stargazers_count": 221
+    "stargazers_count": 219
   },
   "github.com/cowboysmall-tools/hugo-business-frontpage-theme": {
     "id": 219859115,
@@ -1636,6 +1753,15 @@
     "description": "A free resume/CV template made for software developers.",
     "html_url": "https://github.com/cowboysmall-tools/hugo-devresume-theme",
     "stargazers_count": 272
+  },
+  "github.com/cpalau/chirpy-hugo": {
+    "id": 1438603913,
+    "created_at": "2026-10-29T15:25:21Z",
+    "updated_at": "2026-11-11T19:29:31Z",
+    "name": "chirpy-hugo",
+    "description": "Chirpy for Hugo — same theme, same pixels. A verifiable port of the Jekyll original: 47/47 pages and 84/84 viewport/theme screenshots identical, upstream-syncable, MIT.",
+    "html_url": "https://github.com/cpalau/chirpy-hugo",
+    "stargazers_count": 0
   },
   "github.com/cristianmarint/sicily-hugo-theme": {
     "id": 302672989,
@@ -1676,20 +1802,20 @@
   "github.com/cx48/LucentLink-Hugo": {
     "id": 974979022,
     "created_at": "2025-04-29T15:37:25Z",
-    "updated_at": "2026-12-01T18:36:11Z",
+    "updated_at": "2026-12-17T20:38:11Z",
     "name": "LucentLink-Hugo",
     "description": "A clean, customizable, and responsive Linktree-style landing page built using HTML, Tailwind CSS, and Font Awesome. Powered By Hugo.",
     "html_url": "https://github.com/cx48/LucentLink-Hugo",
-    "stargazers_count": 63
+    "stargazers_count": 64
   },
   "github.com/cx48/NightFolio": {
     "id": 976568854,
     "created_at": "2025-05-02T10:48:17Z",
-    "updated_at": "2026-08-02T13:53:38Z",
+    "updated_at": "2026-12-14T11:25:18Z",
     "name": "NightFolio",
     "description": "A lightweight theme designed for showcasing professional resume. Powered By Hugo.",
     "html_url": "https://github.com/cx48/NightFolio",
-    "stargazers_count": 13
+    "stargazers_count": 14
   },
   "github.com/cyevgeniy/monday-theme": {
     "id": 440619649,
@@ -1739,11 +1865,11 @@
   "github.com/danapixels/digio-theme": {
     "id": 1055330013,
     "created_at": "2025-09-12T05:42:42Z",
-    "updated_at": "2026-12-05T10:01:34Z",
+    "updated_at": "2026-12-18T00:10:05Z",
     "name": "digio-theme",
     "description": "A pixel, ASCII, and retro Hugo theme.",
     "html_url": "https://github.com/danapixels/digio-theme",
-    "stargazers_count": 75
+    "stargazers_count": 79
   },
   "github.com/danielkvist/hugo-piercer-theme": {
     "id": 177417851,
@@ -1811,11 +1937,11 @@
   "github.com/davidhampgonsalves/hugo-black-and-light-theme": {
     "id": 78483943,
     "created_at": "2017-01-10T01:03:05Z",
-    "updated_at": "2026-10-25T11:23:12Z",
+    "updated_at": "2026-12-14T22:37:11Z",
     "name": "hugo-black-and-light-theme",
     "description": "A High contrast, text oriented, performant and Javascript-free theme for Hugo.",
     "html_url": "https://github.com/davidhampgonsalves/hugo-black-and-light-theme",
-    "stargazers_count": 199
+    "stargazers_count": 197
   },
   "github.com/dchucks/agnes-hugo-theme": {
     "id": 679232978,
@@ -1847,11 +1973,11 @@
   "github.com/delphij/chaos-theme": {
     "id": 1079083469,
     "created_at": "2025-10-19T03:59:42Z",
-    "updated_at": "2026-11-25T02:09:36Z",
+    "updated_at": "2026-12-10T03:14:48Z",
     "name": "chaos-theme",
     "description": "A minimalist Hugo theme designed for clarity, performance, and excellent Chinese typography support.",
     "html_url": "https://github.com/delphij/chaos-theme",
-    "stargazers_count": 8
+    "stargazers_count": 9
   },
   "github.com/demius782/demius": {
     "id": 1099060419,
@@ -1883,11 +2009,11 @@
   "github.com/devcows/hugo-universal-theme": {
     "id": 61122259,
     "created_at": "2016-06-14T12:47:40Z",
-    "updated_at": "2026-12-07T11:14:39Z",
+    "updated_at": "2026-12-09T06:30:38Z",
     "name": "hugo-universal-theme",
     "description": "Universal theme for Hugo, it stands out with its clean design and elegant typography.",
     "html_url": "https://github.com/devcows/hugo-universal-theme",
-    "stargazers_count": 928
+    "stargazers_count": 927
   },
   "github.com/dewittn/hugo-html5up-alpha": {
     "id": 262763794,
@@ -1901,11 +2027,11 @@
   "github.com/dillonzq/LoveIt": {
     "id": 200158234,
     "created_at": "2019-08-02T03:27:11Z",
-    "updated_at": "2026-12-07T06:28:29Z",
+    "updated_at": "2026-12-19T17:27:52Z",
     "name": "LoveIt",
-    "description": "❤️A clean, elegant but advanced blog theme for Hugo 一个简洁、优雅且高效的 Hugo 主题",
+    "description": "Write it. Read it. Love it. A Clean, Elegant and Powerful Hugo Theme",
     "html_url": "https://github.com/dillonzq/LoveIt",
-    "stargazers_count": 3872
+    "stargazers_count": 3869
   },
   "github.com/dipeshsingh253/saral": {
     "id": 700282289,
@@ -1991,9 +2117,9 @@
   "github.com/dumindu/E25DX": {
     "id": 737774609,
     "created_at": "2024-01-01T13:01:57Z",
-    "updated_at": "2026-11-20T08:33:44Z",
+    "updated_at": "2026-12-15T07:18:01Z",
     "name": "E25DX",
-    "description": "Documentation, Blog, Extra Pages \u0026 Search",
+    "description": "Documentation, Blog, Extra Pages \u0026 Search without NPM",
     "html_url": "https://github.com/dumindu/E25DX",
     "stargazers_count": 96
   },
@@ -2009,11 +2135,11 @@
   "github.com/eddiewebb/hugo-resume": {
     "id": 121309948,
     "created_at": "2018-02-12T22:23:50Z",
-    "updated_at": "2026-11-26T11:41:41Z",
+    "updated_at": "2026-12-19T17:49:45Z",
     "name": "hugo-resume",
     "description": "A Hugo theme ported from startbootrap.com's resume template",
     "html_url": "https://github.com/eddiewebb/hugo-resume",
-    "stargazers_count": 311
+    "stargazers_count": 312
   },
   "github.com/elecbrandy/freshpink": {
     "id": 772008671,
@@ -2063,20 +2189,20 @@
   "github.com/everfu/hugo-solitude": {
     "id": 1347015344,
     "created_at": "2026-08-26T06:58:08Z",
-    "updated_at": "2026-12-08T17:48:21Z",
+    "updated_at": "2026-12-18T08:04:07Z",
     "name": "hugo-solitude",
     "description": "A fast, elegant and feature-rich Hugo theme.",
     "html_url": "https://github.com/everfu/hugo-solitude",
-    "stargazers_count": 113
+    "stargazers_count": 118
   },
   "github.com/fauzanmy/pehtheme-hugo": {
     "id": 704416328,
     "created_at": "2023-10-13T08:01:59Z",
-    "updated_at": "2026-10-12T17:01:36Z",
+    "updated_at": "2026-12-14T06:25:36Z",
     "name": "pehtheme-hugo",
     "description": "The Hugo theme is inspired by Material Design version 3, built with love using Tailwind CSS.",
     "html_url": "https://github.com/fauzanmy/pehtheme-hugo",
-    "stargazers_count": 125
+    "stargazers_count": 126
   },
   "github.com/fducat18/hugo-air": {
     "id": 944954799,
@@ -2144,11 +2270,20 @@
   "github.com/forestryio/hugo-theme-novela": {
     "id": 213727505,
     "created_at": "2019-10-08T18:56:51Z",
-    "updated_at": "2026-10-02T15:52:23Z",
+    "updated_at": "2026-12-09T10:37:57Z",
     "name": "hugo-theme-novela",
     "description": "Novela, the simplest way to start publishing with Hugo and Forestry.",
     "html_url": "https://github.com/forestryio/hugo-theme-novela",
-    "stargazers_count": 374
+    "stargazers_count": 375
+  },
+  "github.com/formgong-hq/lattice-hugo-theme": {
+    "id": 1429890410,
+    "created_at": "2026-10-22T14:54:49Z",
+    "updated_at": "2026-10-22T15:04:46Z",
+    "name": "lattice-hugo-theme",
+    "description": "Lattice — Hugo theme for portfolios with a working Formgong contact form",
+    "html_url": "https://github.com/formgong-hq/lattice-hugo-theme",
+    "stargazers_count": 0
   },
   "github.com/fourtyone11/origin-hugo-theme": {
     "id": 242563620,
@@ -2162,11 +2297,11 @@
   "github.com/foxihd/hugo-brewm": {
     "id": 923527728,
     "created_at": "2025-01-28T12:10:28Z",
-    "updated_at": "2026-12-08T06:24:25Z",
+    "updated_at": "2026-12-17T01:05:02Z",
     "name": "hugo-brewm",
     "description": "[Accessible Hugo static site theme] Fine-brewed Hugo theme made open!",
     "html_url": "https://github.com/foxihd/hugo-brewm",
-    "stargazers_count": 143
+    "stargazers_count": 142
   },
   "github.com/foxihd/hugo-foxx": {
     "id": 1155176617,
@@ -2180,11 +2315,11 @@
   "github.com/freaktopus/hugo-theme-freaky": {
     "id": 1359039574,
     "created_at": "2026-09-06T10:34:20Z",
-    "updated_at": "2026-11-05T10:47:15Z",
+    "updated_at": "2026-12-12T19:39:51Z",
     "name": "hugo-theme-freaky",
     "description": "A minimal, dark, single-page portfolio theme for Hugo.",
     "html_url": "https://github.com/freaktopus/hugo-theme-freaky",
-    "stargazers_count": 5
+    "stargazers_count": 6
   },
   "github.com/frjo/hugo-theme-zen/v5": {
     "id": 84443022,
@@ -2207,7 +2342,7 @@
   "github.com/funkydan2/hugo-kiera": {
     "id": 130204294,
     "created_at": "2018-04-19T11:16:18Z",
-    "updated_at": "2026-11-09T00:39:10Z",
+    "updated_at": "2026-12-20T11:37:40Z",
     "name": "hugo-kiera",
     "description": "Kiera - A Hugo Theme for writing",
     "html_url": "https://github.com/funkydan2/hugo-kiera",
@@ -2216,11 +2351,20 @@
   "github.com/g1eny0ung/hugo-theme-dream": {
     "id": 105977401,
     "created_at": "2017-10-06T07:19:22Z",
-    "updated_at": "2026-12-06T13:57:49Z",
+    "updated_at": "2026-12-12T13:21:50Z",
     "name": "hugo-theme-dream",
     "description": "🌱 A Hugo theme named Dream.",
     "html_url": "https://github.com/g1eny0ung/hugo-theme-dream",
-    "stargazers_count": 590
+    "stargazers_count": 591
+  },
+  "github.com/gaijinblog/engawa": {
+    "id": 1458254467,
+    "created_at": "2026-11-14T22:51:57Z",
+    "updated_at": "2026-11-15T03:36:25Z",
+    "name": "engawa",
+    "description": "A calm, reading-first Hugo theme for long-form blogs.",
+    "html_url": "https://github.com/gaijinblog/engawa",
+    "stargazers_count": 0
   },
   "github.com/garvincasimir/hugo-h5bp-simple": {
     "id": 39656460,
@@ -2288,7 +2432,7 @@
   "github.com/gethyas/doks": {
     "id": 255927625,
     "created_at": "2020-04-15T13:37:31Z",
-    "updated_at": "2026-12-08T08:56:08Z",
+    "updated_at": "2026-12-20T11:38:08Z",
     "name": "doks",
     "description": "Everything you need to build a stellar documentation website. Fast, accessible, and easy to use.",
     "html_url": "https://github.com/thuliteio/doks",
@@ -2297,11 +2441,11 @@
   "github.com/gevhaz/hugo-theme-notrack": {
     "id": 264459867,
     "created_at": "2020-05-16T14:52:41Z",
-    "updated_at": "2026-11-15T17:16:18Z",
+    "updated_at": "2026-12-20T11:16:12Z",
     "name": "hugo-theme-notrack",
     "description": "A libre hugo personal webpage theme without reliance on third parties and no tracking.",
     "html_url": "https://github.com/gevhaz/hugo-theme-notrack",
-    "stargazers_count": 61
+    "stargazers_count": 62
   },
   "github.com/gizak/nofancy": {
     "id": 28990816,
@@ -2315,11 +2459,11 @@
   "github.com/gohugo-ananke/ananke/v2": {
     "id": 87873787,
     "created_at": "2017-04-11T01:24:05Z",
-    "updated_at": "2026-12-05T15:45:26Z",
+    "updated_at": "2026-12-19T01:08:20Z",
     "name": "ananke",
     "description": "Ananke: A theme for Hugo Sites",
     "html_url": "https://github.com/gohugo-ananke/ananke",
-    "stargazers_count": 1400
+    "stargazers_count": 1398
   },
   "github.com/gonnux/hugo-apps-theme": {
     "id": 155048745,
@@ -2351,11 +2495,11 @@
   "github.com/google/docsy": {
     "id": 153180924,
     "created_at": "2018-10-15T20:59:47Z",
-    "updated_at": "2026-12-05T13:17:04Z",
+    "updated_at": "2026-12-20T11:37:56Z",
     "name": "docsy",
     "description": "Hugo theme for open source documentation",
     "html_url": "https://github.com/docsy/docsy",
-    "stargazers_count": 2977
+    "stargazers_count": 2975
   },
   "github.com/guangmean/Niello": {
     "id": 163953752,
@@ -2369,11 +2513,11 @@
   "github.com/guangzhengli/hugo-theme-ladder": {
     "id": 500423496,
     "created_at": "2022-06-06T12:25:21Z",
-    "updated_at": "2026-10-26T21:48:22Z",
+    "updated_at": "2026-12-19T08:34:59Z",
     "name": "hugo-theme-ladder",
     "description": "A fast, clean Hugo theme | 一个简单而优雅的 hugo 主题",
     "html_url": "https://github.com/guangzhengli/hugo-theme-ladder",
-    "stargazers_count": 206
+    "stargazers_count": 207
   },
   "github.com/gundamew/hugo-bingo": {
     "id": 139309614,
@@ -2384,10 +2528,19 @@
     "html_url": "https://github.com/gundamew/hugo-bingo",
     "stargazers_count": 12
   },
+  "github.com/gunsnprices/hugo-theme-range-log": {
+    "id": 1453833000,
+    "created_at": "2026-11-11T10:29:09Z",
+    "updated_at": "2026-11-11T11:30:26Z",
+    "name": "hugo-theme-range-log",
+    "description": "Range Log: a Hugo theme for shooting clubs, ranges, reloaders and gun blogs. Caliber cards, cost per round, ammo price tables, round-count logs.",
+    "html_url": "https://github.com/gunsnprices/hugo-theme-range-log",
+    "stargazers_count": 0
+  },
   "github.com/gurusabarish/hugo-profile": {
     "id": 287894238,
     "created_at": "2020-08-16T07:19:04Z",
-    "updated_at": "2026-12-07T18:08:15Z",
+    "updated_at": "2026-12-19T17:46:15Z",
     "name": "hugo-profile",
     "description": "A highly customizable and mobile first Hugo template for personal portfolio and blog.",
     "html_url": "https://github.com/gurusabarish/hugo-profile",
@@ -2405,7 +2558,7 @@
   "github.com/h2dcc/pocket-hugo-theme": {
     "id": 1183183017,
     "created_at": "2026-03-16T11:01:22Z",
-    "updated_at": "2026-10-03T04:32:03Z",
+    "updated_at": "2026-12-16T12:32:04Z",
     "name": "pocket-hugo-theme",
     "description": "A calm, content-first Hugo theme for Pocket Hugo, designed for bilingual essays, social notes, and long-form writing.",
     "html_url": "https://github.com/h2dcc/pocket-hugo-theme",
@@ -2432,11 +2585,11 @@
   "github.com/halogenica/beautifulhugo/v5": {
     "id": 53404533,
     "created_at": "2016-03-08T10:44:16Z",
-    "updated_at": "2026-12-05T15:25:47Z",
+    "updated_at": "2026-12-20T19:26:22Z",
     "name": "beautifulhugo",
     "description": "Theme for the Hugo static website generator",
     "html_url": "https://github.com/halogenica/beautifulhugo",
-    "stargazers_count": 1238
+    "stargazers_count": 1240
   },
   "github.com/hauke96/hugo-theme-hamburg": {
     "id": 146047737,
@@ -2450,25 +2603,25 @@
   "github.com/hbstack/theme": {
     "id": 620620468,
     "created_at": "2023-03-29T03:26:18Z",
-    "updated_at": "2026-11-28T14:40:02Z",
+    "updated_at": "2026-12-09T21:54:57Z",
     "name": "theme",
     "description": "HB starter theme for blog, docs, digital garden, gallery and landing pages. HB 新手博客、文档、数字花园、图库和落地页主题。",
     "html_url": "https://github.com/hbstack/theme",
-    "stargazers_count": 87
+    "stargazers_count": 88
   },
   "github.com/hbstack/theme-search": {
     "id": 878559380,
     "created_at": "2024-10-25T16:03:17Z",
-    "updated_at": "2024-11-14T00:58:50Z",
+    "updated_at": "2026-12-09T21:55:30Z",
     "name": "theme-search",
     "description": "The HB search theme.",
     "html_url": "https://github.com/hbstack/theme-search",
-    "stargazers_count": 2
+    "stargazers_count": 3
   },
   "github.com/hbstack/theme-start": {
     "id": 689677682,
     "created_at": "2023-09-10T15:12:30Z",
-    "updated_at": "2026-11-03T23:54:26Z",
+    "updated_at": "2026-12-17T04:37:57Z",
     "name": "theme-start",
     "description": "Hugo theme for building your own start page.",
     "html_url": "https://github.com/hbstack/theme-start",
@@ -2492,6 +2645,15 @@
     "html_url": "https://github.com/nasirquant/piko",
     "stargazers_count": 42
   },
+  "github.com/hellofuji/retro-fusion": {
+    "id": 1397059015,
+    "created_at": "2026-09-30T05:27:54Z",
+    "updated_at": "2026-09-30T14:54:09Z",
+    "name": "retro-fusion",
+    "description": "Retro Fusion is a simple Hugo theme designed around the aesthetic of 2000s personal websites. Retro aesthetics, no bloat: a single stylesheet, a single script, no build step, and zero third-party requests.",
+    "html_url": "https://github.com/hellofuji/retro-fusion",
+    "stargazers_count": 0
+  },
   "github.com/heyeshuang/hugo-theme-tokiwa": {
     "id": 253801518,
     "created_at": "2020-04-07T13:30:07Z",
@@ -2500,6 +2662,15 @@
     "description": "a hugo theme",
     "html_url": "https://github.com/heyeshuang/hugo-theme-tokiwa",
     "stargazers_count": 134
+  },
+  "github.com/hollson/hugo-theme-dooz": {
+    "id": 250293863,
+    "created_at": "2020-03-26T15:17:10Z",
+    "updated_at": "2026-12-20T15:02:45Z",
+    "name": "hugo-theme-dooz",
+    "description": "🫘 The most beautiful Hugo theme ",
+    "html_url": "https://github.com/hollson/hugo-theme-dooz",
+    "stargazers_count": 5
   },
   "github.com/homecat805/hugo-theme-walden": {
     "id": 572368453,
@@ -2585,20 +2756,20 @@
   "github.com/hugo-fixit/FixIt": {
     "id": 438849461,
     "created_at": "2021-12-16T03:35:27Z",
-    "updated_at": "2026-12-07T12:12:33Z",
+    "updated_at": "2026-12-15T23:19:54Z",
     "name": "FixIt",
     "description": "🔧 A clean, elegant but advanced blog theme for Hugo 一个简洁、优雅且高效的 Hugo 主题",
     "html_url": "https://github.com/hugo-fixit/FixIt",
-    "stargazers_count": 1126
+    "stargazers_count": 1124
   },
   "github.com/hugo-next/hugo-theme-next": {
     "id": 488167192,
     "created_at": "2022-05-03T10:37:57Z",
-    "updated_at": "2026-11-16T21:03:47Z",
+    "updated_at": "2026-12-17T00:04:08Z",
     "name": "hugo-theme-next",
     "description": "Easily \u0026 powerful theme for Hugo engine.",
     "html_url": "https://github.com/hugo-next/hugo-theme-next",
-    "stargazers_count": 303
+    "stargazers_count": 302
   },
   "github.com/hugo-porto/theme": {
     "id": 786853215,
@@ -2621,11 +2792,11 @@
   "github.com/hugo-theme-anubis2/hugo-theme-anubis2": {
     "id": 743078889,
     "created_at": "2024-01-14T09:01:57Z",
-    "updated_at": "2026-11-28T01:16:38Z",
+    "updated_at": "2026-12-11T09:42:36Z",
     "name": "hugo-theme-anubis2",
     "description": "Anubis2 is a simple but elegant theme for Hugo blog engine",
     "html_url": "https://github.com/hugo-theme-anubis2/hugo-theme-anubis2",
-    "stargazers_count": 117
+    "stargazers_count": 118
   },
   "github.com/hugo-themes/nerdy": {
     "id": 1262555040,
@@ -2639,11 +2810,11 @@
   "github.com/hugo-toha/toha/v4": {
     "id": 254809249,
     "created_at": "2020-04-11T06:42:21Z",
-    "updated_at": "2026-12-08T17:38:29Z",
+    "updated_at": "2026-12-15T23:20:05Z",
     "name": "toha",
     "description": "A Hugo theme for personal portfolio",
     "html_url": "https://github.com/hugo-themes/toha",
-    "stargazers_count": 1248
+    "stargazers_count": 1247
   },
   "github.com/hugolify/hugolify-theme": {
     "id": 544898771,
@@ -2711,11 +2882,11 @@
   "github.com/imfing/hextra": {
     "id": 668453226,
     "created_at": "2023-07-19T21:03:57Z",
-    "updated_at": "2026-12-08T04:59:47Z",
+    "updated_at": "2026-12-20T12:45:36Z",
     "name": "hextra",
     "description": "🔯 Modern, batteries-included Hugo theme for creating beautiful doc, blog and static websites",
     "html_url": "https://github.com/imfing/hextra",
-    "stargazers_count": 2441
+    "stargazers_count": 2450
   },
   "github.com/imgios/not-much": {
     "id": 773790108,
@@ -2729,11 +2900,11 @@
   "github.com/ineesalmeida/almeida-cv": {
     "id": 287938234,
     "created_at": "2020-08-16T12:20:46Z",
-    "updated_at": "2026-12-02T16:17:39Z",
+    "updated_at": "2026-12-10T04:30:48Z",
     "name": "almeida-cv",
     "description": "Theme to build a customizeable printable CV with minor web responsiveness.",
     "html_url": "https://github.com/ineesalmeida/almeida-cv",
-    "stargazers_count": 228
+    "stargazers_count": 229
   },
   "github.com/invinciblycool/lekh": {
     "id": 252413640,
@@ -2834,14 +3005,32 @@
     "html_url": "https://github.com/jakewies/hugo-theme-codex",
     "stargazers_count": 336
   },
+  "github.com/jamesejr/hugo-theme-condensate": {
+    "id": 1432625456,
+    "created_at": "2026-10-24T21:53:53Z",
+    "updated_at": "2026-10-27T05:30:30Z",
+    "name": "hugo-theme-condensate",
+    "description": "A minimal, typography-first Hugo theme inspired by Vapor.",
+    "html_url": "https://github.com/jamesejr/hugo-theme-condensate",
+    "stargazers_count": 0
+  },
+  "github.com/jameseriksen74/hugo-theme-zapline": {
+    "id": 1467548150,
+    "created_at": "2026-11-22T12:41:44Z",
+    "updated_at": "2026-11-22T12:53:53Z",
+    "name": "hugo-theme-zapline",
+    "description": "Zapline: a bold, loud free Hugo theme by Pretty Things Online (prettythingsonline.com)",
+    "html_url": "https://github.com/jameseriksen74/hugo-theme-zapline",
+    "stargazers_count": 0
+  },
   "github.com/janraasch/hugo-bearblog": {
     "id": 291975591,
     "created_at": "2020-09-01T11:10:57Z",
-    "updated_at": "2026-12-08T23:53:33Z",
+    "updated_at": "2026-12-18T20:37:22Z",
     "name": "hugo-bearblog",
     "description": "🧸 A Hugo theme based on »Bear Blog«. Free, no-nonsense, super-fast blogging. This theme now includes a dark color scheme to support dark mode 🦉 ⬛️!",
     "html_url": "https://github.com/janraasch/hugo-bearblog",
-    "stargazers_count": 1535
+    "stargazers_count": 1542
   },
   "github.com/janraasch/hugo-product-launch": {
     "id": 289950463,
@@ -2981,11 +3170,11 @@
   "github.com/josephhutch/noesis": {
     "id": 1237054332,
     "created_at": "2026-05-12T20:41:32Z",
-    "updated_at": "2026-11-30T13:03:50Z",
+    "updated_at": "2026-12-15T08:17:06Z",
     "name": "noesis",
     "description": "Noesis Hugo theme",
     "html_url": "https://github.com/josephhutch/noesis",
-    "stargazers_count": 6
+    "stargazers_count": 7
   },
   "github.com/joshed-io/reveal-hugo": {
     "id": 131216648,
@@ -3017,7 +3206,7 @@
   "github.com/jpanther/congo/v2": {
     "id": 394873267,
     "created_at": "2021-08-11T05:29:45Z",
-    "updated_at": "2026-12-08T20:36:34Z",
+    "updated_at": "2026-12-20T13:28:30Z",
     "name": "congo",
     "description": "A powerful, lightweight theme for Hugo built with Tailwind CSS.",
     "html_url": "https://github.com/jpanther/congo",
@@ -3356,6 +3545,15 @@
     "html_url": "https://github.com/lingxz/er",
     "stargazers_count": 57
   },
+  "github.com/listofbooks-net/hugo-theme-readerly": {
+    "id": 1455180943,
+    "created_at": "2026-11-12T10:59:46Z",
+    "updated_at": "2026-11-12T11:04:21Z",
+    "name": "hugo-theme-readerly",
+    "description": "Readerly: a free Hugo theme for book blogs, author sites and reading logs. Reviews with covers and star ratings, a reading log, an author page, light and dark styles.",
+    "html_url": "https://github.com/listofbooks-net/hugo-theme-readerly",
+    "stargazers_count": 0
+  },
   "github.com/liuzc/LeaveIt": {
     "id": 148449700,
     "created_at": "2018-09-12T08:46:04Z",
@@ -3386,11 +3584,11 @@
   "github.com/loveminimal/hugo-theme-virgo": {
     "id": 505842068,
     "created_at": "2022-06-21T12:52:48Z",
-    "updated_at": "2026-11-28T23:34:08Z",
+    "updated_at": "2026-12-12T04:14:41Z",
     "name": "hugo-theme-virgo",
     "description": "A simple  and pure theme.",
     "html_url": "https://github.com/loveminimal/hugo-theme-virgo",
-    "stargazers_count": 115
+    "stargazers_count": 114
   },
   "github.com/lubang/hugo-hello-programmer-theme": {
     "id": 74281084,
@@ -3404,11 +3602,11 @@
   "github.com/luizdepra/hugo-coder": {
     "id": 121858752,
     "created_at": "2018-02-17T13:45:54Z",
-    "updated_at": "2026-12-08T07:21:46Z",
+    "updated_at": "2026-12-20T00:40:25Z",
     "name": "hugo-coder",
     "description": "A minimalist blog theme for hugo.",
     "html_url": "https://github.com/luizdepra/hugo-coder",
-    "stargazers_count": 3119
+    "stargazers_count": 3123
   },
   "github.com/lukeorth/poison": {
     "id": 561766096,
@@ -3437,19 +3635,37 @@
     "html_url": "https://github.com/m03315/nomad-tech",
     "stargazers_count": 13
   },
+  "github.com/m0hss/Prestige": {
+    "id": 1407126894,
+    "created_at": "2026-10-06T10:49:22Z",
+    "updated_at": "2026-10-07T13:31:39Z",
+    "name": "Prestige",
+    "description": "A Hugo theme for case-study portfolios",
+    "html_url": "https://github.com/m0hss/Prestige",
+    "stargazers_count": 0
+  },
+  "github.com/m0hss/strip": {
+    "id": 1408890609,
+    "created_at": "2026-10-07T14:05:21Z",
+    "updated_at": "2026-12-16T18:36:29Z",
+    "name": "strip",
+    "description": "Hugo theme for project portfolios, styled as an air-traffic-control flight progress board.",
+    "html_url": "https://github.com/m0hss/strip",
+    "stargazers_count": 1
+  },
   "github.com/m1rm/techly/v2": {
     "id": 1244418275,
     "created_at": "2026-05-20T08:45:31Z",
-    "updated_at": "2026-11-09T22:28:43Z",
+    "updated_at": "2026-12-10T01:28:24Z",
     "name": "techly",
     "description": "A simple Hugo theme for tech blogs",
     "html_url": "https://github.com/m1rm/techly",
-    "stargazers_count": 1
+    "stargazers_count": 2
   },
   "github.com/maciejkosiarski/localcraft": {
     "id": 1182595022,
     "created_at": "2026-03-15T18:17:44Z",
-    "updated_at": "2026-11-03T23:28:12Z",
+    "updated_at": "2026-12-18T17:32:59Z",
     "name": "localcraft",
     "description": "",
     "html_url": "https://github.com/maciejkosiarski/localcraft",
@@ -3458,11 +3674,11 @@
   "github.com/mackt/hugo-theme-kami": {
     "id": 1227766774,
     "created_at": "2026-05-03T06:16:15Z",
-    "updated_at": "2026-09-18T15:05:10Z",
+    "updated_at": "2026-12-10T11:00:19Z",
     "name": "hugo-theme-kami",
     "description": "Editorial Hugo theme inspired by Tw93's Kami: warm parchment, ink-blue accent, serif-led typography. For long-form bilingual blogs.",
     "html_url": "https://github.com/mackt/hugo-theme-kami",
-    "stargazers_count": 0
+    "stargazers_count": 1
   },
   "github.com/manid2/hugo-xterm": {
     "id": 666105876,
@@ -3545,6 +3761,15 @@
     "html_url": "https://github.com/math-queiroz/rusty-typewriter",
     "stargazers_count": 68
   },
+  "github.com/mathscantor/hugo-theme-avid-reader": {
+    "id": 1359193383,
+    "created_at": "2026-09-06T14:00:12Z",
+    "updated_at": "2026-11-05T14:23:02Z",
+    "name": "hugo-theme-avid-reader",
+    "description": "A minimal Hugo theme for book reviews.",
+    "html_url": "https://github.com/mathscantor/hugo-theme-avid-reader",
+    "stargazers_count": 0
+  },
   "github.com/mathscantor/hugo-theme-kiyomi-portfolio": {
     "id": 1254815344,
     "created_at": "2026-05-31T03:16:36Z",
@@ -3593,11 +3818,20 @@
   "github.com/maxfettinger/fieldnotes": {
     "id": 1425418575,
     "created_at": "2026-10-19T09:57:31Z",
-    "updated_at": "2026-12-05T04:40:26Z",
+    "updated_at": "2026-12-13T20:08:07Z",
     "name": "fieldnotes",
     "description": "A Hugo theme for a personal site: photo galleries with a swipeable viewer, trips drawn on a topographic map, and posts with maths and code. Pick a look and a colour scheme, light or dark.",
     "html_url": "https://github.com/maxfettinger/fieldnotes",
     "stargazers_count": 3
+  },
+  "github.com/maxfettinger/vitrine": {
+    "id": 1425397848,
+    "created_at": "2026-10-19T09:38:21Z",
+    "updated_at": "2026-10-19T14:19:35Z",
+    "name": "vitrine",
+    "description": "A Hugo theme for documentation, with examples that run on the page next to their code.",
+    "html_url": "https://github.com/maxfettinger/vitrine",
+    "stargazers_count": 0
   },
   "github.com/mazgi/hugo-theme-techlog-simple": {
     "id": 151939789,
@@ -3647,11 +3881,20 @@
   "github.com/medialesson/hugo-theme-event": {
     "id": 835715482,
     "created_at": "2024-07-30T11:46:55Z",
-    "updated_at": "2026-10-10T12:35:26Z",
+    "updated_at": "2026-12-14T12:29:23Z",
     "name": "hugo-theme-event",
     "description": "Create a website for your Sessionize event within seconds.",
     "html_url": "https://github.com/medialesson/hugo-theme-event",
-    "stargazers_count": 28
+    "stargazers_count": 27
+  },
+  "github.com/mehdilaruelle/hugo-theme-hello-friend-ai/v5": {
+    "id": 1319424546,
+    "created_at": "2026-08-01T15:57:18Z",
+    "updated_at": "2026-11-11T02:46:12Z",
+    "name": "hugo-theme-hello-friend-ai",
+    "description": "A fast, maintained fork of hello-friend-ng, with a declarative AI crawler policy, llms.txt and a Markdown copy of every page.",
+    "html_url": "https://github.com/mehdilaruelle/hugo-theme-hello-friend-ai",
+    "stargazers_count": 1
   },
   "github.com/meibenny/elephants": {
     "id": 115945790,
@@ -3674,11 +3917,11 @@
   "github.com/meimakes/vintage-web-hugo-theme": {
     "id": 1009808954,
     "created_at": "2025-06-27T18:45:06Z",
-    "updated_at": "2026-11-28T21:29:35Z",
+    "updated_at": "2026-12-09T17:11:12Z",
     "name": "vintage-web-hugo-theme",
     "description": "A nostalgic Hugo theme inspired by late 90s/early 2000s web design. 20+ stars.",
     "html_url": "https://github.com/madebydia/vintage-web-hugo-theme",
-    "stargazers_count": 34
+    "stargazers_count": 35
   },
   "github.com/mertbakir/resume-a4": {
     "id": 856566892,
@@ -3746,11 +3989,11 @@
   "github.com/mirus-ua/hugo-theme-re-terminal/v2": {
     "id": 834849321,
     "created_at": "2024-07-28T14:51:55Z",
-    "updated_at": "2026-12-08T13:03:44Z",
+    "updated_at": "2026-12-17T07:44:28Z",
     "name": "hugo-theme-re-terminal",
     "description": "A simple, but reach, retro theme for Hugo",
     "html_url": "https://github.com/mirus-ua/hugo-theme-re-terminal",
-    "stargazers_count": 200
+    "stargazers_count": 201
   },
   "github.com/mismith0227/hugo_theme_pickles": {
     "id": 49237064,
@@ -3818,11 +4061,11 @@
   "github.com/monkeyWzr/hugo-theme-cactus": {
     "id": 278695182,
     "created_at": "2020-07-10T17:32:58Z",
-    "updated_at": "2026-11-02T04:33:40Z",
+    "updated_at": "2026-12-18T03:57:02Z",
     "name": "hugo-theme-cactus",
     "description": "Cactus theme for hugo",
     "html_url": "https://github.com/monkeyWzr/hugo-theme-cactus",
-    "stargazers_count": 568
+    "stargazers_count": 569
   },
   "github.com/mozanunal/hugo-classless": {
     "id": 1006246247,
@@ -3842,19 +4085,28 @@
     "html_url": "https://github.com/mrhelloboy/seven",
     "stargazers_count": 66
   },
+  "github.com/mrizkimaulidan/lugas": {
+    "id": 1474588792,
+    "created_at": "2026-11-27T15:18:10Z",
+    "updated_at": "2026-12-02T02:12:39Z",
+    "name": "lugas",
+    "description": "Minimalist, zero-dependency Hugo theme based on Ritzy",
+    "html_url": "https://github.com/mrizkimaulidan/lugas",
+    "stargazers_count": 11
+  },
   "github.com/mrmierzejewski/hugo-theme-console": {
     "id": 259664401,
     "created_at": "2020-04-28T14:43:04Z",
-    "updated_at": "2026-12-06T03:45:58Z",
+    "updated_at": "2026-12-20T11:38:18Z",
     "name": "hugo-theme-console",
     "description": "Minimal and responsive Hugo theme inspired by the system console, crafted for optimal performance with an average page load time of under one second.",
     "html_url": "https://github.com/mrmierzejewski/hugo-theme-console",
-    "stargazers_count": 679
+    "stargazers_count": 678
   },
   "github.com/myimilo/hugo-theme-stacknote": {
     "id": 1352273777,
     "created_at": "2026-08-31T10:18:17Z",
-    "updated_at": "2026-10-01T12:40:00Z",
+    "updated_at": "2026-12-20T08:42:59Z",
     "name": "hugo-theme-stacknote",
     "description": "A warm editorial Hugo theme for field-tested technical notes",
     "html_url": "https://github.com/myimilo/hugo-theme-stacknote",
@@ -3863,11 +4115,11 @@
   "github.com/nanxiaobei/hugo-paper": {
     "id": 116700454,
     "created_at": "2018-01-08T16:26:30Z",
-    "updated_at": "2026-12-07T04:33:47Z",
+    "updated_at": "2026-12-20T00:09:48Z",
     "name": "hugo-paper",
     "description": "🪺 A simple, clean, customizable Hugo theme",
     "html_url": "https://github.com/nanxiaobei/hugo-paper",
-    "stargazers_count": 2409
+    "stargazers_count": 2410
   },
   "github.com/nanxstats/hugo-tanka": {
     "id": 115429784,
@@ -3917,11 +4169,11 @@
   "github.com/nicokaiser/hugo-theme-gallery/v4": {
     "id": 665672821,
     "created_at": "2023-07-12T18:23:08Z",
-    "updated_at": "2026-12-07T09:36:21Z",
+    "updated_at": "2026-12-17T02:03:22Z",
     "name": "hugo-theme-gallery",
     "description": "Gallery Theme for Hugo",
     "html_url": "https://github.com/nicokaiser/hugo-theme-gallery",
-    "stargazers_count": 763
+    "stargazers_count": 765
   },
   "github.com/nightswinger/hugo-theme-coyote": {
     "id": 535262094,
@@ -3935,11 +4187,11 @@
   "github.com/niklasbuschmann/contrast-hugo": {
     "id": 196999964,
     "created_at": "2019-07-15T13:03:07Z",
-    "updated_at": "2026-07-02T12:01:34Z",
+    "updated_at": "2026-12-16T23:19:32Z",
     "name": "contrast-hugo",
     "description": "Minimalistic Hugo theme",
     "html_url": "https://github.com/niklasbuschmann/contrast-hugo",
-    "stargazers_count": 39
+    "stargazers_count": 40
   },
   "github.com/nirocfz/arabica": {
     "id": 148265392,
@@ -3953,20 +4205,20 @@
   "github.com/nixentric/Lowkey-Hugo-Theme": {
     "id": 583892827,
     "created_at": "2022-12-31T10:48:22Z",
-    "updated_at": "2026-12-04T14:58:00Z",
+    "updated_at": "2026-12-20T00:10:43Z",
     "name": "Lowkey-Hugo-Theme",
     "description": "A Simple \u0026 Humble Hugo Themes",
     "html_url": "https://github.com/nixentric/Lowkey-Hugo-Theme",
-    "stargazers_count": 203
+    "stargazers_count": 204
   },
   "github.com/nodejh/hugo-theme-cactus-plus": {
     "id": 79039278,
     "created_at": "2017-01-15T14:56:47Z",
-    "updated_at": "2026-12-07T08:13:02Z",
+    "updated_at": "2026-12-10T19:24:13Z",
     "name": "hugo-theme-mini",
     "description": "A fast, minimalist and responsive hugo theme for bloggers.",
     "html_url": "https://github.com/nodejh/hugo-theme-mini",
-    "stargazers_count": 797
+    "stargazers_count": 796
   },
   "github.com/noneback/hugo-theme-spoon": {
     "id": 974584757,
@@ -4016,20 +4268,20 @@
   "github.com/ntk148v/shibui": {
     "id": 1001310004,
     "created_at": "2025-06-13T07:00:06Z",
-    "updated_at": "2026-11-03T15:10:44Z",
+    "updated_at": "2026-12-12T21:38:06Z",
     "name": "shibui",
     "description": "Shibui (渋い) is a yet another minimalistic Hugo theme",
     "html_url": "https://github.com/ntk148v/shibui",
-    "stargazers_count": 110
+    "stargazers_count": 113
   },
   "github.com/nunocoracao/blowfish/v2": {
     "id": 534798642,
     "created_at": "2022-09-09T20:38:52Z",
-    "updated_at": "2026-12-08T23:48:48Z",
+    "updated_at": "2026-12-20T15:35:40Z",
     "name": "blowfish",
     "description": "Personal Website \u0026 Blog Theme for Hugo",
     "html_url": "https://github.com/nunocoracao/blowfish",
-    "stargazers_count": 2958
+    "stargazers_count": 2968
   },
   "github.com/nurlansu/hugo-sustain": {
     "id": 71623522,
@@ -4043,11 +4295,11 @@
   "github.com/nusserstudios/tailbliss": {
     "id": 559039482,
     "created_at": "2022-10-28T22:19:46Z",
-    "updated_at": "2026-11-18T19:08:24Z",
+    "updated_at": "2026-12-12T23:40:20Z",
     "name": "tailbliss",
     "description": "TailBliss is a Hugo Starter theme built on TailwindCSS 4, and Alpine.JS.",
     "html_url": "https://github.com/nusserstudios/tailbliss",
-    "stargazers_count": 418
+    "stargazers_count": 417
   },
   "github.com/nux-li/hugo-foto-theme": {
     "id": 997446005,
@@ -4061,16 +4313,16 @@
   "github.com/okkur/syna": {
     "id": 102731022,
     "created_at": "2017-09-07T11:51:44Z",
-    "updated_at": "2026-12-04T11:43:14Z",
+    "updated_at": "2026-12-16T22:06:10Z",
     "name": "syna",
     "description": "Highly customizable open source theme for Hugo based static websites",
     "html_url": "https://github.com/okkur/syna",
-    "stargazers_count": 250
+    "stargazers_count": 249
   },
   "github.com/olOwOlo/hugo-theme-even": {
     "id": 101626459,
     "created_at": "2017-08-28T09:20:45Z",
-    "updated_at": "2026-12-07T01:53:11Z",
+    "updated_at": "2026-12-18T20:37:05Z",
     "name": "hugo-theme-even",
     "description": "🚀 A super concise theme for Hugo https://hugo-theme-even.netlify.app",
     "html_url": "https://github.com/olOwOlo/hugo-theme-even",
@@ -4088,11 +4340,11 @@
   "github.com/omegion/hugo-omegion": {
     "id": 1343717584,
     "created_at": "2026-08-23T11:57:48Z",
-    "updated_at": "2026-11-01T18:26:38Z",
+    "updated_at": "2026-12-10T16:31:53Z",
     "name": "hugo-omegion",
     "description": "A minimal, sidebar-first Hugo theme for a personal blog + project showcase",
     "html_url": "https://github.com/omegion/hugo-omegion",
-    "stargazers_count": 8
+    "stargazers_count": 9
   },
   "github.com/onweru/compose": {
     "id": 236832189,
@@ -4115,11 +4367,11 @@
   "github.com/onweru/newsroom": {
     "id": 202606752,
     "created_at": "2019-08-15T20:25:37Z",
-    "updated_at": "2026-12-05T14:44:44Z",
+    "updated_at": "2026-12-19T17:48:56Z",
     "name": "newsroom",
     "description": "A simple, minimalistic Hugo theme. View Demo here",
     "html_url": "https://github.com/onweru/newsroom",
-    "stargazers_count": 330
+    "stargazers_count": 331
   },
   "github.com/opera7133/Blonde": {
     "id": 287219987,
@@ -4133,11 +4385,11 @@
   "github.com/opera7133/tella": {
     "id": 326377881,
     "created_at": "2021-01-03T10:14:00Z",
-    "updated_at": "2026-10-29T14:21:44Z",
+    "updated_at": "2026-12-18T01:36:19Z",
     "name": "tella",
     "description": "Tella, A Hugo theme for Companies.",
     "html_url": "https://github.com/opera7133/tella",
-    "stargazers_count": 172
+    "stargazers_count": 170
   },
   "github.com/opera7133/vnovel": {
     "id": 356821559,
@@ -4151,9 +4403,9 @@
   "github.com/ouatis/hugo-theme-sigil": {
     "id": 1353834744,
     "created_at": "2026-09-01T17:16:34Z",
-    "updated_at": "2026-11-09T07:23:03Z",
+    "updated_at": "2026-12-13T15:11:25Z",
     "name": "hugo-theme-sigil",
-    "description": "A Hugo theme - ink, paper, and everything in threes. Based on PaperMod.",
+    "description": "Ink, paper, and everything in threes. Minimal Hugo theme.",
     "html_url": "https://github.com/ouatis/hugo-theme-sigil",
     "stargazers_count": 4
   },
@@ -4178,11 +4430,11 @@
   "github.com/panr/hugo-theme-terminal/v4": {
     "id": 167872853,
     "created_at": "2019-01-27T23:58:03Z",
-    "updated_at": "2026-12-08T11:55:52Z",
+    "updated_at": "2026-12-20T23:56:13Z",
     "name": "hugo-theme-terminal",
     "description": "A simple, retro theme for Hugo",
     "html_url": "https://github.com/panr/hugo-theme-terminal",
-    "stargazers_count": 2839
+    "stargazers_count": 2845
   },
   "github.com/paposeco/quietfoodie": {
     "id": 461899204,
@@ -4250,20 +4502,20 @@
   "github.com/pfadfinder-konstanz/hugo-dpsg": {
     "id": 308394253,
     "created_at": "2020-10-29T16:57:14Z",
-    "updated_at": "2026-11-04T18:21:50Z",
+    "updated_at": "2026-12-14T08:40:45Z",
     "name": "hugo-dpsg",
     "description": "Hugo theme based on the DPSG theme for German scout websites. Forked from the Mainroad theme ",
     "html_url": "https://github.com/pfadfinder-konstanz/hugo-dpsg",
-    "stargazers_count": 34
+    "stargazers_count": 35
   },
   "github.com/pgsty/oink": {
     "id": 1328535107,
     "created_at": "2026-08-09T07:08:41Z",
-    "updated_at": "2026-12-08T23:28:50Z",
+    "updated_at": "2026-12-18T12:15:28Z",
     "name": "oink",
-    "description": "Hugo theme for engineering documentation",
+    "description": "Hugo theme for docs, blog, book, and more...",
     "html_url": "https://github.com/pgsty/oink",
-    "stargazers_count": 224
+    "stargazers_count": 259
   },
   "github.com/ph-ph/chalk": {
     "id": 485888244,
@@ -4322,11 +4574,11 @@
   "github.com/prxshetty/hugo-noir": {
     "id": 947618248,
     "created_at": "2025-03-13T01:19:31Z",
-    "updated_at": "2026-11-25T14:31:22Z",
+    "updated_at": "2026-12-20T08:49:07Z",
     "name": "hugo-noir",
     "description": "Hugo Noir is a clean, minimalistic theme for Hugo with a focus on readability and simplicity.",
     "html_url": "https://github.com/prxshetty/hugo-noir",
-    "stargazers_count": 100
+    "stargazers_count": 99
   },
   "github.com/psugam/sans": {
     "id": 1108293053,
@@ -4349,11 +4601,11 @@
   "github.com/puresyntax71/hugo-theme-chunky-poster": {
     "id": 228537867,
     "created_at": "2019-12-17T05:13:18Z",
-    "updated_at": "2026-11-20T14:14:11Z",
+    "updated_at": "2026-12-15T15:33:35Z",
     "name": "hugo-theme-chunky-poster",
     "description": "A simple, bootstrap 4 based hugo blog theme.",
     "html_url": "https://github.com/puresyntax71/hugo-theme-chunky-poster",
-    "stargazers_count": 108
+    "stargazers_count": 109
   },
   "github.com/qqhann/hugo-primer": {
     "id": 134553022,
@@ -4376,20 +4628,20 @@
   "github.com/queensferryme/hugo-theme-texify": {
     "id": 198173400,
     "created_at": "2019-07-22T07:46:02Z",
-    "updated_at": "2026-10-09T17:42:06Z",
+    "updated_at": "2026-12-17T11:14:39Z",
     "name": "hugo-theme-texify",
     "description": "A minimal, latex-style hugo theme for personal blogging",
     "html_url": "https://github.com/queensferryme/hugo-theme-texify",
-    "stargazers_count": 147
+    "stargazers_count": 146
   },
   "github.com/radity/raditian-free-hugo-theme": {
     "id": 229935377,
     "created_at": "2019-12-24T12:09:43Z",
-    "updated_at": "2026-11-28T17:19:15Z",
+    "updated_at": "2026-12-16T01:45:41Z",
     "name": "raditian-free-hugo-theme",
     "description": "Raditian Hugo Theme for Personal Websites",
     "html_url": "https://github.com/radity/raditian-free-hugo-theme",
-    "stargazers_count": 319
+    "stargazers_count": 320
   },
   "github.com/rafed/BlogRa": {
     "id": 322850803,
@@ -4412,11 +4664,11 @@
   "github.com/razonyang/hugo-theme-bootstrap": {
     "id": 304332853,
     "created_at": "2020-10-15T13:20:45Z",
-    "updated_at": "2026-12-06T10:57:47Z",
+    "updated_at": "2026-12-09T21:57:45Z",
     "name": "hugo-theme-bootstrap",
     "description": "A fast, responsive, multipurpose and feature-rich Hugo theme.",
     "html_url": "https://github.com/razonyang/hugo-theme-bootstrap",
-    "stargazers_count": 556
+    "stargazers_count": 557
   },
   "github.com/realyezhihao/hugo-SakuraChiyo": {
     "id": 961726570,
@@ -4439,20 +4691,20 @@
   "github.com/reuixiy/hugo-theme-meme": {
     "id": 201855709,
     "created_at": "2019-08-12T04:06:21Z",
-    "updated_at": "2026-12-07T06:13:08Z",
+    "updated_at": "2026-12-18T06:09:20Z",
     "name": "hugo-theme-meme",
     "description": "😝 You can’t spell awesome without MemE!",
     "html_url": "https://github.com/reuixiy/hugo-theme-meme",
-    "stargazers_count": 1064
+    "stargazers_count": 1065
   },
   "github.com/rhazdon/hugo-theme-hello-friend-ng": {
     "id": 167668309,
     "created_at": "2019-01-26T08:46:36Z",
-    "updated_at": "2026-11-18T02:44:23Z",
+    "updated_at": "2026-12-19T15:20:55Z",
     "name": "hugo-theme-hello-friend-ng",
     "description": "Pretty basic theme for Hugo that covers all of the essentials. All you have to do is start typing!",
     "html_url": "https://github.com/rhazdon/hugo-theme-hello-friend-ng",
-    "stargazers_count": 1550
+    "stargazers_count": 1553
   },
   "github.com/rhnvrm/bodhi": {
     "id": 265294756,
@@ -4475,11 +4727,11 @@
   "github.com/riglegit/rewired": {
     "id": 1235877997,
     "created_at": "2026-05-11T18:36:41Z",
-    "updated_at": "2026-12-02T20:10:32Z",
+    "updated_at": "2026-12-20T09:22:29Z",
     "name": "rewired",
     "description": "Dark minimal theme for hugo",
     "html_url": "https://github.com/RigleGit/rewired",
-    "stargazers_count": 8
+    "stargazers_count": 11
   },
   "github.com/rijoth/rsimple": {
     "id": 387831988,
@@ -4493,7 +4745,7 @@
   "github.com/rokcso/hugo-bearneo": {
     "id": 917697396,
     "created_at": "2025-01-16T13:34:55Z",
-    "updated_at": "2026-11-26T16:12:32Z",
+    "updated_at": "2026-12-18T08:24:58Z",
     "name": "hugo-bearneo",
     "description": "A feature-rich Hugo theme ported from Hugo Bear Blog, originally based on ʕ•ᴥ•ʔ Bear Blog, offering upvote buttons, elegant TOC, and UX refinements.",
     "html_url": "https://github.com/rokcso/hugo-bearneo",
@@ -4529,11 +4781,11 @@
   "github.com/runningstream/hugograyscale": {
     "id": 148952560,
     "created_at": "2018-09-16T01:12:43Z",
-    "updated_at": "2026-11-09T12:03:59Z",
+    "updated_at": "2026-12-16T01:45:32Z",
     "name": "hugograyscale",
     "description": "A multi-section single page theme intended as a landing page.  This is derived from the startbootstrap-grayscale theme.",
     "html_url": "https://github.com/runningstream/hugograyscale",
-    "stargazers_count": 48
+    "stargazers_count": 49
   },
   "github.com/rz3n/hugo-theme-freshstart": {
     "id": 285397747,
@@ -4601,11 +4853,11 @@
   "github.com/samrobbins85/hugo-developer-portfolio": {
     "id": 231086321,
     "created_at": "2019-12-31T12:37:03Z",
-    "updated_at": "2026-11-20T16:06:02Z",
+    "updated_at": "2026-12-10T01:24:54Z",
     "name": "hugo-developer-portfolio",
     "description": "A theme for a developer portfolio made with Hugo",
     "html_url": "https://github.com/samrobbins85/hugo-developer-portfolio",
-    "stargazers_count": 78
+    "stargazers_count": 79
   },
   "github.com/sbruder/spectral": {
     "id": 111731614,
@@ -4673,7 +4925,7 @@
   "github.com/sergeyklay/gohugo-theme-ed": {
     "id": 474356339,
     "created_at": "2022-03-26T13:30:01Z",
-    "updated_at": "2026-11-18T19:31:04Z",
+    "updated_at": "2026-12-10T16:05:55Z",
     "name": "gohugo-theme-ed",
     "description": "Ed: A theme for Hugo Sites",
     "html_url": "https://github.com/sergeyklay/gohugo-theme-ed",
@@ -4826,11 +5078,11 @@
   "github.com/spf13/hyde": {
     "id": 20112077,
     "created_at": "2014-05-23T19:47:51Z",
-    "updated_at": "2026-12-05T01:02:25Z",
+    "updated_at": "2026-12-18T20:37:29Z",
     "name": "hyde",
     "description": "Port of Mdo's excellent theme to Hugo",
     "html_url": "https://github.com/spf13/hyde",
-    "stargazers_count": 631
+    "stargazers_count": 630
   },
   "github.com/splch/hugo-simplecss": {
     "id": 482669984,
@@ -4877,6 +5129,15 @@
     "html_url": "https://github.com/sudorook/capsule",
     "stargazers_count": 24
   },
+  "github.com/supertj/readable-resume-hugo": {
+    "id": 1442022111,
+    "created_at": "2026-11-01T16:40:31Z",
+    "updated_at": "2026-11-01T16:41:52Z",
+    "name": "readable-resume-hugo",
+    "description": "One-page resume theme for Hugo, with the Classic layout from ReadableResume",
+    "html_url": "https://github.com/supertj/readable-resume-hugo",
+    "stargazers_count": 0
+  },
   "github.com/surajmandalcell/potato-dark": {
     "id": 126984930,
     "created_at": "2018-03-27T12:45:26Z",
@@ -4889,11 +5150,11 @@
   "github.com/taikii/whiteplain": {
     "id": 115015872,
     "created_at": "2017-12-21T14:43:28Z",
-    "updated_at": "2026-11-27T16:34:31Z",
+    "updated_at": "2026-12-13T16:50:40Z",
     "name": "whiteplain",
     "description": "Simple and Functional Hugo theme.",
     "html_url": "https://github.com/taikii/whiteplain",
-    "stargazers_count": 147
+    "stargazers_count": 148
   },
   "github.com/tastaturtier/someparts-hugo": {
     "id": 239798818,
@@ -4943,11 +5204,11 @@
   "github.com/that-daniel/nuno": {
     "id": 1367048514,
     "created_at": "2026-09-12T07:04:30Z",
-    "updated_at": "2026-12-07T03:10:13Z",
+    "updated_at": "2026-12-11T22:22:38Z",
     "name": "nuno",
     "description": "Minimalist, dark-first Hugo theme. Nunito only, four palettes, typed masthead, ⌘K search.",
     "html_url": "https://github.com/that-daniel/nuno",
-    "stargazers_count": 10
+    "stargazers_count": 11
   },
   "github.com/the2ne/hugo-frais": {
     "id": 70173187,
@@ -4970,11 +5231,20 @@
   "github.com/thegeeklab/hugo-geekdoc": {
     "id": 231097194,
     "created_at": "2019-12-31T13:53:04Z",
-    "updated_at": "2026-11-09T17:21:53Z",
+    "updated_at": "2026-12-18T01:06:35Z",
     "name": "hugo-geekdoc",
     "description": "Hugo theme made for documentation",
     "html_url": "https://github.com/thegeeklab/hugo-geekdoc",
-    "stargazers_count": 545
+    "stargazers_count": 546
+  },
+  "github.com/themesdev/hugo-theme-quire": {
+    "id": 1468917561,
+    "created_at": "2026-11-23T15:04:40Z",
+    "updated_at": "2026-11-28T09:53:07Z",
+    "name": "hugo-theme-quire",
+    "description": "Quire: a Tailwind CSS v4 blog theme for Hugo, by themes.dev. Works with Hugo alone.",
+    "html_url": "https://github.com/themesdev/hugo-theme-quire",
+    "stargazers_count": 0
   },
   "github.com/thingsym/hugo-theme-techdoc": {
     "id": 123775108,
@@ -4984,6 +5254,15 @@
     "description": "The Techdoc is a Hugo Theme for technical documentation.",
     "html_url": "https://github.com/thingsym/hugo-theme-techdoc",
     "stargazers_count": 233
+  },
+  "github.com/tiennm99/nocturne": {
+    "id": 1465213927,
+    "created_at": "2026-11-20T09:09:40Z",
+    "updated_at": "2026-11-20T10:18:01Z",
+    "name": "nocturne",
+    "description": "Hugo blog and portfolio theme with Vietnamese-first typography, dark mode, Pagefind search and Giscus comments",
+    "html_url": "https://github.com/tiennm99/nocturne",
+    "stargazers_count": 0
   },
   "github.com/tohn/linkshrubbery": {
     "id": 379481389,
@@ -4997,20 +5276,20 @@
   "github.com/tom2almighty/hugo-narrow": {
     "id": 995995503,
     "created_at": "2025-06-04T09:57:16Z",
-    "updated_at": "2026-11-09T06:05:19Z",
+    "updated_at": "2026-12-17T04:37:28Z",
     "name": "hugo-narrow",
     "description": "A Modern Hugo Theme with Multiple Color Schemes - Built on TailwindCSS 4.",
     "html_url": "https://github.com/tom2almighty/hugo-narrow",
-    "stargazers_count": 231
+    "stargazers_count": 229
   },
   "github.com/tomowang/hugo-theme-tailwind": {
     "id": 708135196,
     "created_at": "2023-10-21T16:20:37Z",
-    "updated_at": "2026-12-07T20:54:38Z",
+    "updated_at": "2026-12-17T04:38:19Z",
     "name": "hugo-theme-tailwind",
     "description": "Clean card Hugo theme for blog, created by using tailwindcss",
     "html_url": "https://github.com/tomowang/hugo-theme-tailwind",
-    "stargazers_count": 170
+    "stargazers_count": 169
   },
   "github.com/tomwrw/austere-theme-hugo": {
     "id": 1361533104,
@@ -5039,14 +5318,23 @@
     "html_url": "https://github.com/tummychow/lanyon-hugo",
     "stargazers_count": 160
   },
+  "github.com/tvanicraath/hugo-theme-tkwa": {
+    "id": 1477445762,
+    "created_at": "2026-11-30T06:16:44Z",
+    "updated_at": "2026-12-19T07:15:47Z",
+    "name": "hugo-theme-tkwa",
+    "description": "A self-contained minimalist Hugo theme based on Tokiwa",
+    "html_url": "https://github.com/tvanicraath/hugo-theme-tkwa",
+    "stargazers_count": 0
+  },
   "github.com/tylerjlawson/port-hugo": {
     "id": 333993112,
     "created_at": "2021-01-29T00:28:46Z",
-    "updated_at": "2026-11-24T04:41:06Z",
+    "updated_at": "2026-12-09T06:38:19Z",
     "name": "port-hugo",
     "description": "A simple portfolio",
     "html_url": "https://github.com/tylersayshi/port-hugo",
-    "stargazers_count": 34
+    "stargazers_count": 33
   },
   "github.com/tylerjlawson/simple-resume": {
     "id": 302208025,
@@ -5114,11 +5402,11 @@
   "github.com/vaga/hugo-theme-m10c": {
     "id": 166530704,
     "created_at": "2019-01-19T09:43:35Z",
-    "updated_at": "2026-12-03T05:18:21Z",
+    "updated_at": "2026-12-18T21:09:52Z",
     "name": "hugo-theme-m10c",
     "description": "A minimalistic (m10c) blog theme for Hugo",
     "html_url": "https://github.com/vaga/hugo-theme-m10c",
-    "stargazers_count": 527
+    "stargazers_count": 525
   },
   "github.com/victoriadrake/hugo-theme-introduction": {
     "id": 84793453,
@@ -5150,20 +5438,20 @@
   "github.com/victoriadrake/neofeed-theme/v2": {
     "id": 327305114,
     "created_at": "2021-01-06T12:29:19Z",
-    "updated_at": "2026-11-04T14:18:53Z",
+    "updated_at": "2026-12-12T22:48:38Z",
     "name": "neofeed-theme",
     "description": "A personal feed for Neocities, GitHub Pages, or anywhere else, built with Hugo. #IndieWeb friendly and all yours. It's better than Twitter.",
     "html_url": "https://github.com/victoriadrake/neofeed-theme",
-    "stargazers_count": 111
+    "stargazers_count": 112
   },
   "github.com/vimux/blank": {
     "id": 70945463,
     "created_at": "2016-10-14T20:36:04Z",
-    "updated_at": "2026-12-05T01:39:06Z",
+    "updated_at": "2026-12-15T05:24:43Z",
     "name": "blank",
     "description": "Starter Hugo theme for use as a template for building custom themes",
     "html_url": "https://github.com/Vimux/blank",
-    "stargazers_count": 245
+    "stargazers_count": 246
   },
   "github.com/vinooganesh/hugo-ink": {
     "id": 1160098205,
@@ -5240,11 +5528,11 @@
   "github.com/willfaught/paige": {
     "id": 533992766,
     "created_at": "2022-09-08T00:43:48Z",
-    "updated_at": "2026-12-03T19:59:25Z",
+    "updated_at": "2026-12-20T00:25:21Z",
     "name": "paige",
     "description": "Powerful, pliable pixel perfection. An advanced Hugo theme.",
     "html_url": "https://github.com/willfaught/paige",
-    "stargazers_count": 320
+    "stargazers_count": 322
   },
   "github.com/wlh320/hugo-theme-hulga": {
     "id": 312607290,
@@ -5321,11 +5609,11 @@
   "github.com/xiaoheiAh/hugo-theme-pure": {
     "id": 211669990,
     "created_at": "2019-09-29T13:48:46Z",
-    "updated_at": "2026-11-25T18:59:18Z",
+    "updated_at": "2026-12-18T20:37:30Z",
     "name": "hugo-theme-pure",
     "description": "A pure theme for Hugo",
     "html_url": "https://github.com/xiaoheiAh/hugo-theme-pure",
-    "stargazers_count": 261
+    "stargazers_count": 260
   },
   "github.com/xioyito/NewBee": {
     "id": 506162975,
@@ -5342,7 +5630,7 @@
     "updated_at": "2026-07-26T11:22:04Z",
     "name": "Vno-Hugo",
     "description": "Vno on Hugo.",
-    "html_url": "https://github.com/xslingcn/Vno-Hugo",
+    "html_url": "https://github.com/xslings/Vno-Hugo",
     "stargazers_count": 17
   },
   "github.com/yanlinlin82/simple-style": {
@@ -5357,16 +5645,16 @@
   "github.com/yassi/hugo-theme-yassi": {
     "id": 853996605,
     "created_at": "2024-09-08T05:41:23Z",
-    "updated_at": "2026-09-28T13:08:50Z",
+    "updated_at": "2026-12-09T06:31:15Z",
     "name": "hugo-theme-yassi",
     "description": "Theme used for personal site yassi.dev",
     "html_url": "https://github.com/yassi/hugo-theme-yassi",
-    "stargazers_count": 12
+    "stargazers_count": 11
   },
   "github.com/yezihack/kong-htop": {
     "id": 1081056131,
     "created_at": "2025-10-22T08:46:21Z",
-    "updated_at": "2026-12-04T13:39:11Z",
+    "updated_at": "2026-12-16T09:42:40Z",
     "name": "kong-htop",
     "description": "一个优雅、现代的 Hugo 主题，采用毛玻璃视觉，极简布局与细腻动效兼顾阅读体验与展示美感。An elegant, modern Hugo theme with frosted-glass aesthetics",
     "html_url": "https://github.com/yezihack/kong-htop",
@@ -5375,7 +5663,7 @@
   "github.com/yihui/hugo-xmag": {
     "id": 96737943,
     "created_at": "2017-07-10T05:09:20Z",
-    "updated_at": "2026-11-04T18:22:37Z",
+    "updated_at": "2026-12-20T11:38:34Z",
     "name": "hugo-xmag",
     "description": "A minimal magazine theme for Hugo",
     "html_url": "https://github.com/yihui/hugo-xmag",
@@ -5384,11 +5672,11 @@
   "github.com/yihui/hugo-xmin": {
     "id": 94504324,
     "created_at": "2017-06-16T04:13:22Z",
-    "updated_at": "2026-12-06T10:32:57Z",
+    "updated_at": "2026-12-20T21:28:25Z",
     "name": "hugo-xmin",
     "description": "eXtremely Minimal Hugo theme: about 140 lines of code in total, including HTML and CSS (with no dependencies)",
     "html_url": "https://github.com/yihui/hugo-xmin",
-    "stargazers_count": 983
+    "stargazers_count": 985
   },
   "github.com/yiming-m/scholar-lite": {
     "id": 1041597011,
@@ -5492,7 +5780,7 @@
   "github.com/zeon-studio/hugoplate": {
     "id": 645295049,
     "created_at": "2023-05-25T10:41:33Z",
-    "updated_at": "2026-12-04T11:16:51Z",
+    "updated_at": "2026-12-20T00:26:40Z",
     "name": "hugoplate",
     "description": "Hugoplate is a free starter template built with Hugo and Tailwind CSS v4.0 that will save you hours of work.",
     "html_url": "https://github.com/zeon-studio/hugoplate",
@@ -5528,20 +5816,20 @@
   "github.com/zerostaticthemes/hugo-winston-theme": {
     "id": 297195864,
     "created_at": "2020-09-21T01:16:08Z",
-    "updated_at": "2026-12-07T04:34:10Z",
+    "updated_at": "2026-12-09T11:17:38Z",
     "name": "hugo-winston-theme",
     "description": "A minimal and bold blog theme for Hugo",
     "html_url": "https://github.com/zerostaticthemes/hugo-winston-theme",
-    "stargazers_count": 300
+    "stargazers_count": 299
   },
   "github.com/zetxek/adritian-free-hugo-theme": {
     "id": 261477216,
     "created_at": "2020-05-05T13:25:13Z",
-    "updated_at": "2026-11-25T09:04:19Z",
+    "updated_at": "2026-12-11T02:34:31Z",
     "name": "adritian-free-hugo-theme",
     "description": "Adritian - High performance Hugo Theme for Personal Websites. With job experience, portfolio, dark/light theme, blog, multi-language and best frontend practices out of the box.",
     "html_url": "https://github.com/zetxek/adritian-free-hugo-theme",
-    "stargazers_count": 227
+    "stargazers_count": 228
   },
   "github.com/zetxek/systemone": {
     "id": 1377578258,
@@ -5555,11 +5843,11 @@
   "github.com/zhaohuabing/hugo-theme-cleanwhite": {
     "id": 137584400,
     "created_at": "2018-06-16T13:57:14Z",
-    "updated_at": "2026-11-29T16:19:10Z",
+    "updated_at": "2026-12-15T23:20:08Z",
     "name": "hugo-theme-cleanwhite",
     "description": "A clean, elegant blog theme for hugo",
     "html_url": "https://github.com/zhaohuabing/hugo-theme-cleanwhite",
-    "stargazers_count": 828
+    "stargazers_count": 827
   },
   "github.com/zhe/hugo-theme-slim": {
     "id": 34523524,
@@ -5573,11 +5861,11 @@
   "github.com/zjedi/hugo-scroll": {
     "id": 277762663,
     "created_at": "2020-07-07T08:37:56Z",
-    "updated_at": "2026-09-15T07:09:11Z",
+    "updated_at": "2026-12-14T22:08:52Z",
     "name": "hugo-scroll",
     "description": "Clean, responsive, single-page Hugo website theme.",
     "html_url": "https://github.com/zjedi/hugo-scroll",
-    "stargazers_count": 338
+    "stargazers_count": 339
   },
   "github.com/zkreations/hudocs": {
     "id": 541643497,
@@ -5742,6 +6030,15 @@
     "stargazers_count": 0
   },
   "gitlab.com/toryanderson/hugo-icarus": {
+    "id": 0,
+    "created_at": "0001-01-01T00:00:00Z",
+    "updated_at": "0001-01-01T00:00:00Z",
+    "name": "",
+    "description": "",
+    "html_url": "",
+    "stargazers_count": 0
+  },
+  "gitlab.com/wesleysinks/eldandocs": {
     "id": 0,
     "created_at": "0001-01-01T00:00:00Z",
     "updated_at": "0001-01-01T00:00:00Z",

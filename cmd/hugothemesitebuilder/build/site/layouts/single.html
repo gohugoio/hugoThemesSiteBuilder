@@ -2,7 +2,7 @@
   <div class="relative isolate overflow-hidden min-h-screen">
     {{ template "prevnext-button" . }}
     <div class="mx-auto max-w-7xl px-6 pt-10 lg:flex lg:px-8">
-      <div class="mx-auto max-w-2xl lg:mx-0 lg:shrink-0 lg:pt-8">
+      <div class="mx-auto max-w-2xl lg:mx-0 lg:max-w-md lg:shrink-0 lg:pt-8 xl:max-w-lg">
         <h1
           class="text-5xl font-semibold tracking-tight text-pretty text-gray-900  dark:text-gray-100">
           {{ .Title }}
@@ -48,7 +48,7 @@
         </div>
       </div>
       <div
-        class="mx-auto pt-16 lg:pt-24  flex max-w-2xl  lg:mt-0 lg:mr-0 lg:ml-18 md:max-w-none lg:flex-none">
+        class="mx-auto pt-16 lg:pt-24  flex max-w-2xl  lg:mt-0 lg:mr-0 lg:ml-18 md:max-w-none">
         {{ $img := (.Resources.ByType "image").GetMatch "*screen*" }}
         {{ if $img }}
           {{ partial "helpers/picture.html" (dict

@@ -44,6 +44,12 @@
         "ignoreConfig": true,
         "ignoreImports": true,
         "noMounts": true,
+        "path": "github.com/004822/hugo-book-club"
+      },
+      {
+        "ignoreConfig": true,
+        "ignoreImports": true,
+        "noMounts": true,
         "path": "github.com/10mohi6/hugo-theme-simple-blog"
       },
       {
@@ -87,6 +93,12 @@
         "ignoreImports": true,
         "noMounts": true,
         "path": "github.com/7ma7X/HugoTeX"
+      },
+      {
+        "ignoreConfig": true,
+        "ignoreImports": true,
+        "noMounts": true,
+        "path": "github.com/A7med7x7/hugo-theme-afterword"
       },
       {
         "ignoreConfig": true,
@@ -230,6 +242,12 @@
         "ignoreConfig": true,
         "ignoreImports": true,
         "noMounts": true,
+        "path": "github.com/amyuki/hugo-theme-foliogrid"
+      },
+      {
+        "ignoreConfig": true,
+        "ignoreImports": true,
+        "noMounts": true,
         "path": "github.com/ananthb/jughead"
       },
       {
@@ -362,6 +380,12 @@
         "ignoreConfig": true,
         "ignoreImports": true,
         "noMounts": true,
+        "path": "github.com/basteez/hugo-theme-stage"
+      },
+      {
+        "ignoreConfig": true,
+        "ignoreImports": true,
+        "noMounts": true,
         "path": "github.com/bect/kopi"
       },
       {
@@ -381,6 +405,12 @@
         "ignoreImports": true,
         "noMounts": true,
         "path": "github.com/bep/gallerydeluxe"
+      },
+      {
+        "ignoreConfig": true,
+        "ignoreImports": true,
+        "noMounts": true,
+        "path": "github.com/BerBai/inkstone"
       },
       {
         "ignoreConfig": true,
@@ -434,6 +464,12 @@
         "ignoreConfig": true,
         "ignoreImports": true,
         "noMounts": true,
+        "path": "github.com/boreasward/Inkwell"
+      },
+      {
+        "ignoreConfig": true,
+        "ignoreImports": true,
+        "noMounts": true,
         "path": "github.com/bowman2001/perplex"
       },
       {
@@ -453,6 +489,12 @@
         "ignoreImports": true,
         "noMounts": true,
         "path": "github.com/bul-ikana/hugo-cards"
+      },
+      {
+        "ignoreConfig": true,
+        "ignoreImports": true,
+        "noMounts": true,
+        "path": "github.com/byanthny/yugo"
       },
       {
         "ignoreConfig": true,
@@ -644,6 +686,12 @@
         "ignoreConfig": true,
         "ignoreImports": true,
         "noMounts": true,
+        "path": "github.com/coolapso/hugo-theme-dockleaf"
+      },
+      {
+        "ignoreConfig": true,
+        "ignoreImports": true,
+        "noMounts": true,
         "path": "github.com/coolapso/hugo-theme-hello-4s3ti"
       },
       {
@@ -663,6 +711,12 @@
         "ignoreImports": true,
         "noMounts": true,
         "path": "github.com/cowboysmall-tools/hugo-devresume-theme"
+      },
+      {
+        "ignoreConfig": true,
+        "ignoreImports": true,
+        "noMounts": true,
+        "path": "github.com/cpalau/chirpy-hugo"
       },
       {
         "ignoreConfig": true,
@@ -819,6 +873,12 @@
         "ignoreImports": true,
         "noMounts": true,
         "path": "github.com/ddritzenhoff/ritzy"
+      },
+      {
+        "ignoreConfig": true,
+        "ignoreImports": true,
+        "noMounts": true,
+        "path": "github.com/DejavuMoe/hugo-theme-icy"
       },
       {
         "ignoreConfig": true,
@@ -1070,6 +1130,12 @@
         "ignoreConfig": true,
         "ignoreImports": true,
         "noMounts": true,
+        "path": "github.com/formgong-hq/lattice-hugo-theme"
+      },
+      {
+        "ignoreConfig": true,
+        "ignoreImports": true,
+        "noMounts": true,
         "path": "github.com/fourtyone11/origin-hugo-theme"
       },
       {
@@ -1089,6 +1155,12 @@
         "ignoreImports": true,
         "noMounts": true,
         "path": "github.com/fducat18/hugo-air"
+      },
+      {
+        "ignoreConfig": true,
+        "ignoreImports": true,
+        "noMounts": true,
+        "path": "github.com/FPGArtktic/hugo-theme-c64-boot"
       },
       {
         "ignoreConfig": true,
@@ -1119,6 +1191,12 @@
         "ignoreImports": true,
         "noMounts": true,
         "path": "github.com/g1eny0ung/hugo-theme-dream"
+      },
+      {
+        "ignoreConfig": true,
+        "ignoreImports": true,
+        "noMounts": true,
+        "path": "github.com/gaijinblog/engawa"
       },
       {
         "ignoreConfig": true,
@@ -1238,6 +1316,12 @@
         "ignoreConfig": true,
         "ignoreImports": true,
         "noMounts": true,
+        "path": "github.com/gunsnprices/hugo-theme-range-log"
+      },
+      {
+        "ignoreConfig": true,
+        "ignoreImports": true,
+        "noMounts": true,
         "path": "github.com/gurusabarish/hugo-profile"
       },
       {
@@ -1317,6 +1401,12 @@
         "ignoreImports": true,
         "noMounts": true,
         "path": "github.com/heyeshuang/hugo-theme-tokiwa"
+      },
+      {
+        "ignoreConfig": true,
+        "ignoreImports": true,
+        "noMounts": true,
+        "path": "github.com/hollson/hugo-theme-dooz"
       },
       {
         "ignoreConfig": true,
@@ -1587,6 +1677,18 @@
         "ignoreImports": true,
         "noMounts": true,
         "path": "github.com/jakewies/hugo-theme-codex"
+      },
+      {
+        "ignoreConfig": true,
+        "ignoreImports": true,
+        "noMounts": true,
+        "path": "github.com/jamesejr/hugo-theme-condensate"
+      },
+      {
+        "ignoreConfig": true,
+        "ignoreImports": true,
+        "noMounts": true,
+        "path": "github.com/jameseriksen74/hugo-theme-zapline"
       },
       {
         "ignoreConfig": true,
@@ -1958,7 +2060,19 @@
         "ignoreConfig": true,
         "ignoreImports": true,
         "noMounts": true,
+        "path": "github.com/listofbooks-net/hugo-theme-readerly"
+      },
+      {
+        "ignoreConfig": true,
+        "ignoreImports": true,
+        "noMounts": true,
         "path": "github.com/liuzc/LeaveIt"
+      },
+      {
+        "ignoreConfig": true,
+        "ignoreImports": true,
+        "noMounts": true,
+        "path": "github.com/LittleWin8/pixel-blog-hugo"
       },
       {
         "ignoreConfig": true,
@@ -2031,6 +2145,18 @@
         "ignoreImports": true,
         "noMounts": true,
         "path": "github.com/m03315/nomad-tech"
+      },
+      {
+        "ignoreConfig": true,
+        "ignoreImports": true,
+        "noMounts": true,
+        "path": "github.com/m0hss/Prestige"
+      },
+      {
+        "ignoreConfig": true,
+        "ignoreImports": true,
+        "noMounts": true,
+        "path": "github.com/m0hss/strip"
       },
       {
         "ignoreConfig": true,
@@ -2126,6 +2252,12 @@
         "ignoreConfig": true,
         "ignoreImports": true,
         "noMounts": true,
+        "path": "github.com/mathscantor/hugo-theme-avid-reader"
+      },
+      {
+        "ignoreConfig": true,
+        "ignoreImports": true,
+        "noMounts": true,
         "path": "github.com/mathscantor/hugo-theme-kiyomi-portfolio"
       },
       {
@@ -2157,6 +2289,12 @@
         "ignoreImports": true,
         "noMounts": true,
         "path": "github.com/mavidser/hugo-rocinante"
+      },
+      {
+        "ignoreConfig": true,
+        "ignoreImports": true,
+        "noMounts": true,
+        "path": "github.com/maxfettinger/vitrine"
       },
       {
         "ignoreConfig": true,
@@ -2205,6 +2343,12 @@
         "ignoreImports": true,
         "noMounts": true,
         "path": "github.com/medialesson/hugo-theme-event"
+      },
+      {
+        "ignoreConfig": true,
+        "ignoreImports": true,
+        "noMounts": true,
+        "path": "github.com/mehdilaruelle/hugo-theme-hello-friend-ai/v5"
       },
       {
         "ignoreConfig": true,
@@ -2349,6 +2493,12 @@
         "ignoreImports": true,
         "noMounts": true,
         "path": "github.com/mrmierzejewski/hugo-theme-console"
+      },
+      {
+        "ignoreConfig": true,
+        "ignoreImports": true,
+        "noMounts": true,
+        "path": "github.com/mrizkimaulidan/lugas"
       },
       {
         "ignoreConfig": true,
@@ -3008,6 +3158,12 @@
         "ignoreConfig": true,
         "ignoreImports": true,
         "noMounts": true,
+        "path": "github.com/ShortArrow/hugo-theme-bestiary"
+      },
+      {
+        "ignoreConfig": true,
+        "ignoreImports": true,
+        "noMounts": true,
         "path": "github.com/siegerts/hugo-theme-basic"
       },
       {
@@ -3152,6 +3308,12 @@
         "ignoreConfig": true,
         "ignoreImports": true,
         "noMounts": true,
+        "path": "github.com/supertj/readable-resume-hugo"
+      },
+      {
+        "ignoreConfig": true,
+        "ignoreImports": true,
+        "noMounts": true,
         "path": "github.com/surajmandalcell/potato-dark"
       },
       {
@@ -3224,6 +3386,12 @@
         "ignoreConfig": true,
         "ignoreImports": true,
         "noMounts": true,
+        "path": "github.com/themesdev/hugo-theme-quire"
+      },
+      {
+        "ignoreConfig": true,
+        "ignoreImports": true,
+        "noMounts": true,
         "path": "github.com/ThemeTony/hugo-theme-tony"
       },
       {
@@ -3237,6 +3405,12 @@
         "ignoreImports": true,
         "noMounts": true,
         "path": "github.com/thingsym/hugo-theme-techdoc"
+      },
+      {
+        "ignoreConfig": true,
+        "ignoreImports": true,
+        "noMounts": true,
+        "path": "github.com/tiennm99/nocturne"
       },
       {
         "ignoreConfig": true,
@@ -3273,6 +3447,12 @@
         "ignoreImports": true,
         "noMounts": true,
         "path": "github.com/tummychow/lanyon-hugo"
+      },
+      {
+        "ignoreConfig": true,
+        "ignoreImports": true,
+        "noMounts": true,
+        "path": "github.com/tvanicraath/hugo-theme-tkwa"
       },
       {
         "ignoreConfig": true,
@@ -3806,6 +3986,12 @@
         "ignoreConfig": true,
         "ignoreImports": true,
         "noMounts": true,
+        "path": "gitlab.com/wesleysinks/eldandocs"
+      },
+      {
+        "ignoreConfig": true,
+        "ignoreImports": true,
+        "noMounts": true,
         "path": "gitlab.com/writeonlyhugo/writeonlyhugo-theme"
       },
       {
@@ -3849,6 +4035,18 @@
         "ignoreImports": true,
         "noMounts": true,
         "path": "github.com/anastasiiaxfr/soft-serve-fe-2"
+      },
+      {
+        "ignoreConfig": true,
+        "ignoreImports": true,
+        "noMounts": true,
+        "path": "github.com/hellofuji/retro-fusion"
+      },
+      {
+        "ignoreConfig": true,
+        "ignoreImports": true,
+        "noMounts": true,
+        "path": "github.com/conanzhangtech/mksite"
       }
     ]
   }

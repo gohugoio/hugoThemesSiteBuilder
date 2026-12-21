@@ -1,17 +1,62 @@
 [build]
-  base    = "cmd/hugothemesitebuilder/build/site"
-  publish = "public"
-  command = "./build.sh"
-  ignore  = "/bin/false"
+	base    = "cmd/hugothemesitebuilder/build/site"
+	publish = "public"
+	command = "./build.sh"
+	ignore  = "/bin/false"
 
-  # No need to specify environment variables for each context (production, deploy-preview & branch-deploy).
-  # From https://docs.netlify.com/configure-builds/file-based-configuration/#deploy-contexts
-  #   any property of a context-aware key, such as [build] or [[plugins]], will be applied to all contexts 
-  #   unless the same property key is present in a more specific context.
+	# No need to specify environment variables for each context (production, deploy-preview & branch-deploy).
+	# From https://docs.netlify.com/configure-builds/file-based-configuration/#deploy-contexts
+	#   any property of a context-aware key, such as [build] or [[plugins]], will be applied to all contexts 
+	#   unless the same property key is present in a more specific context.
 
-  [build.environment]
-    HUGO_VERSION = "0.171.2"
-    GO_VERSION   = "1.26.0"
-    # Uncomment to leave the themes of one or more unstable Git hosts out
-    # of the build (they will be missing from the site until removed again).
-    # HUGO_THEMES_SKIP_HOSTS = "codeberg.org"
+	[build.environment]
+		HUGO_VERSION = "0.172.0"
+		GO_VERSION   = "1.26.0"
+
+[[headers]]
+	# Uncomment to leave the themes of one or more unstable Git hosts out
+	# of the build (they will be missing from the site until removed again).
+	# HUGO_THEMES_SKIP_HOSTS = "codeberg.org"
+	for = "/*.jpg"
+
+	[headers.values]
+		Cache-Control = "public, max-age=31536000"
+
+[[headers]]
+	for = "/*.png"
+
+	[headers.values]
+		Cache-Control = "public, max-age=31536000"
+
+[[headers]]
+	for = "/*.css"
+
+	[headers.values]
+		Cache-Control = "public, max-age=31536000"
+
+[[headers]]
+	for = "/*.js"
+
+	[headers.values]
+		Cache-Control = "public, max-age=31536000"
+
+[[headers]]
+	for = "/*.ttf"
+
+	[headers.values]
+		Cache-Control = "public, max-age=31536000"
+
+[[headers]]
+	for = "/_search/c_*.json"
+	[headers.values]
+		Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+	for = "/_search/r_*.json"
+	[headers.values]
+		Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+	for = "/_search/f_*.json"
+	[headers.values]
+		Cache-Control = "public, max-age=31536000, immutable"
