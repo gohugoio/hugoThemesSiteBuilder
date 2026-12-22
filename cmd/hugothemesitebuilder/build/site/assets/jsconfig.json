@@ -1,0 +1,9 @@
+{
+ "compilerOptions": {
+  "paths": {
+   "*": [
+    "../../../../../../../../../../Library/Caches/hugo_cache/modules/filecache/modules/pkg/mod/github.com/gohugoio/hugo!docs@v0.165.1-0.20261222153738-8b4e41ebad4e/assets/*"
+   ]
+  }
+ }
+}

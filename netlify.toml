@@ -10,7 +10,7 @@
 	#   unless the same property key is present in a more specific context.
 
 	[build.environment]
-		HUGO_VERSION = "0.172.0"
+		HUGO_VERSION = "0.173.0"
 		GO_VERSION   = "1.26.0"
 
 [[headers]]
