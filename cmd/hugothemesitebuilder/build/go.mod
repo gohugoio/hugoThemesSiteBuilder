@@ -179,7 +179,7 @@ require (
 	github.com/chaitanya4vedi/navada v0.0.0-20211223142020-aa7018bddcfc // indirect
 	github.com/chaoming/hugo-saasify-theme v1.0.2 // indirect
 	github.com/chipsenkbeil/grid-side v0.0.0-20170626191754-f5251bfd15a7 // indirect
-	github.com/chipzoller/hugo-clarity v0.0.0-20261222141833-f80b13279f8c // indirect
+	github.com/chipzoller/hugo-clarity v0.0.0-20261223190754-c5875114c5ce // indirect
 	github.com/chollinger93/ink-free v1.4.5 // indirect
 	github.com/chrede88/L1nkr v1.10.0 // indirect
 	github.com/chrede88/qubt v1.6.0 // indirect
@@ -586,7 +586,7 @@ require (
 	github.com/thegeeklab/hugo-geekdoc v5.0.1+incompatible // indirect
 	github.com/themesdev/hugo-theme-quire v1.0.0 // indirect
 	github.com/thingsym/hugo-theme-techdoc v1.1.0 // indirect
-	github.com/tiennm99/nocturne v0.0.0-20261204094429-33cb56f63d3b // indirect
+	github.com/tiennm99/nocturne v0.0.0-20261223082955-d8b218183349 // indirect
 	github.com/tohn/linkshrubbery v0.0.0-20260518061337-a2070400963f // indirect
 	github.com/tom2almighty/hugo-narrow v1.4.1 // indirect
 	github.com/tomowang/hugo-theme-tailwind v0.0.0-20261208064643-6495db99faaa // indirect
@@ -641,7 +641,7 @@ require (
 	github.com/yuis-ice/hugo-kawaii v0.0.0-20260925183437-0195b1da732c // indirect
 	github.com/yursan9/manis-hugo-theme v0.0.0-20230228032349-9e8e09ebfc78 // indirect
 	github.com/zEttOn86/hugo_theme_windy v0.0.0-20240928062706-67ab0c273a76 // indirect
-	github.com/zavarovkv/hugo-mini/v4 v4.0.0 // indirect
+	github.com/zavarovkv/hugo-mini/v4 v4.1.1 // indirect
 	github.com/zenpe/hugo-theme-linen v0.0.0-20260623072403-74128da035a2 // indirect
 	github.com/zenpe/zen v0.0.1 // indirect
 	github.com/zeon-studio/hugoplate v0.0.0-20261214040824-c71c92463d01 // indirect
