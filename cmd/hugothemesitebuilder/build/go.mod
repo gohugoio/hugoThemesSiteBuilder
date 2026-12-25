@@ -124,7 +124,7 @@ require (
 	github.com/alloydwhitlock/huey v0.0.0-20260325205737-89858a4526a9 // indirect
 	github.com/ameio/hugo-arogya-theme v0.0.0-20221008060409-3475116c557e // indirect
 	github.com/amigoer/almanac v0.2.0 // indirect
-	github.com/amyuki/hugo-theme-foliogrid v0.1.4 // indirect
+	github.com/amyuki/hugo-theme-foliogrid v0.2.0 // indirect
 	github.com/ananthb/jughead v1.18.1 // indirect
 	github.com/anantshri/hugo-techie-personal v2.0.1+incompatible // indirect
 	github.com/anastasiiaxfr/cryptoflow v0.0.0-20260507080203-9599684dead1 // indirect
@@ -153,7 +153,7 @@ require (
 	github.com/bep/gallerydeluxe v0.15.1 // indirect
 	github.com/bin16/hugo-theme-island v0.9.0 // indirect
 	github.com/binbinsh/hugo-trainsh v0.0.0-20260506112923-b2ddc5c1cb25 // indirect
-	github.com/binokochumolvarghese/lightbi-hugo v0.0.0-20260827073526-eb0642601a4b // indirect
+	github.com/binokochumolvarghese/lightbi-hugo v0.0.0-20261224075250-92e28471f4a3 // indirect
 	github.com/bjacquemet/personal-web v0.0.0-20230606080827-69cf270ceddf // indirect
 	github.com/blankoworld/hugo_theme_adam_eve v0.0.0-20261018100221-66044304a5df // indirect
 	github.com/boreasward/Inkwell v0.1.2 // indirect
@@ -179,7 +179,7 @@ require (
 	github.com/chaitanya4vedi/navada v0.0.0-20211223142020-aa7018bddcfc // indirect
 	github.com/chaoming/hugo-saasify-theme v1.0.2 // indirect
 	github.com/chipsenkbeil/grid-side v0.0.0-20170626191754-f5251bfd15a7 // indirect
-	github.com/chipzoller/hugo-clarity v0.0.0-20261223190754-c5875114c5ce // indirect
+	github.com/chipzoller/hugo-clarity v0.0.0-20261224230008-d4f221006f50 // indirect
 	github.com/chollinger93/ink-free v1.4.5 // indirect
 	github.com/chrede88/L1nkr v1.10.0 // indirect
 	github.com/chrede88/qubt v1.6.0 // indirect
@@ -228,7 +228,7 @@ require (
 	github.com/desmondlzy/bloggraph v0.0.0-20251203233345-c18aca2c9fb9 // indirect
 	github.com/devcows/hugo-universal-theme v0.0.0-20260316155541-d3000904ec2d // indirect
 	github.com/dewittn/hugo-html5up-alpha v0.0.0-20200529171052-b921f3bccb74 // indirect
-	github.com/dillonzq/LoveIt v0.4.4 // indirect
+	github.com/dillonzq/LoveIt v0.4.5 // indirect
 	github.com/dipeshsingh253/saral v0.0.0-20240617064024-edfa5cdb2aa5 // indirect
 	github.com/discaptive/hugo-discaptive v0.0.0-20250315104223-79bc61d63c00 // indirect
 	github.com/diwao/hestia-pure v0.0.0-20260517132503-87413b1adf84 // indirect
@@ -418,7 +418,7 @@ require (
 	github.com/mansoorbarri/roadster v0.0.0-20260330013217-cf57f17ee5a5 // indirect
 	github.com/maolonglong/hugo-simple v0.0.0-20261122042646-eaca24a64ef3 // indirect
 	github.com/marcanuy/simpleit-hugo-theme v0.0.0-20260212212648-108138d713d5 // indirect
-	github.com/marcelorodrigo/hugo-fortyten v3.1.1+incompatible // indirect
+	github.com/marcelorodrigo/hugo-fortyten v4.0.1+incompatible // indirect
 	github.com/marketempower/axiom v0.9.0 // indirect
 	github.com/math-queiroz/rusty-typewriter v0.0.0-20261028122647-3e440abdef5c // indirect
 	github.com/mathscantor/hugo-theme-avid-reader v0.0.0-20261105142250-c36a824e6fa4 // indirect
@@ -491,7 +491,7 @@ require (
 	github.com/opera7133/Blonde v0.0.0-20260830030319-785c1ddb0b96 // indirect
 	github.com/opera7133/tella v0.0.0-20260513062636-8b178b3dbcb2 // indirect
 	github.com/opera7133/vnovel v0.0.0-20260219064747-5c26af554a67 // indirect
-	github.com/ouatis/hugo-theme-sigil v0.15.0 // indirect
+	github.com/ouatis/hugo-theme-sigil v1.0.0 // indirect
 	github.com/oxypteros/alpha v1.3.0 // indirect
 	github.com/pacollins/calligraphy v0.0.0-20240926020640-ae396029849e // indirect
 	github.com/panr/hugo-theme-terminal/v4 v4.2.6 // indirect
