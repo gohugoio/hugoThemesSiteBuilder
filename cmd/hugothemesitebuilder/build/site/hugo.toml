@@ -5,6 +5,13 @@ title   = "Hugo Themes"
 # Merge in config from Hugo Docs.
 _merge = "deep"
 
+# From Hugo v0.173.1 this is not merge in with deep merge anymore, so we need to explicitly define the security settings.	
+[security]
+	[security.exec]
+		allow = ['^go$', '^git$', '^node$', '^tailwindcss$']
+	[security.funcs]
+		getenv = ['^HUGO_', '^REPOSITORY_URL$', '^BRANCH$']
+
 [search]
 	_merge    = "none"
 	enable    = true
