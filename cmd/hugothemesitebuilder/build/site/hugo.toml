@@ -5,13 +5,6 @@ title   = "Hugo Themes"
 # Merge in config from Hugo Docs.
 _merge = "deep"
 
-# From Hugo v0.173.1 this is not merge in with deep merge anymore, so we need to explicitly define the security settings.	
-[security]
-	[security.exec]
-		allow = ['^go$', '^git$', '^node$', '^tailwindcss$']
-	[security.funcs]
-		getenv = ['^HUGO_', '^REPOSITORY_URL$', '^BRANCH$']
-
 [search]
 	_merge    = "none"
 	enable    = true
@@ -29,21 +22,12 @@ _merge = "deep"
 [taxonomies]
 	tag = "tags"
 
-# The shared Hugo Docs layouts run the stylesheet through css.TailwindCSS, and
-# Hugo's default security policy does not allow that binary to be executed --
-# note that the default node permissions below it already whitelist tailwindcss,
-# so only the exec list is out of step. Without this the site build fails with
-# `TAILWINDCSS: failed to transform "/css/styles.css" ... access denied`.
+# From Hugo v0.173.1 this is not merge in with deep merge anymore, so we need to explicitly define the security settings.	
 [security]
 	[security.exec]
-		allow = [
-			'^(dart-)?sass$',
-			'^go$',
-			'^git$',
-			'^node$',
-			'^postcss$',
-			'^tailwindcss$',
-		]
+		allow = ['^go$', '^git$', '^node$', '^tailwindcss$']
+	[security.funcs]
+		getenv = ['^HUGO_', '^REPOSITORY_URL$', '^BRANCH$']
 
 [module]
 	[module.hugoVersion]
