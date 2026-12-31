@@ -32,7 +32,7 @@ require (
 	github.com/Blackstareye/stargazer-layout v1.1.2 // indirect
 	github.com/Blunix-GmbH/hugo-theme-blunix v1.0.0 // indirect
 	github.com/CaiJimmy/hugo-theme-stack/v3 v3.34.2 // indirect
-	github.com/ChrisWiegman/kana-hugo-theme v0.0.0-20261227225336-40413d54041d // indirect
+	github.com/ChrisWiegman/kana-hugo-theme v0.0.0-20261230224031-90959ee9faad // indirect
 	github.com/CyrusYip/hugo-theme-yue v0.0.0-20261227224151-69e49c174100 // indirect
 	github.com/D-Sketon/hugo-theme-reimu v0.16.2 // indirect
 	github.com/Daucloud/hugo-theme-void v0.0.0-20260908062151-3db9a58723f3 // indirect
@@ -85,7 +85,7 @@ require (
 	github.com/RCJacH/hugo-webslides v0.0.0-20220223154806-86ef38925f97 // indirect
 	github.com/RealOrangeOne/hugo-theme-revealjs v0.0.0-20180107112825-3edd529faa71 // indirect
 	github.com/RononDex/interstellar-hugo v1.0.0 // indirect
-	github.com/RustyDaemon/rusty-poison v0.0.0-20261205193339-4f6ad0a51121 // indirect
+	github.com/RustyDaemon/rusty-poison v0.0.0-20261230192902-871b5a4cdfaa // indirect
 	github.com/SAGGameDeveloper/hugo-minimalist-spa v0.0.0-20190214084547-2637ff850398 // indirect
 	github.com/ShortArrow/hugo-theme-bestiary v0.19.3 // indirect
 	github.com/Somrat37/somrat v2.0.0+incompatible // indirect
@@ -252,7 +252,7 @@ require (
 	github.com/felicianotech/hugo-theme-lean-launch-page v0.3.0 // indirect
 	github.com/felipecordero/careercanvas v0.0.0-20261122192758-bb7966adf309 // indirect
 	github.com/fiatjaf/classless-hugo v0.0.0-20190708182146-0b99da439e48 // indirect
-	github.com/filipecarneiro/hugo-bootstrap-theme v2.2.20+incompatible // indirect
+	github.com/filipecarneiro/hugo-bootstrap-theme v2.2.21+incompatible // indirect
 	github.com/floyd-li/hugo-theme-itheme v0.0.0-20240108015539-c22b5df3f2d7 // indirect
 	github.com/fncnt/vncnt-hugo v0.0.0-20240422191321-fad7815bc6eb // indirect
 	github.com/forestryio/hugo-theme-novela v0.0.0-20210222084032-5d015eef4c56 // indirect
@@ -287,7 +287,7 @@ require (
 	github.com/gunsnprices/hugo-theme-range-log v0.1.0 // indirect
 	github.com/gurusabarish/hugo-profile v0.0.0-20261011160710-5fc40a91d6ba // indirect
 	github.com/gyorb/hugo-dusk v1.4.0 // indirect
-	github.com/h2dcc/pocket-hugo-theme v0.0.0-20261216124535-5ad9b9d50c3d // indirect
+	github.com/h2dcc/pocket-hugo-theme v0.0.0-20261229164026-ee352b86bf7e // indirect
 	github.com/hadisinaee/avicenna v0.0.0-20210802003840-1412ad1b941f // indirect
 	github.com/half-duplex/hugo-arcana v0.0.0-20251017002235-20ee7d0ada2c // indirect
 	github.com/halogenica/beautifulhugo/v5 v5.3.0 // indirect
