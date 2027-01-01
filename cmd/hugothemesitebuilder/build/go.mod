@@ -32,7 +32,7 @@ require (
 	github.com/Blackstareye/stargazer-layout v1.1.2 // indirect
 	github.com/Blunix-GmbH/hugo-theme-blunix v1.0.0 // indirect
 	github.com/CaiJimmy/hugo-theme-stack/v3 v3.34.2 // indirect
-	github.com/ChrisWiegman/kana-hugo-theme v0.0.0-20261230224031-90959ee9faad // indirect
+	github.com/ChrisWiegman/kana-hugo-theme v0.0.0-20261231024534-66830a737052 // indirect
 	github.com/CyrusYip/hugo-theme-yue v0.0.0-20261227224151-69e49c174100 // indirect
 	github.com/D-Sketon/hugo-theme-reimu v0.16.2 // indirect
 	github.com/Daucloud/hugo-theme-void v0.0.0-20260908062151-3db9a58723f3 // indirect
@@ -179,7 +179,7 @@ require (
 	github.com/chaitanya4vedi/navada v0.0.0-20211223142020-aa7018bddcfc // indirect
 	github.com/chaoming/hugo-saasify-theme v1.0.2 // indirect
 	github.com/chipsenkbeil/grid-side v0.0.0-20170626191754-f5251bfd15a7 // indirect
-	github.com/chipzoller/hugo-clarity v0.0.0-20261229173124-2ccfdfea3c83 // indirect
+	github.com/chipzoller/hugo-clarity v0.0.0-20261231122418-797670d4a020 // indirect
 	github.com/chollinger93/ink-free v1.4.5 // indirect
 	github.com/chrede88/L1nkr v1.10.0 // indirect
 	github.com/chrede88/qubt v1.6.0 // indirect
@@ -227,7 +227,7 @@ require (
 	github.com/derme302/triple-hyde v2026.10.22+incompatible // indirect
 	github.com/desmondlzy/bloggraph v0.0.0-20251203233345-c18aca2c9fb9 // indirect
 	github.com/devcows/hugo-universal-theme v0.0.0-20260316155541-d3000904ec2d // indirect
-	github.com/dewittn/hugo-html5up-alpha v0.0.0-20200529171052-b921f3bccb74 // indirect
+	github.com/dewittn/hugo-html5up-alpha v0.0.0-20261231182802-914558bf5768 // indirect
 	github.com/dillonzq/LoveIt v0.4.5 // indirect
 	github.com/dipeshsingh253/saral v0.0.0-20240617064024-edfa5cdb2aa5 // indirect
 	github.com/discaptive/hugo-discaptive v0.0.0-20250315104223-79bc61d63c00 // indirect
@@ -238,7 +238,7 @@ require (
 	github.com/dplesca/purehugo v0.0.0-20190924072610-5b577adff2e1 // indirect
 	github.com/dsrkafuu/hugo-theme-fuji v2.8.2+incompatible // indirect
 	github.com/dukebarman/dragon-lab v0.0.0-20260719195959-856533c61c73 // indirect
-	github.com/dumindu/E25DX v0.0.0-20261221121559-08c61440dc36 // indirect
+	github.com/dumindu/E25DX v0.0.0-20261231133024-eb7121cb9524 // indirect
 	github.com/edavidaja/docter v0.2.0 // indirect
 	github.com/eddiewebb/hugo-resume v0.0.0-20260903171754-c05485ec4c10 // indirect
 	github.com/elecbrandy/freshpink v0.0.0-20260206022413-d7159cc23c93 // indirect
@@ -287,7 +287,7 @@ require (
 	github.com/gunsnprices/hugo-theme-range-log v0.1.0 // indirect
 	github.com/gurusabarish/hugo-profile v0.0.0-20261011160710-5fc40a91d6ba // indirect
 	github.com/gyorb/hugo-dusk v1.4.0 // indirect
-	github.com/h2dcc/pocket-hugo-theme v0.0.0-20261229164026-ee352b86bf7e // indirect
+	github.com/h2dcc/pocket-hugo-theme v0.0.0-20261231112253-8f10c52dd8e4 // indirect
 	github.com/hadisinaee/avicenna v0.0.0-20210802003840-1412ad1b941f // indirect
 	github.com/half-duplex/hugo-arcana v0.0.0-20251017002235-20ee7d0ada2c // indirect
 	github.com/halogenica/beautifulhugo/v5 v5.3.0 // indirect
@@ -358,7 +358,7 @@ require (
 	github.com/josephhutch/noesis v0.0.0-20261006022554-0ddb430d76be // indirect
 	github.com/joshed-io/reveal-hugo v0.0.0-20260519124615-94e8660849de // indirect
 	github.com/jota-ele-ene/just-me v0.0.0-20221125102733-2ce1d38b8ea3 // indirect
-	github.com/joway/hugo-theme-yinyang v0.0.0-20260912083909-3d5900f87912 // indirect
+	github.com/joway/hugo-theme-yinyang v0.0.0-20261231085738-40c7ec55b62f // indirect
 	github.com/jpanther/congo/v2 v2.14.0 // indirect
 	github.com/jpanther/lynx v1.4.0 // indirect
 	github.com/jpescador/hugo-future-imperfect v0.0.0-20180227143914-020882f6ec36 // indirect
@@ -372,7 +372,7 @@ require (
 	github.com/kaiiiz/hugo-theme-monochrome v6.0.0+incompatible // indirect
 	github.com/kakawait/hugo-tranquilpeak-theme v0.0.0-20220821070134-3b5676afca7e // indirect
 	github.com/kaushalmodi/hugo-bare-min-theme v0.6.0 // indirect
-	github.com/kaushikgopal/henry-hugo v0.0.0-20261221194553-550b35546c18 // indirect
+	github.com/kaushikgopal/henry-hugo v0.0.0-20261230193307-1b95c12bfaff // indirect
 	github.com/kc0bfv/autophugo v0.0.0-20261227211835-97520fe34340 // indirect
 	github.com/kc0bfv/ticky_tacky_dark v0.0.0-20221111221805-f626fbd274d1 // indirect
 	github.com/kdevo/osprey-delight/v5 v5.0.8 // indirect
@@ -500,7 +500,7 @@ require (
 	github.com/paulmartins/hugo-digital-garden-theme v0.0.0-20240202125658-b2dbca71daa9 // indirect
 	github.com/pdevty/material-design v0.0.0-20160828002125-587b3af7db83 // indirect
 	github.com/pdevty/polymer v0.0.0-20150630134133-d8be0028b80d // indirect
-	github.com/peaceiris/hugo-theme-iris v0.47.2 // indirect
+	github.com/peaceiris/hugo-theme-iris v0.47.3 // indirect
 	github.com/penyt/morandyt v0.0.0-20260224010529-a6ee98200924 // indirect
 	github.com/pfadfinder-konstanz/hugo-dpsg v0.0.0-20241230153742-cfa903e0f4ac // indirect
 	github.com/pgsty/oink v1.9.2 // indirect
