@@ -161,7 +161,7 @@ The Netlify deploy preview can fail for a variety of reasons. The following step
 > The build process utilizes metadata (such as config and images) from the latest release of your theme. If you haven't created any releases, it will use information from the most recent commit instead.
 
 > [!WARNING]  
-> The buid process uses Go modules. You are requested **not** to delete Git references or tags from your theme's repository. Doing so may cause issues with fetching specific version of a module, leading to errors.
+> The build process uses Go modules. You are requested **not** to delete Git references or tags from your theme's repository. Doing so may cause issues with fetching specific version of a module, leading to errors.
 
 ### Common errors and their resolutions
 
